@@ -63,6 +63,8 @@ Site pessoal de Saulo Filho: ferramentas de segurança para IA e web, firmwares 
 
 - [MaréSegura](https://mare-segura.ai.studio/): previsão de marés em tempo real, dados do oceano ao vivo, alertas de folga sob a quilha e cartas náuticas que funcionam totalmente offline.
 - [Filtro EGA Dither](https://saulofilho.github.io/filtro-ega-dither/): transforma fotos em arte de jogo de PC do fim dos anos 80: pixels altos 1:2, paleta curta magenta e dither em xadrez.
+- [GERMINATE](https://saulofilho.github.io/germinate-c64/): uma intro de 256 bytes para o Commodore 64: um baião que brota de uma semente. Roda num C64 de verdade, no VICE e no navegador. Em andamento.
+- [SYNTH DESK](https://saulofilho.github.io/synth-desk/): aprenda a montar uma mesa de sintetizadores no navegador: ligue cabos entre os aparelhos desenhados e um juiz diz se a conexão funciona, e por quê. Em andamento.
 
 ### Client work (Buena Vista Lab)
 

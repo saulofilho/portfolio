@@ -9,7 +9,7 @@ Site pessoal de Saulo Filho: ferramentas de segurança para IA e web, firmwares 
 ## Seções
 
 - **About:** a home abre direto na apresentação.
-- **Work:** projetos agrupados em Studies, Planning and generation, Analysis and detection, Offensive, Firmware (M-VAVE FM-1), Games, Apps, Client work e Advertising.
+- **Work:** projetos agrupados em Studies, Planning and generation, Analysis and detection, Offensive, Firmware (M-VAVE FM-1), Games, Apps, Talks, Client work e Advertising.
 - **Writing:** os 5 posts mais recentes do blog. A lista completa fica em `blog.html`, agrupada por ano.
 - **Let’s connect:** LinkedIn, GitHub, Writing e 押忍.
 - **押忍** (`osu.html`): um terminal estilo Matrix que lê em voz alta o que o navegador entrega a qualquer site, sem pedir permissão: IP, provedor e cidade aproximada, sistema, GPU, tela, idioma e fuso, bateria, fontes instaladas, um ID de fingerprint e, ao vivo, cursor, cliques e teclas. No fim aparece o desenho em ASCII. Nada é guardado; só a consulta de IP sai do navegador (geojs.io, com ipwho.is e ipinfo.io de reserva). Enter ou espaço pulam a animação, Esc volta para a home.
@@ -52,6 +52,7 @@ Site pessoal de Saulo Filho: ferramentas de segurança para IA e web, firmwares 
 - [Spectral Relief](https://saulofilho.github.io/spectral-relief/): um estudo de visualizador de música para sintetizadores: o espectro do som desenhado como uma cordilheira em meio-tom, para o FM-1 e o Ableton Live.
 - [FLIPERAMA](https://github.com/saulofilho/fliperama-fm1): um fliperama de bairro dentro do FM-1: seis chips de som, cada um com um jogo original que a própria música joga. Em desenvolvimento inicial.
 - [Medieval Monsters Sounds](https://github.com/saulofilho/medieval-monsters-sounds): uma groovebox em que os monstros das margens de um livro medieval tocam na banda. A tela é um fólio iluminado, e cada fera só se mexe quando a sua faixa soa. Em andamento.
+- [COLD CASE](https://saulofilho.github.io/cold-case-fm1/): lo-fi noir: uma cidade em preto e branco na chuva, desenhada em 1-bit, onde uma banda de jazz noir toca o caso e cada parte da música é uma cena. Em andamento.
 - [GL!TCH](https://saulofilho.github.io/glitch/): uma groovebox neon-noir com seis escalas cyber e sete fontes de som. Roda no navegador, sem precisar do aparelho.
 - [synth-firmware](https://saulofilho.github.io/synth-firmware/): um plugin do Claude Code que empacota o método do COQUÍ para criar o próximo firmware do FM-1.
 
@@ -65,6 +66,11 @@ Site pessoal de Saulo Filho: ferramentas de segurança para IA e web, firmwares 
 - [Filtro EGA Dither](https://saulofilho.github.io/filtro-ega-dither/): transforma fotos em arte de jogo de PC do fim dos anos 80: pixels altos 1:2, paleta curta magenta e dither em xadrez.
 - [GERMINATE](https://saulofilho.github.io/germinate-c64/): uma intro de 256 bytes para o Commodore 64: um baião que brota de uma semente. Roda num C64 de verdade, no VICE e no navegador. Em andamento.
 - [SYNTH DESK](https://saulofilho.github.io/synth-desk/): aprenda a montar uma mesa de sintetizadores no navegador: ligue cabos entre os aparelhos desenhados e um juiz diz se a conexão funciona, e por quê. Em andamento.
+
+### Talks
+
+- [Evaluating agent guardrails](https://www.linkedin.com/feed/update/urn:li:activity:7515769221109358592/): como testar os limites de um agente de IA antes que ele chegue ao usuário, com o agent-eval-planner e três smoke tests de escopo, injeção e papel (TOTVS, out. 2026).
+- [From pentest to AI skill](https://www.linkedin.com/feed/update/urn:li:activity:7501618206013370370/): como um plano de estudos de cibersegurança virou uma skill de IA interna e reutilizável para planejar pentests, e onde a IA não pode substituir o AppSec. Com Rachel Bullmann (TOTVS, set. 2026).
 
 ### Client work (Buena Vista Lab)
 

@@ -9,7 +9,7 @@ Saulo Filho's personal site: security tools for AI and the web, firmware for gro
 ## Sections
 
 - **About:** the home page opens straight on the intro.
-- **Work:** projects grouped into Studies, Planning and generation, Analysis and detection, Offensive, Firmware (M-VAVE FM-1), Games, Apps, Client work and Advertising.
+- **Work:** projects grouped into Studies, Planning and generation, Analysis and detection, Offensive, Firmware (M-VAVE FM-1), Games, Apps, Talks, Client work and Advertising.
 - **Writing:** the 5 most recent blog posts. The full list is on `blog.html`, grouped by year.
 - **Let’s connect:** LinkedIn, GitHub, Writing and 押忍.
 - **押忍** (`osu.html`): a Matrix-style terminal that reads back what your browser hands to any site without asking: IP, provider and rough location, system, GPU, screen, language and timezone, battery, installed fonts, a fingerprint ID and, live, your cursor, clicks and keys. It ends on the ASCII drawing. Nothing is stored; only the IP lookup leaves the browser (geojs.io, with ipwho.is and ipinfo.io as fallbacks). Enter or space skips the animation, Esc goes home.
@@ -52,6 +52,7 @@ Saulo Filho's personal site: security tools for AI and the web, firmware for gro
 - [Spectral Relief](https://saulofilho.github.io/spectral-relief/): a music visualizer study for synths: the sound spectrum drawn as a halftone mountain range, for the FM-1 and Ableton Live.
 - [FLIPERAMA](https://github.com/saulofilho/fliperama-fm1): a neighbourhood arcade inside the FM-1: six sound chips, each with its own original game that the music plays by itself. In early development.
 - [Medieval Monsters Sounds](https://github.com/saulofilho/medieval-monsters-sounds): a groovebox where the monsters in the margins of a medieval book play the band. The screen is an illuminated folio, and a beast moves only when its track sounds. In progress.
+- [COLD CASE](https://saulofilho.github.io/cold-case-fm1/): lo-fi noir: a black-and-white city in the rain, drawn in 1-bit, where a noir jazz band plays the case and every part of the song is a scene. In progress.
 - [GL!TCH](https://saulofilho.github.io/glitch/): a neon-noir groovebox with six cyber scales and seven sound sources. It boots in your browser, no device needed.
 - [synth-firmware](https://saulofilho.github.io/synth-firmware/): a Claude Code plugin that packages the COQUÍ method for building the next FM-1 firmware.
 
@@ -65,6 +66,11 @@ Saulo Filho's personal site: security tools for AI and the web, firmware for gro
 - [Filtro EGA Dither](https://saulofilho.github.io/filtro-ega-dither/): turns photos into late-80s PC game art: tall 1:2 pixels, a short magenta palette and checkerboard dither.
 - [GERMINATE](https://saulofilho.github.io/germinate-c64/): a 256-byte intro for the Commodore 64: a baião that sprouts from a seed. It runs on a real C64, in VICE and in the browser. In progress.
 - [SYNTH DESK](https://saulofilho.github.io/synth-desk/): learn and set up a synth desk in the browser: patch cables between drawn devices and a judge tells you whether the connection works, and why. In progress.
+
+### Talks
+
+- [Evaluating agent guardrails](https://www.linkedin.com/feed/update/urn:li:activity:7515769221109358592/): how to test an AI agent’s limits before it reaches a user, with agent-eval-planner and three smoke tests for scope, injection and role (TOTVS, Oct 2026).
+- [From pentest to AI skill](https://www.linkedin.com/feed/update/urn:li:activity:7501618206013370370/): how a cybersecurity study plan became a reusable internal AI skill for pentest planning, and where AI must not replace AppSec. With Rachel Bullmann (TOTVS, Sep 2026).
 
 ### Client work (Buena Vista Lab)
 

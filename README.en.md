@@ -21,6 +21,7 @@ Saulo Filho's personal site: security tools for AI and the web, firmware for gro
 - [prompt-engineering-ptbr](https://saulofilho.github.io/prompt-engineering-ptbr/): prompts written in Portuguese are legitimate, and they don’t need a translation to be taken seriously.
 - [support-your-localhost](https://github.com/saulofilho/support-your-localhost): a hub of security tools that run 100% on your own machine. No cloud, no account, and your targets stay with you.
 - [Software Engineer Atlas](https://saulofilho.github.io/software-engineer-txt/): study notes, docs and papers on software engineering, from algorithms and system design to MCP and LGPD.
+- [ACID ENGINEER](https://github.com/saulofilho/acid-engineer): a study synth for understanding how modern multi-engine synths work, with one C++ core running as a plugin and in the browser. Glitch, acid and the 1970s. In planning.
 
 ### Planning and generation (no LLM)
 

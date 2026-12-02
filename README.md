@@ -21,6 +21,7 @@ Site pessoal de Saulo Filho: ferramentas de segurança para IA e web, firmwares 
 - [prompt-engineering-ptbr](https://saulofilho.github.io/prompt-engineering-ptbr/): prompts escritos em português são legítimos e não precisam de tradução para serem levados a sério.
 - [support-your-localhost](https://github.com/saulofilho/support-your-localhost): um hub de ferramentas de segurança que rodam 100% na sua máquina. Sem nuvem, sem conta, sem enviar seus alvos para ninguém.
 - [Software Engineer Atlas](https://saulofilho.github.io/software-engineer-txt/): anotações de estudo, docs e papers sobre engenharia de software, de algoritmos e system design a MCP e LGPD.
+- [ACID ENGINEER](https://github.com/saulofilho/acid-engineer): um sintetizador de estudo para entender como funcionam os synths modernos de vários motores, com um único núcleo em C++ rodando como plugin e no navegador. Glitch, acid e anos 1970. Em planejamento.
 
 ### Planning and generation (sem LLM)
 

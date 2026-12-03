@@ -153,6 +153,9 @@ main { min-width: 0; max-width: 760px }
 .group li a { color: var(--fg); font-weight: 650; text-decoration: none; margin-right: 4px }
 .group li a::after { content: " ↗"; font-weight: 400; color: var(--faint); font-size: .85em }
 .group li a:hover { text-decoration: underline; text-underline-offset: 3px }
+.group li a.hub { display: inline-block; margin: 0 0 0 4px; padding: 0 6px; border: 1px solid var(--fg); font-family: var(--f-mono); font-size: 10.5px; font-weight: 400; line-height: 1.7; text-transform: uppercase; letter-spacing: .07em; color: var(--fg); white-space: nowrap; vertical-align: 1px }
+.group li a.hub::after { content: none }
+.group li a.hub:hover { background: var(--fg); color: var(--bg); text-decoration: none }
 .group li .g-name { color: var(--fg); font-weight: 650; margin-right: 4px }
 .group li .stack { font-family: var(--f-mono); font-size: 11px; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); white-space: nowrap; margin-left: 4px }
 .g-note { margin: 0 0 12px 34px; max-width: 60ch; color: var(--muted); font-size: 15.5px; line-height: 1.55 }

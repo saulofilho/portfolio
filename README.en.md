@@ -9,7 +9,7 @@ Saulo Filho's personal site: security tools for AI and the web, firmware for gro
 ## Sections
 
 - **About:** the home page opens straight on the intro.
-- **Work:** projects grouped into Studies, Planning and generation, Analysis and detection, Offensive, Firmware (M-VAVE FM-1 and SMK-37 Pro), Games, Apps, Talks, Client work and Advertising.
+- **Work:** projects grouped into Studies, Planning and generation, Analysis and detection, Offensive, Firmware (M-VAVE FM-1 and SMK-37 Pro), Games, Apps, Papers, Talks, Client work and Advertising.
 - **Writing:** the 5 most recent blog posts. The full list is on `blog.html`, grouped by year.
 - **Let’s connect:** LinkedIn, GitHub, CV, Writing and 押忍.
 - **押忍** (`osu.html`): a Matrix-style terminal that reads back what your browser hands to any site without asking: IP, provider and rough location, system, GPU, screen, language and timezone, battery, installed fonts, a fingerprint ID and, live, your cursor, clicks and keys. It ends on the ASCII drawing. Nothing is stored; only the IP lookup leaves the browser (geojs.io, with ipwho.is and ipinfo.io as fallbacks). Enter or space skips the animation, Esc goes home.
@@ -71,6 +71,10 @@ Saulo Filho's personal site: security tools for AI and the web, firmware for gro
 - [ASCII///LAB](https://saulofilho.github.io/ascii/): turns images, animated GIFs, video and your webcam into ASCII art in the browser, and exports it as text, PNG or an animated GIF.
 - [RASTER GIF](https://saulofilho.github.io/raster-gif/): makes looping glitch-raster GIFs in the browser: moiré stripes, a tiny palette, black sync bars and torn lines.
 - [CHROME BLEED](https://saulofilho.github.io/chrome-bleed/): six live WebGL loops on a black page, where every shape bleeds into a full spectrum. Edit each loop in the browser and export it as a seamless GIF.
+
+### Papers
+
+- [GERMINATE: A Baião That Grows in 252 Bytes](https://saulofilho.github.io/germinate-c64/paper/): a technical paper on a 252-byte Commodore 64 intro where one clock and one LFSR drive both the music and a cellular-automaton field of a thousand trees.
 
 ### Talks
 

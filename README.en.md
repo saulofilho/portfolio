@@ -23,6 +23,7 @@ Saulo Filho's personal site: security tools for AI and the web, firmware for gro
 - [Software Engineer Atlas](https://saulofilho.github.io/software-engineer-txt/): study notes, docs and papers on software engineering, from algorithms and system design to MCP and LGPD.
 - [ACID ENGINEER](https://saulofilho.github.io/acid-engineer/): a study synth for understanding how modern multi-engine synths work: one C++ core that plays in the browser through WebAssembly and in a DAW as a VST3/AU plugin. Glitch, acid and the 1970s. In progress.
 - [paper-kit](https://github.com/saulofilho/paper-kit): technical papers from HTML, in the 1990s ACM SIGGRAPH look or the Brazilian ABNT norm, with figures drawn by script and checks for every number. Also a Claude Code skill.
+- [O rito](https://saulofilho.github.io/rito-academico/): an open guide, in Portuguese, to how a researcher is made in Brazil, from undergraduate research to the postdoc: the stages, the grants, the funnel in public CAPES and CNPq data, and the rules nobody writes down. In progress.
 
 ### Planning and generation (no LLM)
 

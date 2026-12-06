@@ -137,6 +137,7 @@ main { min-width: 0; max-width: 760px }
 /* Sections */
 .section { padding-block: 56px; border-top: 1px solid var(--fg); display: grid; gap: 28px }
 .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px }
+.section-tools { display: flex; align-items: center; gap: 14px }
 .section-head h2 { font-size: clamp(30px, 4vw, 40px); line-height: 1.1; letter-spacing: -0.045em }
 
 /* Work groups (timeline with dots) */
@@ -186,6 +187,12 @@ main { min-width: 0; max-width: 760px }
 .post-head h1 { font-size: clamp(40px, 6.4vw, 72px) }
 .post-head .lead { max-width: 46ch; color: var(--ink) }
 .back { justify-self: start }
+.lang-switch { display: inline-flex; border: 1px solid var(--fg) }
+.lang-switch button { font: 500 11px/1 var(--f-mono); letter-spacing: .07em; padding: 6px 9px; background: var(--bg); color: var(--fg); border: 0; cursor: pointer }
+.lang-switch button + button { border-left: 1px solid var(--fg) }
+.lang-switch button[aria-pressed="true"] { background: var(--fg); color: var(--bg) }
+.lang-switch button:hover:not([aria-pressed="true"]) { background: var(--soft) }
+.post-lang { display: flex; align-items: center; gap: 12px; flex-wrap: wrap }
 .tags { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px }
 .tags li { font-family: var(--f-mono); font-size: 11px; padding: 3px 8px; background: var(--soft); border: 1px solid var(--line) }
 

@@ -167,6 +167,14 @@ Para Shorts (vertical), use `class="video short"`.
 
 No GitHub Pages, a lista de posts vem da API do GitHub (`/repos/saulofilho/portfolio/contents/posts`). Localmente, vem da listagem de diretório do servidor. Se as duas falharem, o site tenta `posts/index.json` (`["arquivo.md", ...]`). A lista fica em cache durante a sessão do navegador.
 
+### Tradução (PT / EN)
+
+Os posts são escritos em português, e a tradução em inglês fica em `posts/en/`, com o mesmo nome de arquivo (`posts/en/meu-post.md`, com `lang: en` no front matter). Quando existe tradução, aparecem botões **PT / EN** na home, no blog e no próprio post; no post em inglês aparece o aviso "Translated from Portuguese".
+
+- A escolha vem de `?lang=pt` ou `?lang=en` no endereço; depois, do que o visitante escolheu antes (guardado no navegador); por fim, do idioma do navegador: quem usa o navegador em português lê o original, os demais leem a tradução.
+- Post sem arquivo em `posts/en/` aparece sempre no original, sem botões.
+- A tradução não entra na lista de posts: a pasta `posts/en/` é lida só a partir do post original.
+
 ## Compartilhamento
 
 Todas as páginas têm favicon, ícones para iOS e Android e as tags Open Graph e Twitter. Ao compartilhar um link, aparece `assets/og.png` (1200×630).
@@ -186,7 +194,7 @@ Os posts são montados no navegador, e as redes sociais não executam JavaScript
 | `styles.css` | Estilos do site: Inter Tight e JetBrains Mono, cores derivadas de `--bg` e `--fg` |
 | `sw.js` | Remove o service worker e o cache deixados pelo portfólio antigo |
 | `assets/` | Ícones (favicon, iOS, Android) e `og.png` |
-| `posts/` | Os posts do blog |
+| `posts/` | Os posts do blog (traduções em `posts/en/`) |
 | `.nojekyll` | Impede o Jekyll de converter os `.md` em HTML |
 
 HTML, CSS e JavaScript puros, sem build.

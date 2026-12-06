@@ -4,6 +4,20 @@
   const REPO = "saulofilho/portfolio";
   const BRANCH = "main";
   const CACHE_KEY = "posts-v1";
+  const LANG_KEY = "post-lang";
+  const LANGS = { pt: "Português", en: "English" };
+
+  // ---------- Language ----------
+  // Posts are written in Portuguese; translations live in posts/en/<same file>.md.
+  // The choice comes from ?lang=, then from what the visitor picked before,
+  // then from the browser's language (Portuguese browsers read the original).
+  function readLang() {
+    const q = new URLSearchParams(location.search).get("lang");
+    if (q && LANGS[q]) return q;
+    try { const s = localStorage.getItem(LANG_KEY); if (s && LANGS[s]) return s; } catch (_) {}
+    return /^pt\b/i.test(navigator.language || "") ? "pt" : "en";
+  }
+  let lang = readLang();
 
   // ---------- Finding the files ----------
 
@@ -104,7 +118,13 @@
     const posts = await Promise.all(files.map(async (f) => {
       try {
         const r = await fetch("posts/" + encodeURIComponent(f));
-        return r.ok ? parsePost(f, await r.text()) : null;
+        if (!r.ok) return null;
+        const p = parsePost(f, await r.text());
+        try {
+          const t = await fetch("posts/en/" + encodeURIComponent(f));
+          if (t.ok) p.en = parsePost(f, await t.text());
+        } catch (_) {}
+        return p;
       } catch (_) { return null; }
     }));
     return posts.filter((p) => p && !p.draft).sort((a, b) => (b.date || 0) - (a.date || 0));
@@ -121,9 +141,44 @@
   const fmtShort = (d) => d ? d.toLocaleDateString("en-US", { month: "short", year: "numeric" }) : "";
   const fmtLong = (d) => d ? d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" }) : "";
   const postUrl = (p) => "post.html?p=" + encodeURIComponent(p.slug);
+
+  // The post as the visitor should read it: the translation when one exists.
+  function view(p) {
+    if (lang === "en" && p.en) {
+      return { ...p, title: p.en.title, description: p.en.description, body: p.en.body, words: p.en.words,
+        minutes: p.en.minutes, tags: p.en.tags.length ? p.en.tags : p.tags, lang: "en", translated: true };
+    }
+    return p;
+  }
+
+  // PT / EN buttons. Changing language re-renders the page in place.
+  function langSwitch(onChange) {
+    const wrap = el("div", "lang-switch");
+    wrap.setAttribute("role", "group");
+    wrap.setAttribute("aria-label", "Language");
+    for (const [code, name] of Object.entries(LANGS)) {
+      const b = el("button", null, code.toUpperCase());
+      b.type = "button";
+      b.lang = code === "pt" ? "pt-BR" : "en";
+      b.title = name;
+      b.setAttribute("aria-pressed", String(code === lang));
+      b.addEventListener("click", () => {
+        if (code === lang) return;
+        lang = code;
+        try { localStorage.setItem(LANG_KEY, lang); } catch (_) {}
+        const u = new URL(location.href);
+        u.searchParams.set("lang", lang);
+        history.replaceState(null, "", u);
+        onChange();
+      });
+      wrap.append(b);
+    }
+    return wrap;
+  }
   const slugify = (s) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^\w\s-]/g, "").trim().replace(/\s+/g, "-");
 
-  function postItem(p) {
+  function postItem(raw) {
+    const p = view(raw);
     const li = el("li");
     if (p.lang) li.lang = p.lang;
     const a = el("a", "post-link");
@@ -145,6 +200,10 @@
 
   async function renderList(list) {
     const posts = await loadPosts();
+    const mount = document.querySelector("[data-lang-switch]");
+    if (mount && posts.some((p) => p.en)) {
+      mount.replaceChildren(langSwitch(() => { const y = document.getElementById("years"); if (y) y.replaceChildren(); renderList(list); }));
+    }
     if (!posts.length) return emptyState(list);
     const limit = Number(list.dataset.limit) || Infinity;
 
@@ -232,7 +291,7 @@
     const slug = new URLSearchParams(location.search).get("p");
     const posts = await loadPosts();
     const idx = posts.findIndex((p) => p.slug === slug);
-    const p = posts[idx];
+    const p = posts[idx] && view(posts[idx]);
     if (!p) {
       article.replaceChildren(
         el("p", "label label-strong", "404 / Not found"),
@@ -245,14 +304,21 @@
     }
 
     document.title = `${p.title} · Saulo Filho`;
-    if (p.lang) article.lang = p.lang;
+    article.lang = p.lang || "";
     const back = el("a", "back label", "← Writing");
     back.href = "blog.html";
     const meta = el("p", "label post-meta");
     meta.append(el("time", null, fmtLong(p.date)), document.createTextNode(" / " + p.minutes + " min read"));
     if (p.date) meta.querySelector("time").dateTime = p.date.toISOString().slice(0, 10);
     const head = el("header", "post-head");
-    head.append(back, meta, el("h1", null, p.title));
+    head.append(back, meta);
+    if (posts[idx].en) {
+      const row = el("div", "post-lang");
+      row.append(langSwitch(() => renderPost(article)));
+      if (p.translated) row.append(el("span", "label", "Translated from Portuguese"));
+      head.append(row);
+    }
+    head.append(el("h1", null, p.title));
     if (p.description) head.append(el("p", "lead", p.description));
     if (p.tags.length) {
       const tags = el("ul", "tags");
@@ -267,6 +333,7 @@
 
     // Table of contents in the sidebar
     const toc = document.getElementById("post-toc");
+    if (toc) { toc.replaceChildren(); toc.closest(".toc").classList.remove("toc-empty"); }
     const hs = [...body.querySelectorAll("h2")];
     if (toc && hs.length) {
       hs.forEach((h, i) => {
@@ -285,10 +352,11 @@
     // Newer / older
     const pager = document.getElementById("pager");
     if (pager) {
+      pager.replaceChildren();
       const link = (q, label) => {
         const a = el("a", "pager-link");
         a.href = postUrl(q);
-        a.append(el("span", "label", label), el("span", "post-title", q.title));
+        a.append(el("span", "label", label), el("span", "post-title", view(q).title));
         return a;
       };
       if (posts[idx + 1]) pager.append(link(posts[idx + 1], "← Older"));

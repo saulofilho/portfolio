@@ -169,6 +169,14 @@ For Shorts (vertical), use `class="video short"`.
 
 On GitHub Pages, the list of posts comes from the GitHub API (`/repos/saulofilho/portfolio/contents/posts`). Locally, it comes from the server's directory listing. If both fail, the site tries `posts/index.json` (`["file.md", ...]`). The list is cached for the browser session.
 
+### Translation (PT / EN)
+
+Posts are written in Portuguese, and the English translation lives in `posts/en/` under the same file name (`posts/en/my-post.md`, with `lang: en` in the front matter). When a translation exists, **PT / EN** buttons show up on the home page, the blog and the post itself; the English post carries a "Translated from Portuguese" note.
+
+- The choice comes from `?lang=pt` or `?lang=en` in the address; then from what the visitor picked before (saved in the browser); finally from the browser's language: Portuguese browsers read the original, everyone else reads the translation.
+- A post with no file in `posts/en/` always shows the original, with no buttons.
+- Translations don't enter the post list: `posts/en/` is only read from the original post.
+
 ## Sharing
 
 Every page has a favicon, iOS and Android icons, and Open Graph and Twitter tags. A shared link shows `assets/og.png` (1200×630).
@@ -188,7 +196,7 @@ Posts are built in the browser, and social networks don't run JavaScript. So a l
 | `styles.css` | Site styles: Inter Tight and JetBrains Mono, colors derived from `--bg` and `--fg` |
 | `sw.js` | Removes the service worker and cache left by the old portfolio |
 | `assets/` | Icons (favicon, iOS, Android) and `og.png` |
-| `posts/` | The blog posts |
+| `posts/` | The blog posts (translations in `posts/en/`) |
 | `.nojekyll` | Stops Jekyll from turning the `.md` files into HTML |
 
 Plain HTML, CSS and JavaScript, no build step.

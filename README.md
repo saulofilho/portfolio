@@ -21,7 +21,8 @@ Site pessoal de Saulo Filho: ferramentas de segurança para IA e web, firmwares 
 - [prompt-engineering-ptbr](https://saulofilho.github.io/prompt-engineering-ptbr/): prompts escritos em português são legítimos e não precisam de tradução para serem levados a sério.
 - [support-your-localhost](https://github.com/saulofilho/support-your-localhost): um hub de ferramentas de segurança que rodam 100% na sua máquina. Sem nuvem, sem conta, sem enviar seus alvos para ninguém.
 - [Software Engineer Atlas](https://saulofilho.github.io/software-engineer-txt/): anotações de estudo, docs e papers sobre engenharia de software, de algoritmos e system design a MCP e LGPD.
-- [ACID ENGINEER](https://github.com/saulofilho/acid-engineer): um sintetizador de estudo para entender como funcionam os synths modernos de vários motores, com um único núcleo em C++ rodando como plugin e no navegador. Glitch, acid e anos 1970. Em planejamento.
+- [ACID ENGINEER](https://saulofilho.github.io/acid-engineer/): um sintetizador de estudo para entender como funcionam os synths modernos de vários motores: um único núcleo em C++ que toca no navegador via WebAssembly e numa DAW como plugin VST3/AU. Glitch, acid e anos 1970. Em andamento.
+- [paper-kit](https://github.com/saulofilho/paper-kit): artigos técnicos a partir de HTML, no visual ACM SIGGRAPH dos anos 1990 ou na norma ABNT, com figuras geradas por script e checagem de cada número. Também é uma skill do Claude Code.
 
 ### Planning and generation (sem LLM)
 
@@ -36,6 +37,7 @@ Site pessoal de Saulo Filho: ferramentas de segurança para IA e web, firmwares 
 - [SecScan](https://secscan.ai.studio/): uma suíte de AppSec: SAST, matriz de segredos, fluxo de dados e quality gate, com saída em SARIF.
 - [WebAudit Pro](https://webauditpro.ai.studio/): audita um site em segurança, SEO, performance, acessibilidade e privacidade, com relatórios e diffs visuais.
 - [Exposure Canary](https://saulofilho.github.io/exposure-canary/): planta canary tokens (URL, DNS, e-mail) em ativos seus e avisa quando, e por quem, cada um foi tocado.
+- [agent-eval-loop](https://github.com/saulofilho/agent-eval-loop): um ciclo local para melhorar agentes de LLM: coleta traces, pontua, monta datasets, roda a suíte, muda o prompt e compara. Um arquivo SQLite no seu projeto, sem conta. Em andamento.
 
 ### Offensive (só com autorização)
 
@@ -75,6 +77,8 @@ Site pessoal de Saulo Filho: ferramentas de segurança para IA e web, firmwares 
 ### Papers
 
 - [GERMINATE: A Baião That Grows in 252 Bytes](https://saulofilho.github.io/germinate-c64/paper/): artigo técnico sobre uma intro de 252 bytes para o Commodore 64 em que um único relógio e um único LFSR comandam a música e um autômato celular de mil árvores.
+- [COLD CASE: A Noir Band and the City It Plays, on a Small Synthesizer](https://saulofilho.github.io/cold-case-fm1/paper/): artigo técnico sobre um firmware lo-fi noir para o M-VAVE FM-1 em que todo movimento na tela vem da música.
+- [ACID ENGINEER: One Synthesizer Core, Two Shells, and a Filter With a Face](https://saulofilho.github.io/acid-engineer/paper/): um núcleo de sintetizador em C++ compartilhado por uma página no navegador e um plugin de DAW, e um rosto cuja boca é a curva real do filtro.
 
 ### Talks
 
@@ -129,14 +133,15 @@ Todos os textos: https://saulofilho.github.io/portfolio/blog.html
 
 ## Cores
 
-O botão **Colors**, no topo, abre um painel para escolher a cor do fundo e do texto:
+O botão **Colors**, no topo, abre um painel para escolher a cor do fundo e do texto, e também as fontes:
 
-- 8 combinações prontas (Paper, Lime, Cobalt, Bubblegum, Tomato, Mint, Grape, Butter);
+- 11 estilos, adaptados do seletor de temas do [ACID ENGINEER](https://saulofilho.github.io/acid-engineer/), cada um com um par de cores e as suas fontes: Neon, C64, Win 95, Matrix, DOS, Cyberpunk, Phosphor (do GL!TCH), Noir (do COLD CASE), EGA (do Filtro EGA Dither), Proof (do Spectral Relief) e Caipora;
+- 8 combinações prontas, que trocam só as cores e mantêm as fontes do estilo escolhido (Paper, Lime, Cobalt, Bubblegum, Tomato, Mint, Grape, Butter);
 - cores livres, pelo seletor ou digitando o hex;
 - **Surprise me**, que sorteia um par com contraste de pelo menos 7:1;
-- **Reset**, que volta para o branco e preto.
+- **Reset**, que volta para o branco e preto, com Inter Tight e JetBrains Mono.
 
-O painel mostra o contraste do par escolhido. A escolha fica salva no navegador (`localStorage`, chave `colors`) e é aplicada antes da página aparecer, sem piscar. As outras cores do site (texto secundário, linhas, fundos de código) são derivadas dessas duas com `color-mix`.
+O painel mostra o contraste do par escolhido. A escolha fica salva no navegador (`localStorage`, chave `colors`) e é aplicada pelo `theme.js`, no `<head>`, antes da página aparecer, sem piscar. As fontes de um estilo só são baixadas do Google Fonts quando ele é usado (ou quando o painel abre, para mostrar as amostras), e `font-size-adjust` iguala a altura de x de todas, para que as fontes pixeladas fiquem legíveis no mesmo tamanho. As outras cores do site (texto secundário, linhas, fundos de código) são derivadas dessas duas com `color-mix`.
 
 ## Blog
 
@@ -196,6 +201,7 @@ Os posts são montados no navegador, e as redes sociais não executam JavaScript
 | `post.html` | Página de um post |
 | `osu.html`, `osu.css`, `osu.js` | 押忍: o terminal que mostra os dados do visitante e termina no desenho em ASCII. Página independente, não usa `styles.css` nem `main.js` |
 | `blog.js` | Lê os `.md` de `posts/`, interpreta o front matter e renderiza com [marked](https://marked.js.org) |
+| `theme.js` | Estilos (cores e fontes) e aplicação da escolha salva antes da página aparecer |
 | `main.js` | Menu mobile, painel de cores e índice lateral |
 | `styles.css` | Estilos do site: Inter Tight e JetBrains Mono, cores derivadas de `--bg` e `--fg` |
 | `sw.js` | Remove o service worker e o cache deixados pelo portfólio antigo |

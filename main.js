@@ -35,6 +35,7 @@ menu.addEventListener("click", (e) => {
   const root = document.documentElement;
   const btn = document.getElementById("theme-btn");
   const meta = document.querySelector('meta[name="theme-color"]');
+  const ST = window.PortfolioStyles;
   if (!btn) return;
 
   // Contrast ratio (WCAG)
@@ -57,13 +58,15 @@ menu.addEventListener("click", (e) => {
   try {
     const saved = JSON.parse(localStorage.getItem("colors") || "null");
     if (saved && normHex(saved.bg) && normHex(saved.fg)) current = { bg: normHex(saved.bg), fg: normHex(saved.fg) };
+    if (saved && ST && ST.find(saved.style)) current.style = saved.style;
   } catch (_) {}
 
   function apply(c, save) {
     current = c;
-    const isDefault = c.bg === DEFAULT.bg && c.fg === DEFAULT.fg;
+    const isDefault = c.bg === DEFAULT.bg && c.fg === DEFAULT.fg && !c.style;
+    if (ST) ST.setStyle(c.style);
     const low = contrast(c.bg, c.fg) < 7;
-    if (isDefault) {
+    if (c.bg === DEFAULT.bg && c.fg === DEFAULT.fg) {
       root.style.removeProperty("--bg");
       root.style.removeProperty("--fg");
     } else {
@@ -77,14 +80,14 @@ menu.addEventListener("click", (e) => {
     if (save) {
       try {
         if (isDefault) localStorage.removeItem("colors");
-        else localStorage.setItem("colors", JSON.stringify({ bg: c.bg, fg: c.fg, low }));
+        else localStorage.setItem("colors", JSON.stringify(c.style ? { bg: c.bg, fg: c.fg, low, style: c.style } : { bg: c.bg, fg: c.fg, low }));
       } catch (_) {}
     }
     if (dialog) sync();
   }
 
   // ---------- Dialog ----------
-  let dialog, fields, readout, presetBtns;
+  let dialog, fields, readout, presetBtns, styleBtns = [];
 
   function build() {
     dialog = document.createElement("dialog");
@@ -97,8 +100,12 @@ menu.addEventListener("click", (e) => {
           <h2 id="colors-title">Pick your colors</h2>
           <button class="colors-x" value="close" aria-label="Close">×</button>
         </header>
+        <fieldset class="styles" hidden>
+          <legend class="label">Styles · colors and fonts</legend>
+          <div class="preset-grid style-grid"></div>
+        </fieldset>
         <fieldset class="presets">
-          <legend class="label">Presets</legend>
+          <legend class="label">Presets · colors only</legend>
           <div class="preset-grid"></div>
         </fieldset>
         <fieldset class="custom">
@@ -122,7 +129,7 @@ menu.addEventListener("click", (e) => {
           <button class="solid-btn" value="done">Done</button>
         </footer>
       </form>`;
-    const grid = dialog.querySelector(".preset-grid");
+    const grid = dialog.querySelector(".presets .preset-grid");
     presetBtns = PRESETS.map(([name, bg, fg]) => {
       const b = document.createElement("button");
       b.type = "button";
@@ -132,10 +139,35 @@ menu.addEventListener("click", (e) => {
       b.innerHTML = `<span class="preset-tile" aria-hidden="true">Aa</span><span class="preset-name"></span>`;
       b.querySelector(".preset-name").textContent = name;
       b.setAttribute("aria-label", `${name}: ${bg} background, ${fg} text`);
-      b.addEventListener("click", () => apply({ bg, fg }, true));
+      b.addEventListener("click", () => apply({ ...current, bg, fg }, true));
       grid.append(b);
       return { b, bg, fg };
     });
+    if (ST) {
+      const sgrid = dialog.querySelector(".style-grid");
+      dialog.querySelector(".styles").hidden = false;
+      styleBtns = ST.list.map((s) => {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.className = "preset";
+        b.style.setProperty("--p-bg", s.bg);
+        b.style.setProperty("--p-fg", s.fg);
+        b.style.setProperty("--p-font", s.font.display);
+        b.innerHTML = `<span class="preset-tile style-tile" aria-hidden="true">Aa</span><span class="preset-name"></span>`;
+        const name = b.querySelector(".preset-name");
+        name.textContent = s.name;
+        if (s.from) {
+          const from = document.createElement("span");
+          from.className = "preset-from";
+          from.textContent = "from " + s.from;
+          name.append(from);
+        }
+        b.setAttribute("aria-label", `${s.name} style${s.from ? ", from " + s.from : ""}: ${s.bg} background, ${s.fg} text, its own fonts`);
+        b.addEventListener("click", () => apply({ bg: s.bg, fg: s.fg, style: s.id }, true));
+        sgrid.append(b);
+        return { b, id: s.id };
+      });
+    }
     fields = [...dialog.querySelectorAll(".field")].map((f) => {
       const key = f.dataset.key;
       const [picker, hex] = f.querySelectorAll("input");
@@ -150,7 +182,7 @@ menu.addEventListener("click", (e) => {
     });
     readout = dialog.querySelector(".readout");
     dialog.querySelector('[data-act="reset"]').addEventListener("click", () => apply({ ...DEFAULT }, true));
-    dialog.querySelector('[data-act="random"]').addEventListener("click", () => apply(randomPair(), true));
+    dialog.querySelector('[data-act="random"]').addEventListener("click", () => apply({ ...current, ...randomPair() }, true));
     // Click outside the panel closes it
     dialog.addEventListener("click", (e) => { if (e.target === dialog) dialog.close(); });
     dialog.addEventListener("close", () => btn.focus());
@@ -163,6 +195,7 @@ menu.addEventListener("click", (e) => {
       if (document.activeElement !== hex) hex.value = current[key];
     }
     for (const { b, bg, fg } of presetBtns) b.setAttribute("aria-pressed", String(bg === current.bg && fg === current.fg));
+    for (const { b, id } of styleBtns) b.setAttribute("aria-pressed", String(id === current.style));
     const r = contrast(current.bg, current.fg);
     const verdict = r >= 7 ? "Great for reading" : r >= 4.5 ? "Good for reading" : r >= 3 ? "Headlines only" : "Hard to read";
     readout.dataset.level = r >= 4.5 ? "ok" : "warn";
@@ -191,6 +224,7 @@ menu.addEventListener("click", (e) => {
 
   btn.addEventListener("click", () => {
     if (!dialog) build();
+    if (ST) ST.loadAll();
     sync();
     dialog.showModal();
   });

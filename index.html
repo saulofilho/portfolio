@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;650;700&family=JetBrains+Mono:wght@400;500&display=swap">
-  <script>try{var c=JSON.parse(localStorage.getItem("colors")||"null"),r=document.documentElement;if(c&&/^#[0-9A-F]{6}$/i.test(c.bg)&&/^#[0-9A-F]{6}$/i.test(c.fg)){r.style.setProperty("--bg",c.bg);r.style.setProperty("--fg",c.fg);if(c.low)r.dataset.contrast="low"}}catch(e){}</script>
+  <script src="theme.js"></script>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body id="top">
@@ -79,7 +79,7 @@
           <p>Outside of work it’s the same habit with other toys. I play music, which is why I write firmware. I tinker with Arduino, make generative art, and still think Nintendo and Mega Drive pixel art is a fine place to live. I like open source, I like making things, and I’m writing a book about chaos and how it shapes our lives, chaos engineering included.</p>
           <p>If something here is useful to you, take it. If it’s broken, tell me. If you want to build something together, the door is at the bottom of the page.</p>
         </div>
-        <p class="meta label">35 open source projects · 23 for clients · Runs on localhost</p>
+        <p class="meta label">37 open source projects · 23 for clients · Runs on localhost</p>
       </section>
 
       <section class="section" id="work" aria-labelledby="work-title">
@@ -90,12 +90,13 @@
 
         <div class="groups">
           <details class="group" id="studies" open>
-            <summary><span class="g-title">Studies</span><span class="label">4</span></summary>
+            <summary><span class="g-title">Studies</span><span class="label">5</span></summary>
             <ul>
               <li><a href="https://saulofilho.github.io/prompt-engineering-ptbr/" target="_blank" rel="noopener">prompt-engineering-ptbr</a> Prompts written in Portuguese are legitimate, and they don’t need a translation to be taken seriously.</li>
               <li><a href="https://github.com/saulofilho/support-your-localhost" target="_blank" rel="noopener">support-your-localhost</a> A hub of security tools that run 100% on your own machine. No cloud, no account, and your targets stay with you.</li>
               <li><a href="https://saulofilho.github.io/software-engineer-txt/" target="_blank" rel="noopener">Software Engineer Atlas</a> Study notes, docs and papers on software engineering, from algorithms and system design to MCP and LGPD.</li>
-              <li><a href="https://github.com/saulofilho/acid-engineer" target="_blank" rel="noopener">ACID ENGINEER</a> A study synth for understanding how modern multi-engine synths work, with one C++ core running as a plugin and in the browser. Glitch, acid and the 1970s. In planning.</li>
+              <li><a href="https://saulofilho.github.io/acid-engineer/" target="_blank" rel="noopener">ACID ENGINEER</a> A study synth for understanding how modern multi-engine synths work: one C++ core that plays in the browser through WebAssembly and in a DAW as a VST3/AU plugin. Glitch, acid and the 1970s. In progress.</li>
+              <li><a href="https://github.com/saulofilho/paper-kit" target="_blank" rel="noopener">paper-kit</a> Technical papers from HTML, in the 1990s ACM SIGGRAPH look or the Brazilian ABNT norm, with figures drawn by script and checks for every number. Also a Claude Code skill.</li>
             </ul>
           </details>
 
@@ -111,11 +112,12 @@
           </details>
 
           <details class="group" id="analysis" open>
-            <summary><span class="g-title">Analysis and detection</span><span class="label">3</span></summary>
+            <summary><span class="g-title">Analysis and detection</span><span class="label">4</span></summary>
             <ul>
               <li><a href="https://secscan.ai.studio/" target="_blank" rel="noopener">SecScan</a> An AppSec suite: SAST, a secrets matrix, data flow and a quality gate, with SARIF output.</li>
               <li><a href="https://webauditpro.ai.studio/" target="_blank" rel="noopener">WebAudit Pro</a> Audits a website for security, SEO, performance, accessibility and privacy, with reports and visual diffs.</li>
               <li><a href="https://saulofilho.github.io/exposure-canary/" target="_blank" rel="noopener">Exposure Canary</a> Plants canary tokens (URL, DNS, email) on assets you own and tells you when, and by whom, each one was touched.</li>
+              <li><a href="https://github.com/saulofilho/agent-eval-loop" target="_blank" rel="noopener">agent-eval-loop</a> A local loop to improve LLM agents: collect traces, score them, build datasets, run the suite, change the prompt, compare. A SQLite file in your project, no account. In progress.</li>
             </ul>
           </details>
 
@@ -167,9 +169,11 @@
           </details>
 
           <details class="group" id="papers" open>
-            <summary><span class="g-title">Papers</span><span class="label">1</span></summary>
+            <summary><span class="g-title">Papers</span><span class="label">3</span></summary>
             <ul>
               <li><a href="https://saulofilho.github.io/germinate-c64/paper/" target="_blank" rel="noopener">GERMINATE: A Baião That Grows in 252 Bytes</a> A technical paper on a 252-byte Commodore 64 intro where one clock and one LFSR drive both the music and a cellular-automaton field of a thousand trees.</li>
+              <li><a href="https://saulofilho.github.io/cold-case-fm1/paper/" target="_blank" rel="noopener">COLD CASE: A Noir Band and the City It Plays, on a Small Synthesizer</a> A lo-fi noir firmware for the M-VAVE FM-1 in which every motion on the screen comes from the music.</li>
+              <li><a href="https://saulofilho.github.io/acid-engineer/paper/" target="_blank" rel="noopener">ACID ENGINEER: One Synthesizer Core, Two Shells, and a Filter With a Face</a> One C++ synth core shared by a browser page and a DAW plugin, and a face whose mouth is the real filter curve.</li>
             </ul>
           </details>
 

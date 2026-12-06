@@ -70,6 +70,7 @@ Site pessoal de Saulo Filho: ferramentas de segurança para IA e web, firmwares 
 - [SYNTH DESK](https://saulofilho.github.io/synth-desk/): aprenda a montar uma mesa de sintetizadores no navegador: ligue cabos entre os aparelhos desenhados e um juiz diz se a conexão funciona, e por quê. Em andamento.
 - [ASCII///LAB](https://saulofilho.github.io/ascii/): transforma imagens, GIFs animados, vídeo e a sua webcam em arte ASCII no navegador, e exporta como texto, PNG ou GIF animado.
 - [RASTER GIF](https://saulofilho.github.io/raster-gif/): faz GIFs em loop com raster glitch no navegador: listras de moiré, paleta minúscula, barras pretas de sincronia e linhas rasgadas.
+- [CHROME BLEED](https://saulofilho.github.io/chrome-bleed/): seis loops em WebGL ao vivo numa página preta, em que cada forma escorre num espectro completo. Dá para editar cada loop no navegador e exportar como GIF sem emenda.
 
 ### Talks
 

@@ -11,7 +11,7 @@ Site pessoal de Saulo Filho: ferramentas de segurança para IA e web, firmwares 
 - **About:** a home abre direto na apresentação.
 - **Work:** projetos agrupados em Studies, Planning and generation, Analysis and detection, Offensive, Firmware (M-VAVE FM-1 e SMK-37 Pro), Games, Apps, Talks, Client work e Advertising.
 - **Writing:** os 5 posts mais recentes do blog. A lista completa fica em `blog.html`, agrupada por ano.
-- **Let’s connect:** LinkedIn, GitHub, Writing e 押忍.
+- **Let’s connect:** LinkedIn, GitHub, CV, Writing e 押忍.
 - **押忍** (`osu.html`): um terminal estilo Matrix que lê em voz alta o que o navegador entrega a qualquer site, sem pedir permissão: IP, provedor e cidade aproximada, sistema, GPU, tela, idioma e fuso, bateria, fontes instaladas, um ID de fingerprint e, ao vivo, cursor, cliques e teclas. No fim aparece o desenho em ASCII. Nada é guardado; só a consulta de IP sai do navegador (geojs.io, com ipwho.is e ipinfo.io de reserva). Enter ou espaço pulam a animação, Esc volta para a home.
 
 ## Projetos
@@ -120,6 +120,7 @@ Todos os textos: https://saulofilho.github.io/portfolio/blog.html
 
 - [LinkedIn](https://www.linkedin.com/in/saulofilho/)
 - [GitHub](https://github.com/saulofilho)
+- [CV (PDF)](https://saulofilho.github.io/portfolio/cv/cv_saulo_filho_en.pdf)
 - [押忍](https://saulofilho.github.io/portfolio/osu.html)
 
 ## Cores
@@ -195,6 +196,7 @@ Os posts são montados no navegador, e as redes sociais não executam JavaScript
 | `styles.css` | Estilos do site: Inter Tight e JetBrains Mono, cores derivadas de `--bg` e `--fg` |
 | `sw.js` | Remove o service worker e o cache deixados pelo portfólio antigo |
 | `assets/` | Ícones (favicon, iOS, Android) e `og.png` |
+| `cv/` | O CV em PDF e o HTML que gera o PDF (`cv_saulo_filho_en.html`) |
 | `posts/` | Os posts do blog (traduções em `posts/en/`) |
 | `.nojekyll` | Impede o Jekyll de converter os `.md` em HTML |
 

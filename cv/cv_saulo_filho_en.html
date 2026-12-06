@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Saulo Filho · CV</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap">
+<style>
+  @page { size: A4; margin: 0 }
+  * { box-sizing: border-box }
+  html, body { margin: 0; background: #fff; color: #111 }
+  body { font-family: "Space Grotesk", Arial, sans-serif; font-size: 10.6pt; line-height: 1.3; -webkit-print-color-adjust: exact; print-color-adjust: exact }
+  .page { width: 210mm; height: 297mm; padding: 15mm 15mm 12mm 16mm; position: relative; overflow: hidden }
+  b, strong { font-weight: 700 }
+
+  header { display: flex; justify-content: space-between; align-items: flex-start; padding-bottom: 4.5mm; border-bottom: 1.2px solid #111 }
+  h1 { margin: 0; font-size: 30pt; line-height: 1; font-weight: 700; letter-spacing: -0.01em }
+  .role { margin: 1.6mm 0 0; font-size: 17pt; font-weight: 400 }
+  .contact { text-align: right; font-size: 9.6pt; line-height: 1.45; padding-top: 1mm }
+  .contact .site { display: block; margin-top: 3.2mm }
+
+  section { border-bottom: 1.2px solid #111; padding: 3.6mm 0 3.8mm }
+  section:last-of-type { border-bottom: 0 }
+  h2 { margin: 0 0 2.6mm; font-size: 15pt; font-weight: 700 }
+
+  .profile { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5mm; font-size: 10.2pt }
+  .profile p { margin: 0 }
+
+  .rows { display: grid; gap: 2.3mm }
+  .row { display: grid; grid-template-columns: 27mm 1fr; column-gap: 6mm }
+  .when { text-align: right; font-size: 10.2pt; font-variant-numeric: tabular-nums }
+  .what { font-size: 10.2pt }
+  .what small { display: block; color: #8a8a8a; font-size: 8.4pt; line-height: 1.35; margin-top: .4mm }
+
+  .skills { display: grid; grid-template-columns: 1fr 1fr 1fr 34mm; gap: 5mm; align-items: start }
+  .skills h3 { margin: 0 0 .8mm; font-size: 10pt; font-weight: 400; text-decoration: underline; text-underline-offset: 2px }
+  .skills ul { list-style: none; margin: 0; padding: 0; font-size: 8.8pt; line-height: 1.35 }
+  .skills img { width: 27mm; margin: -12mm 0 0 6mm; image-rendering: pixelated }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <div>
+      <h1>Saulo Filho</h1>
+      <p class="role">Software &amp; cybersecurity engineer</p>
+    </div>
+    <div class="contact">
+      github.com/saulofilho<br>
+      linkedin.com/in/saulofilho
+      <span class="site">→ saulofilho.github.io/portfolio</span>
+    </div>
+  </header>
+
+  <section>
+    <h2>Profile</h2>
+    <div class="profile">
+      <p>Born in 1988 in Cuiabá, I’ve been <b>hacking computers</b> since a Pentium 233, DOS and a stack of floppy disks. Over <b>25 years in tech</b>: networks, hardware, then software.</p>
+      <p>Today I build <b>security tools for LLMs and APIs</b>: pentest planners, agent evals, static analysis. Mostly <b>open source</b>, and I’m doing a master’s on social engineering and cybersecurity.</p>
+      <p>Before code, years <b>writing ads</b> for Uber, Unilever, FIAT, Saraiva and Bradesco. I also write <b>firmware</b> for grooveboxes, make generative art and I’m writing a book about chaos.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+    <div class="rows">
+      <div class="row"><div class="when">Now</div><div class="what">Software &amp; cybersecurity engineer at <b>TOTVS</b><small>AppSec for APIs and AI agents: pentest and eval planning skills, two internal talks, articles for the engineering blog</small></div></div>
+      <div class="row"><div class="when">2021</div><div class="what">Software engineer at <b>FERRERI</b> and <b>GREY</b>, São Paulo<small>Ruby and Python; P&amp;G, Volvo, HBO, Avianca, GSK</small></div></div>
+      <div class="row"><div class="when">2017-2021</div><div class="what">Founder and full stack developer at <b>BUENA VISTA LAB</b><small>Freelance studio: stores and sites for Brastemp, Deco, FFWD and others; full stack for FECMT and DropSmart</small></div></div>
+      <div class="row"><div class="when">2011-2017</div><div class="what">Copywriter and developer at <b>NBS</b>, <b>FBIZ</b>, <b>PEREIRA &amp; O’DELL</b>, <b>PUBLICIS</b>, <b>MCGARRYBOWEN</b>, São Paulo<small>Campaigns and digital for Uber, Unilever, FIAT, Saraiva, Pernod Ricard, Bradesco, Unicef; OneBigAgency, Amsterdam</small></div></div>
+      <div class="row"><div class="when">2009-2010</div><div class="what">Designer at <b>GENIUS PUBLICIDADE</b>, Cuiabá<small>Print and digital design</small></div></div>
+      <div class="row"><div class="when">2004-2009</div><div class="what">IT technician at <b>SECC</b>, Cuiabá<small>Started as a teenage apprentice: networks, hardware, MS-DOS servers and PHP</small></div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Studies</h2>
+    <div class="rows">
+      <div class="row"><div class="when">Now</div><div class="what"><b>Master’s degree</b><br>Social engineering and cybersecurity</div></div>
+      <div class="row"><div class="when">2019-2020</div><div class="what"><b>ROCKETSEAT</b><br>Full stack development (JavaScript, React, Node)</div></div>
+      <div class="row"><div class="when">2010-2012</div><div class="what"><b>MIAMI AD SCHOOL</b><br>Postgraduate in creativity and copywriting, São Paulo</div></div>
+      <div class="row"><div class="when">2006-2010</div><div class="what"><b>UNIVAG</b><br>Bachelor in Social Communication, advertising, Cuiabá</div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <div class="skills">
+      <div>
+        <h3>Security</h3>
+        <ul><li>appsec - pentest planning</li><li>LLM red teaming - evals</li><li>SAST - OWASP</li><li>supply chain - SBOM</li><li>networks - hardware</li></ul>
+      </div>
+      <div>
+        <h3>Engineering</h3>
+        <ul><li>ruby - rails - python</li><li>javascript - react - node</li><li>C (embedded firmware)</li><li>docker - bigquery - git</li><li>AI tooling and agents</li></ul>
+      </div>
+      <div>
+        <h3>Creative</h3>
+        <ul><li>webgl - glsl - canvas</li><li>generative art</li><li>arduino - synths</li><li>pixel art - retro games</li><li>copywriting</li></ul>
+      </div>
+      <img src="flower.png" alt="">
+    </div>
+  </section>
+
+</div>
+</body>
+</html>

@@ -11,7 +11,7 @@ Saulo Filho's personal site: security tools for AI and the web, firmware for gro
 - **About:** the home page opens straight on the intro.
 - **Work:** projects grouped into Studies, Planning and generation, Analysis and detection, Offensive, Firmware (M-VAVE FM-1 and SMK-37 Pro), Games, Apps, Talks, Client work and Advertising.
 - **Writing:** the 5 most recent blog posts. The full list is on `blog.html`, grouped by year.
-- **Let’s connect:** LinkedIn, GitHub, Writing and 押忍.
+- **Let’s connect:** LinkedIn, GitHub, CV, Writing and 押忍.
 - **押忍** (`osu.html`): a Matrix-style terminal that reads back what your browser hands to any site without asking: IP, provider and rough location, system, GPU, screen, language and timezone, battery, installed fonts, a fingerprint ID and, live, your cursor, clicks and keys. It ends on the ASCII drawing. Nothing is stored; only the IP lookup leaves the browser (geojs.io, with ipwho.is and ipinfo.io as fallbacks). Enter or space skips the animation, Esc goes home.
 
 ## Projects
@@ -122,6 +122,7 @@ All posts: https://saulofilho.github.io/portfolio/blog.html
 
 - [LinkedIn](https://www.linkedin.com/in/saulofilho/)
 - [GitHub](https://github.com/saulofilho)
+- [CV (PDF)](https://saulofilho.github.io/portfolio/cv/cv_saulo_filho_en.pdf)
 - [押忍](https://saulofilho.github.io/portfolio/osu.html)
 
 ## Colors
@@ -197,6 +198,7 @@ Posts are built in the browser, and social networks don't run JavaScript. So a l
 | `styles.css` | Site styles: Inter Tight and JetBrains Mono, colors derived from `--bg` and `--fg` |
 | `sw.js` | Removes the service worker and cache left by the old portfolio |
 | `assets/` | Icons (favicon, iOS, Android) and `og.png` |
+| `cv/` | The CV as a PDF and the HTML it is printed from (`cv_saulo_filho_en.html`) |
 | `posts/` | The blog posts (translations in `posts/en/`) |
 | `.nojekyll` | Stops Jekyll from turning the `.md` files into HTML |
 

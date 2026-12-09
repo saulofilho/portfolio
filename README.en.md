@@ -22,7 +22,7 @@ Saulo Filho's personal site: security tools for AI and the web, firmware for gro
 - [support-your-localhost](https://github.com/saulofilho/support-your-localhost): a hub of security tools that run 100% on your own machine. No cloud, no account, and your targets stay with you.
 - [Software Engineer Atlas](https://saulofilho.github.io/software-engineer-txt/): study notes, docs and papers on software engineering, from algorithms and system design to MCP and LGPD.
 - [ACID ENGINEER](https://saulofilho.github.io/acid-engineer/): a study synth for understanding how modern multi-engine synths work: one C++ core that plays in the browser through WebAssembly and in a DAW as a VST3/AU plugin. Glitch, acid and the 1970s. In progress.
-- [paper-kit](https://github.com/saulofilho/paper-kit): technical papers from HTML, in the 1990s ACM SIGGRAPH look or the Brazilian ABNT norm, with figures drawn by script and checks for every number. Also a Claude Code skill.
+- [paper-kit](https://saulofilho.github.io/paper-kit/): technical papers from HTML, in the 1990s ACM SIGGRAPH look or the Brazilian ABNT norm, with figures drawn by script and checks for every number. Also a Claude Code skill.
 - [O rito](https://saulofilho.github.io/rito-academico/): an open guide, in Portuguese, to how a researcher is made in Brazil, from undergraduate research to the postdoc: the stages, the grants, the funnel in public CAPES and CNPq data, and the rules nobody writes down. In progress.
 
 ### Planning and generation (no LLM)
@@ -38,7 +38,7 @@ Saulo Filho's personal site: security tools for AI and the web, firmware for gro
 - [SecScan](https://secscan.ai.studio/): an AppSec suite: SAST, a secrets matrix, data flow and a quality gate, with SARIF output.
 - [WebAudit Pro](https://webauditpro.ai.studio/): audits a website for security, SEO, performance, accessibility and privacy, with reports and visual diffs.
 - [Exposure Canary](https://saulofilho.github.io/exposure-canary/): plants canary tokens (URL, DNS, email) on assets you own and tells you when, and by whom, each one was touched.
-- [agent-eval-loop](https://github.com/saulofilho/agent-eval-loop): a local loop to improve LLM agents: collect traces, score them, build datasets, run the suite, change the prompt, compare. A SQLite file in your project, no account. In progress.
+- [agent-eval-loop](https://saulofilho.github.io/agent-eval-loop/): a local loop to improve LLM agents: collect traces, score them, build datasets, run the suite against the live agent, change the prompt, compare. A SQLite file in your project, no account, and a plugin (MCP and skills) for coding agents. In progress.
 
 ### Offensive (authorized use only)
 
@@ -74,7 +74,7 @@ Saulo Filho's personal site: security tools for AI and the web, firmware for gro
 - [ASCII///LAB](https://saulofilho.github.io/ascii/): turns images, animated GIFs, video and your webcam into ASCII art in the browser, and exports it as text, PNG or an animated GIF.
 - [RASTER GIF](https://saulofilho.github.io/raster-gif/): makes looping glitch-raster GIFs in the browser: moiré stripes, a tiny palette, black sync bars and torn lines.
 - [CHROME BLEED](https://saulofilho.github.io/chrome-bleed/): six live WebGL loops on a black page, where every shape bleeds into a full spectrum. Edit each loop in the browser and export it as a seamless GIF.
-- [SCRYER](https://github.com/saulofilho/scryer): a video feedback visualizer in the browser: two channels, an analog-style feedback loop on the GPU, audio-reactive modulation, MIDI learn, and a recorder that feeds its own output back in.
+- [SCRYER](https://saulofilho.github.io/scryer/): a video feedback visualizer in the browser: two channels, an analog-style feedback loop on the GPU, audio-reactive modulation, MIDI learn, and a recorder that feeds its own output back in.
 
 ### Papers
 

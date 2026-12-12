@@ -76,6 +76,7 @@ Site pessoal de Saulo Filho: ferramentas de segurança para IA e web, firmwares 
 - [CHROME BLEED](https://saulofilho.github.io/chrome-bleed/): seis loops em WebGL ao vivo numa página preta, em que cada forma escorre num espectro completo. Dá para editar cada loop no navegador e exportar como GIF sem emenda.
 - [SCRYER](https://saulofilho.github.io/scryer/): um visualizador de feedback de vídeo no navegador: dois canais, um loop de feedback com cara de analógico na GPU, modulação que reage ao áudio, MIDI learn e um gravador que devolve a própria saída para a entrada.
 - [Back to 1985](https://saulofilho.github.io/back-to-1985/): uma ode ao desktop de janelas de 1985, feita do zero para o navegador: janelas lado a lado que nunca se sobrepõem, 640 × 350 em preto e branco puro, com fonte, ícones e ponteiro próprios. Não é um emulador. Em andamento.
+- [DITHER FLORA](https://saulofilho.github.io/flora/): espécimes em pixel que crescem a partir de código: manchas, estrelas, espirais, explosões e células desenhadas por campos escalares, faixas de contorno e dither ordenado numa grade minúscula. Nenhuma imagem pronta; cada sorteio é um espécime novo.
 
 ### Papers
 

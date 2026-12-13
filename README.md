@@ -1,238 +1,240 @@
-# Portfólio · Saulo Filho
+# Portfolio · Saulo Filho
 
-**Português** · [English](README.en.md)
+**English** · [Português](README.pt-BR.md)
 
-Site pessoal de Saulo Filho: ferramentas de segurança para IA e web, firmwares para grooveboxes e um blog.
+Saulo Filho's personal site: security tools for AI and the web, firmware for grooveboxes, and a blog.
 
-**No ar:** https://saulofilho.github.io/portfolio/
+**Live:** https://saulofilho.github.io/portfolio/
 
-## Seções
+## Sections
 
-- **About:** a home abre direto na apresentação.
-- **Work:** projetos agrupados em Studies, Planning and generation, Analysis and detection, Offensive, Firmware (M-VAVE FM-1 e SMK-37 Pro), Games, Apps, Papers, Talks, Client work e Advertising.
-- **Writing:** os 5 posts mais recentes do blog. A lista completa fica em `blog.html`, agrupada por ano.
-- **Let’s connect:** LinkedIn, GitHub, CV, Writing e 押忍.
-- **押忍** (`osu.html`): um terminal estilo Matrix que lê em voz alta o que o navegador entrega a qualquer site, sem pedir permissão: IP, provedor e cidade aproximada, sistema, GPU, tela, idioma e fuso, bateria, fontes instaladas, um ID de fingerprint e, ao vivo, cursor, cliques e teclas. No fim aparece o desenho em ASCII. Nada é guardado; só a consulta de IP sai do navegador (geojs.io, com ipwho.is e ipinfo.io de reserva). Enter ou espaço pulam a animação, Esc volta para a home.
+- **About:** the home page opens straight on the intro.
+- **Work:** projects grouped into Studies, Planning and generation, Analysis and detection, Offensive, Firmware (M-VAVE FM-1 and SMK-37 Pro), Games, Apps, Papers, Talks, Client work and Advertising.
+- **Writing:** the 5 most recent blog posts. The full list is on `blog.html`, grouped by year.
+- **Let’s connect:** LinkedIn, GitHub, CV, Writing and 押忍.
+- **押忍** (`osu.html`): a Matrix-style terminal that reads back what your browser hands to any site without asking: IP, provider and rough location, system, GPU, screen, language and timezone, battery, installed fonts, a fingerprint ID and, live, your cursor, clicks and keys. It ends on the ASCII drawing. Nothing is stored; only the IP lookup leaves the browser (geojs.io, with ipwho.is and ipinfo.io as fallbacks). Enter or space skips the animation, Esc goes home.
 
-## Projetos
+## Projects
 
 ### Studies
 
-- [prompt-engineering-ptbr](https://saulofilho.github.io/prompt-engineering-ptbr/): prompts escritos em português são legítimos e não precisam de tradução para serem levados a sério.
-- [support-your-localhost](https://github.com/saulofilho/support-your-localhost): um hub de ferramentas de segurança que rodam 100% na sua máquina. Sem nuvem, sem conta, sem enviar seus alvos para ninguém.
-- [Software Engineer Atlas](https://saulofilho.github.io/software-engineer-txt/): anotações de estudo, docs e papers sobre engenharia de software, de algoritmos e system design a MCP e LGPD.
-- [ACID ENGINEER](https://saulofilho.github.io/acid-engineer/): um sintetizador de estudo para entender como funcionam os synths modernos de vários motores: um único núcleo em C++ que toca no navegador via WebAssembly e numa DAW como plugin VST3/AU. Glitch, acid e anos 1970. Em andamento.
-- [paper-kit](https://saulofilho.github.io/paper-kit/): artigos técnicos a partir de HTML, no visual ACM SIGGRAPH dos anos 1990 ou na norma ABNT, com figuras geradas por script e checagem de cada número. Também é uma skill do Claude Code.
-- [O rito](https://saulofilho.github.io/rito-academico/): um guia aberto sobre como se forma uma pesquisadora ou um pesquisador no Brasil, da iniciação científica ao pós-doutorado: as etapas, as bolsas, o funil nos dados públicos da CAPES e do CNPq e as regras que ninguém escreve. Em andamento.
+- [prompt-engineering-ptbr](https://saulofilho.github.io/prompt-engineering-ptbr/): prompts written in Portuguese are legitimate, and they don’t need a translation to be taken seriously.
+- [support-your-localhost](https://github.com/saulofilho/support-your-localhost): a hub of security tools that run 100% on your own machine. No cloud, no account, and your targets stay with you.
+- [Software Engineer Atlas](https://saulofilho.github.io/software-engineer-txt/): study notes, docs and papers on software engineering, from algorithms and system design to MCP and LGPD.
+- [ACID ENGINEER](https://saulofilho.github.io/acid-engineer/): a study synth for understanding how modern multi-engine synths work: one C++ core that plays in the browser through WebAssembly and in a DAW as a VST3/AU plugin. Glitch, acid and the 1970s. In progress.
+- [paper-kit](https://saulofilho.github.io/paper-kit/): technical papers from HTML, in the 1990s ACM SIGGRAPH look or the Brazilian ABNT norm, with figures drawn by script and checks for every number. Also a Claude Code skill.
+- [O rito](https://saulofilho.github.io/rito-academico/): an open guide, in Portuguese, to how a researcher is made in Brazil, from undergraduate research to the postdoc: the stages, the grants, the funnel in public CAPES and CNPq data, and the rules nobody writes down. In progress.
 
-### Planning and generation (sem LLM)
+### Planning and generation (no LLM)
 
-- [agent-eval-planner](https://saulofilho.github.io/agent-eval-planner/): lê o contrato de um agente (system prompt, ferramentas, regras de fora do escopo) e monta um pacote de evals: prompts de ataque, critérios de passa/falha, uma suíte JSONL e correções.
-- [agent-eval-planner-python](https://saulofilho.github.io/agent-eval-planner-python/): a versão em Python, com a mesma saída. Também roda no GitHub Actions.
-- [security-pentest-planner](https://saulofilho.github.io/security-pentest-planner/): transforma specs OpenAPI, código ou design docs num plano de pentest: vetores de ataque, payloads, correções e RFCs para os itens estruturais.
-- [security-pentest-planner-python](https://saulofilho.github.io/security-pentest-planner-python/): a versão em Python: escopo, engajamento, riscos do contrato, plano, correções e RFCs seletivos.
-- [routes_api_spec_generator](https://saulofilho.github.io/routes_api_spec_generator/): lê as rotas e os controllers de uma API Rails e escreve request specs do rswag. Não precisa de arquivo OpenAPI.
+- [agent-eval-planner](https://saulofilho.github.io/agent-eval-planner/): reads an agent’s contract (system prompt, tools, out-of-scope rules) and builds an eval pack: attack prompts, pass/fail criteria, a JSONL suite and fixes.
+- [agent-eval-planner-python](https://saulofilho.github.io/agent-eval-planner-python/): the Python port, with the same output. Also runs in GitHub Actions.
+- [security-pentest-planner](https://saulofilho.github.io/security-pentest-planner/): turns OpenAPI specs, code or design docs into a pentest plan: attack vectors, payloads, fixes and RFCs for the structural ones.
+- [security-pentest-planner-python](https://saulofilho.github.io/security-pentest-planner-python/): the Python port: scope, engagement, contract risks, plan, fixes and selective RFCs.
+- [routes_api_spec_generator](https://saulofilho.github.io/routes_api_spec_generator/): reads a Rails API’s routes and controllers and writes rswag request specs. No OpenAPI file needed.
 
 ### Analysis and detection
 
-- [SecScan](https://secscan.ai.studio/): uma suíte de AppSec: SAST, matriz de segredos, fluxo de dados e quality gate, com saída em SARIF.
-- [WebAudit Pro](https://webauditpro.ai.studio/): audita um site em segurança, SEO, performance, acessibilidade e privacidade, com relatórios e diffs visuais.
-- [Exposure Canary](https://saulofilho.github.io/exposure-canary/): planta canary tokens (URL, DNS, e-mail) em ativos seus e avisa quando, e por quem, cada um foi tocado.
-- [agent-eval-loop](https://saulofilho.github.io/agent-eval-loop/): um ciclo local para melhorar agentes de LLM: coleta traces, pontua, monta datasets, roda a suíte contra o agente de verdade, muda o prompt e compara. Um arquivo SQLite no seu projeto, sem conta, e um plugin (MCP e skills) para agentes de código. Em andamento.
+- [SecScan](https://secscan.ai.studio/): an AppSec suite: SAST, a secrets matrix, data flow and a quality gate, with SARIF output.
+- [WebAudit Pro](https://webauditpro.ai.studio/): audits a website for security, SEO, performance, accessibility and privacy, with reports and visual diffs.
+- [Exposure Canary](https://saulofilho.github.io/exposure-canary/): plants canary tokens (URL, DNS, email) on assets you own and tells you when, and by whom, each one was touched.
+- [agent-eval-loop](https://saulofilho.github.io/agent-eval-loop/): a local loop to improve LLM agents: collect traces, score them, build datasets, run the suite against the live agent, change the prompt, compare. A SQLite file in your project, no account, and a plugin (MCP and skills) for coding agents. In progress.
 
-### Offensive (só com autorização)
+### Offensive (authorized use only)
 
-- [scopehound](https://saulofilho.github.io/scopehound/): um agente de pentest com humano no loop. Escopo e limites ficam numa camada que o modelo não alcança, e toda ação é registrada.
-- [pentest-harness](https://saulofilho.github.io/pentest-harness/): orquestração com LangGraph para trabalho de AppSec autorizado, com guarda de escopo, aprovação humana e dry-run ligado por padrão.
-- [hackbot](https://saulofilho.github.io/hackbot/): um agente ReAct que escolhe ferramentas de segurança contra um alvo autorizado, com guarda de escopo e botão de desligar.
-- [Caipora](https://saulofilho.github.io/caipora/): red teaming de LLMs e agentes com sotaque brasileiro: ataques em português, detecção de CPF, CNPJ e Pix, um honeypot de agentes e auditoria de servidores MCP.
+- [scopehound](https://saulofilho.github.io/scopehound/): a human-in-the-loop pentest agent. Scope and limits live in a layer the model can’t touch, and every action is logged.
+- [pentest-harness](https://saulofilho.github.io/pentest-harness/): LangGraph orchestration for authorized AppSec work, with a scope guard, a human approval gate and dry-run on by default.
+- [hackbot](https://saulofilho.github.io/hackbot/): a ReAct agent that picks security tools against an authorized target, with a scope guard and a kill switch.
+- [Caipora](https://saulofilho.github.io/caipora/): red teaming for LLMs and agents with a Brazilian accent: Portuguese attacks, CPF, CNPJ and Pix detection, an agent honeypot and MCP server audits.
 
-### Firmware (M-VAVE FM-1 e SMK-37 Pro)
+### Firmware (M-VAVE FM-1 and SMK-37 Pro)
 
-- [COQUÍ](https://saulofilho.github.io/coqui-fm1/): uma groovebox latina: congas, bongôs, timbales, güiro e clave, mais um botão HUMAN que solta a mão do sequenciador. [![Firmware Hub](https://img.shields.io/badge/Firmware_Hub-%E2%9C%93-0a0a0a)](https://thefirmwarehub.com/firmware/coqui/)
-- [BAILE](https://saulofilho.github.io/baile-fm1/): um tracker de funk: tamborzão, Volt Mix, funk 150, mandelão e brega funk, seis faixas, patterns encadeados numa música e 64 efeitos ao vivo. [![Firmware Hub](https://img.shields.io/badge/Firmware_Hub-%E2%9C%93-0a0a0a)](https://thefirmwarehub.com/firmware/baile/)
-- [RIDDIM](https://saulofilho.github.io/riddim-fm1/): um firmware de roots reggae: one drop, rockers, steppers e dub, uma banda inteira sintetizada no FM-1 e uma mesa de dub para fazer a versão enquanto a música toca.
-- [Afterglow](https://github.com/saulofilho/afterglow-fm1): um visualizador ao vivo para qualquer FM-1: som, notas, clock e botões, desenhados como painéis de linhas diagonais que caem. Em andamento.
-- [Spectral Relief](https://saulofilho.github.io/spectral-relief/): um estudo de visualizador de música para sintetizadores: o espectro do som desenhado como uma cordilheira em meio-tom, para o FM-1 e o Ableton Live.
-- [FLIPERAMA](https://github.com/saulofilho/fliperama-fm1): um fliperama de bairro dentro do FM-1: seis chips de som, cada um com um jogo original que a própria música joga. Em desenvolvimento inicial.
-- [Medieval Monsters Sounds](https://saulofilho.github.io/medieval-monsters-sounds/): uma groovebox em que os monstros das margens de um livro medieval tocam na banda. A tela é um fólio iluminado, e cada fera só se mexe quando a sua faixa soa. [![Firmware Hub](https://img.shields.io/badge/Firmware_Hub-%E2%9C%93-0a0a0a)](https://thefirmwarehub.com/firmware/medievalmonsterssounds/)
-- [COLD CASE](https://saulofilho.github.io/cold-case-fm1/): lo-fi noir: uma cidade em preto e branco na chuva, desenhada em 1-bit, onde uma banda de jazz noir toca o caso e cada parte da música é uma cena. Em andamento.
-- [GL!TCH](https://saulofilho.github.io/glitch/): uma groovebox neon-noir com seis escalas cyber e sete fontes de som. Roda no navegador, sem precisar do aparelho. [![Firmware Hub](https://img.shields.io/badge/Firmware_Hub-%E2%9C%93-0a0a0a)](https://thefirmwarehub.com/firmware/glitch/)
-- [SANFONA](https://github.com/saulofilho/sanfona-firmware): transforma o teclado M-VAVE SMK-37 Pro numa sanfona de forró: as teclas são a mão direita, os pads os baixos e um fader o fole, com um trio de zabumba e triângulo. Em planejamento.
-- [synth-firmware](https://saulofilho.github.io/synth-firmware/): um plugin do Claude Code que empacota o método do COQUÍ para criar o próximo firmware do FM-1.
+- [COQUÍ](https://saulofilho.github.io/coqui-fm1/): a Latin groovebox: congas, bongos, timbales, güiro and clave, plus a HUMAN knob that loosens the sequencer’s grip. [![Firmware Hub](https://img.shields.io/badge/Firmware_Hub-%E2%9C%93-0a0a0a)](https://thefirmwarehub.com/firmware/coqui/)
+- [BAILE](https://saulofilho.github.io/baile-fm1/): a funk tracker: tamborzão, Volt Mix, funk 150, mandelão and brega funk, six tracks, patterns chained into a song and 64 live effects. [![Firmware Hub](https://img.shields.io/badge/Firmware_Hub-%E2%9C%93-0a0a0a)](https://thefirmwarehub.com/firmware/baile/)
+- [RIDDIM](https://saulofilho.github.io/riddim-fm1/): a roots reggae firmware: one drop, rockers, steppers and dub, a whole band synthesized on the FM-1 and a dub desk to version the tune while it plays.
+- [Afterglow](https://github.com/saulofilho/afterglow-fm1): a live visualizer for any FM-1: its sound, notes, clock and knobs, drawn as falling panels of diagonal lines. In progress.
+- [Spectral Relief](https://saulofilho.github.io/spectral-relief/): a music visualizer study for synths: the sound spectrum drawn as a halftone mountain range, for the FM-1 and Ableton Live.
+- [FLIPERAMA](https://github.com/saulofilho/fliperama-fm1): a neighbourhood arcade inside the FM-1: six sound chips, each with its own original game that the music plays by itself. In early development.
+- [Medieval Monsters Sounds](https://saulofilho.github.io/medieval-monsters-sounds/): a groovebox where the monsters in the margins of a medieval book play the band. The screen is an illuminated folio, and a beast moves only when its track sounds. [![Firmware Hub](https://img.shields.io/badge/Firmware_Hub-%E2%9C%93-0a0a0a)](https://thefirmwarehub.com/firmware/medievalmonsterssounds/)
+- [COLD CASE](https://saulofilho.github.io/cold-case-fm1/): lo-fi noir: a black-and-white city in the rain, drawn in 1-bit, where a noir jazz band plays the case and every part of the song is a scene. In progress.
+- [GL!TCH](https://saulofilho.github.io/glitch/): a neon-noir groovebox with six cyber scales and seven sound sources. It boots in your browser, no device needed. [![Firmware Hub](https://img.shields.io/badge/Firmware_Hub-%E2%9C%93-0a0a0a)](https://thefirmwarehub.com/firmware/glitch/)
+- [SANFONA](https://github.com/saulofilho/sanfona-firmware): turns the M-VAVE SMK-37 Pro keyboard into a forró accordion: the keys are the right hand, the pads the basses, a fader the bellows, with a zabumba and triangle trio. In planning.
+- [synth-firmware](https://saulofilho.github.io/synth-firmware/): a Claude Code plugin that packages the COQUÍ method for building the next FM-1 firmware.
 
-### Games (em desenvolvimento)
+### Games (in development)
 
-- [Hound.exe](https://saulofilho.github.io/hound-exe/): um metroidvania de ação em 1-bit dentro de um computador infectado. Você é o cão do scopehound, farejando e caçando bugs pasta por pasta até o kernel. Previsto para a Steam.
+- [Hound.exe](https://saulofilho.github.io/hound-exe/): a 1-bit action metroidvania inside an infected computer. You play the hound from scopehound, sniffing and blasting bugs folder by folder down to the kernel. Planned for Steam.
 
 ### Apps
 
-- [MaréSegura](https://mare-segura.ai.studio/): previsão de marés em tempo real, dados do oceano ao vivo, alertas de folga sob a quilha e cartas náuticas que funcionam totalmente offline.
-- [Filtro EGA Dither](https://saulofilho.github.io/filtro-ega-dither/): transforma fotos em arte de jogo de PC do fim dos anos 80: pixels altos 1:2, paleta curta magenta e dither em xadrez.
-- [GERMINATE](https://saulofilho.github.io/germinate-c64/): uma intro de 256 bytes para o Commodore 64: um baião que brota de uma semente. Roda num C64 de verdade, no VICE e no navegador. Em andamento.
-- [SYNTH DESK](https://saulofilho.github.io/synth-desk/): aprenda a montar uma mesa de sintetizadores no navegador: ligue cabos entre os aparelhos desenhados e um juiz diz se a conexão funciona, e por quê. Em andamento.
-- [ASCII///LAB](https://saulofilho.github.io/ascii/): transforma imagens, GIFs animados, vídeo e a sua webcam em arte ASCII no navegador, e exporta como texto, PNG ou GIF animado.
-- [RASTER GIF](https://saulofilho.github.io/raster-gif/): faz GIFs em loop com raster glitch no navegador: listras de moiré, paleta minúscula, barras pretas de sincronia e linhas rasgadas.
-- [CHROME BLEED](https://saulofilho.github.io/chrome-bleed/): seis loops em WebGL ao vivo numa página preta, em que cada forma escorre num espectro completo. Dá para editar cada loop no navegador e exportar como GIF sem emenda.
-- [SCRYER](https://saulofilho.github.io/scryer/): um visualizador de feedback de vídeo no navegador: dois canais, um loop de feedback com cara de analógico na GPU, modulação que reage ao áudio, MIDI learn e um gravador que devolve a própria saída para a entrada.
-- [Back to 1985](https://saulofilho.github.io/back-to-1985/): uma ode ao desktop de janelas de 1985, feita do zero para o navegador: janelas lado a lado que nunca se sobrepõem, 640 × 350 em preto e branco puro, com fonte, ícones e ponteiro próprios. Não é um emulador. Em andamento.
-- [DITHER FLORA](https://saulofilho.github.io/flora/): espécimes em pixel que crescem a partir de código: manchas, estrelas, espirais, explosões e células desenhadas por campos escalares, faixas de contorno e dither ordenado numa grade minúscula. Nenhuma imagem pronta; cada sorteio é um espécime novo.
-- [GENERATION LOSS](https://github.com/saulofilho/generation-loss): passa fotos e vídeos por equipamento de vídeo simulado no navegador: uma câmera digital e o seu codec, um sinal NTSC, uma fita VHS num videocassete cansado, uma TV com defeito e um CRT. Cada etapa simula o aparelho, então os defeitos se somam como nos de verdade. Em planejamento.
+- [MaréSegura](https://mare-segura.ai.studio/): real-time tide forecasts, live ocean data, under-keel clearance alerts and nautical charts that work fully offline.
+- [Filtro EGA Dither](https://saulofilho.github.io/filtro-ega-dither/): turns photos into late-80s PC game art: tall 1:2 pixels, a short magenta palette and checkerboard dither.
+- [GERMINATE](https://saulofilho.github.io/germinate-c64/): a 256-byte intro for the Commodore 64: a baião that sprouts from a seed. It runs on a real C64, in VICE and in the browser. In progress.
+- [SYNTH DESK](https://saulofilho.github.io/synth-desk/): learn and set up a synth desk in the browser: patch cables between drawn devices and a judge tells you whether the connection works, and why. In progress.
+- [ASCII///LAB](https://saulofilho.github.io/ascii/): turns images, animated GIFs, video and your webcam into ASCII art in the browser, and exports it as text, PNG or an animated GIF.
+- [RASTER GIF](https://saulofilho.github.io/raster-gif/): makes looping glitch-raster GIFs in the browser: moiré stripes, a tiny palette, black sync bars and torn lines.
+- [CHROME BLEED](https://saulofilho.github.io/chrome-bleed/): six live WebGL loops on a black page, where every shape bleeds into a full spectrum. Edit each loop in the browser and export it as a seamless GIF.
+- [SCRYER](https://saulofilho.github.io/scryer/): a video feedback visualizer in the browser: two channels, an analog-style feedback loop on the GPU, audio-reactive modulation, MIDI learn, and a recorder that feeds its own output back in.
+- [Back to 1985](https://saulofilho.github.io/back-to-1985/): an ode to the 1985 windowing desktop, built from scratch for the browser: tiled windows that never overlap, 640 × 350 in pure black and white, with its own font, icons and pointer. Not an emulator. In progress.
+- [DITHER FLORA](https://saulofilho.github.io/flora/): pixel specimens grown from code: dithered blobs, stars, spirals, bursts and cells drawn by scalar fields, contour bands and ordered dither on a tiny grid. No image assets; every reroll is a new specimen.
+- [GENERATION LOSS](https://github.com/saulofilho/generation-loss): runs pictures and video through simulated video gear in the browser: a digital camera and its codec, an NTSC signal, a VHS tape in a tired deck, a glitching TV and a CRT. Each stage simulates the gear, so the artifacts combine the way real ones did. In planning.
 
 ### Papers
 
-- [GERMINATE: A Baião That Grows in 252 Bytes](https://saulofilho.github.io/germinate-c64/paper/): artigo técnico sobre uma intro de 252 bytes para o Commodore 64 em que um único relógio e um único LFSR comandam a música e um autômato celular de mil árvores.
-- [COLD CASE: A Noir Band and the City It Plays, on a Small Synthesizer](https://saulofilho.github.io/cold-case-fm1/paper/): artigo técnico sobre um firmware lo-fi noir para o M-VAVE FM-1 em que todo movimento na tela vem da música.
-- [ACID ENGINEER: One Synthesizer Core, Two Shells, and a Filter With a Face](https://saulofilho.github.io/acid-engineer/paper/): um núcleo de sintetizador em C++ compartilhado por uma página no navegador e um plugin de DAW, e um rosto cuja boca é a curva real do filtro.
+- [GERMINATE: A Baião That Grows in 252 Bytes](https://saulofilho.github.io/germinate-c64/paper/): a technical paper on a 252-byte Commodore 64 intro where one clock and one LFSR drive both the music and a cellular-automaton field of a thousand trees.
+- [COLD CASE: A Noir Band and the City It Plays, on a Small Synthesizer](https://saulofilho.github.io/cold-case-fm1/paper/): a technical paper on a lo-fi noir firmware for the M-VAVE FM-1 in which every motion on the screen comes from the music.
+- [ACID ENGINEER: One Synthesizer Core, Two Shells, and a Filter With a Face](https://saulofilho.github.io/acid-engineer/paper/): one C++ synth core shared by a browser page and a DAW plugin, and a face whose mouth is the real filter curve.
 
 ### Talks
 
-- [Evaluating agent guardrails](https://www.linkedin.com/feed/update/urn:li:activity:7515769221109358592/): como testar os limites de um agente de IA antes que ele chegue ao usuário, com o agent-eval-planner e três smoke tests de escopo, injeção e papel (TOTVS, out. 2026).
-- [From pentest to AI skill](https://www.linkedin.com/feed/update/urn:li:activity:7501618206013370370/): como um plano de estudos de cibersegurança virou uma skill de IA interna e reutilizável para planejar pentests, e onde a IA não pode substituir o AppSec. Com Rachel Bullmann (TOTVS, set. 2026).
+- [Evaluating agent guardrails](https://www.linkedin.com/feed/update/urn:li:activity:7515769221109358592/): how to test an AI agent’s limits before it reaches a user, with agent-eval-planner and three smoke tests for scope, injection and role (TOTVS, Oct 2026).
+- [From pentest to AI skill](https://www.linkedin.com/feed/update/urn:li:activity:7501618206013370370/): how a cybersecurity study plan became a reusable internal AI skill for pentest planning, and where AI must not replace AppSec. With Rachel Bullmann (TOTVS, Sep 2026).
 
 ### Client work (Buena Vista Lab)
 
-Trabalhos freelance pelo meu estúdio, [Buena Vista Lab](https://buenavistalab.com/). Clientes incluem Polícia Federal, Kibon, Uber, Gillette, Brastemp, Saraiva, Absolut e Deco Capinhas.
+Freelance work through my studio, [Buena Vista Lab](https://buenavistalab.com/). Clients include Polícia Federal, Kibon, Uber, Gillette, Brastemp, Saraiva, Absolut and Deco Capinhas.
 
-- [Brastemp B.blend Cápsulas](https://loja.bblend.com.br/): loja das primeiras cápsulas de drinks alcoólicos do Brasil (VTEX, full stack).
-- [Brastemp B.blend Máquinas](https://loja.bblend.com.br/maquinas): loja da máquina B.blend, que faz drinks, sucos e refrigerantes a partir de cápsulas (VTEX, full stack).
-- [DecoSkin](https://www.deco.com.br/): capinhas, películas e acessórios para celular (VTEX, full stack).
-- **LAR Home Decor**: loja de decoração (Shopify, full stack).
-- **ProductLab**: landing de uma plataforma de vendas para marcas pequenas venderem como os grandes players (Shopify, front end).
-- [FECMT](https://fecmt.org.br/): notícias e serviços da FECMT, a Federação de Educação e Cultura de Mato Grosso (Netlify CMS, full stack).
-- [Santa Contabilidade](https://santacontabilidade-pagina-de-materiais.netlify.app/): site de um escritório de contabilidade digital (Netlify CMS, full stack).
-- [Manual do Customer Success](https://manual-customer-success.vercel.app/): landing page de um curso online baseado no livro de Hiram Damin (landing page, full stack).
-- [FFWD](https://ffwd.com.br/): site de agência com cases, como os 50 anos da Malwee (Netlify CMS, full stack).
-- [Bad Company](https://github.com/saulofilho/badcompany): site de um estúdio criativo: branding, conteúdo e consultoria (site, full stack).
-- [WOGO Filmes](https://wogofilmes.com.br/): site de uma produtora de vídeo (Netlify CMS, full stack).
-- [Jessyca Creative](https://jessycasilva.work/): portfólio de uma criativa (Netlify CMS, full stack).
-- [Bendito Cheiro Art](https://github.com/saulofilho/benditocheiro): site de uma marca de artesanato (Netlify CMS, full stack).
-- [ZineTrip](https://github.com/saulofilho/zinetrip): um zine para rolar a tela (Netlify CMS, full stack).
-- [instaxmmrs](https://github.com/saulofilho/instaxmmrs): um mural de fotos instantâneas (Netlify CMS, full stack).
-- [spdwd](https://github.com/saulofilho/spdwd): site da marca Speedweed (site, full stack).
-- [Botanic Daily Data](https://github.com/saulofilho/green-home): app para montar seu próprio banco de dados da colheita, registrando e analisando os insumos (app, full stack).
+- [Brastemp B.blend Cápsulas](https://loja.bblend.com.br/): store for Brazil’s first alcoholic drink capsules (VTEX, full stack).
+- [Brastemp B.blend Máquinas](https://loja.bblend.com.br/maquinas): store for the B.blend machine that makes drinks, juices and sodas from capsules (VTEX, full stack).
+- [DecoSkin](https://www.deco.com.br/): phone cases, screen protectors and accessories (VTEX, full stack).
+- **LAR Home Decor**: home decor store (Shopify, full stack).
+- **ProductLab**: landing for a sales platform that lets small brands sell like the big players (Shopify, front end).
+- [FECMT](https://fecmt.org.br/): news and services for FECMT, the education and culture federation of Mato Grosso (Netlify CMS, full stack).
+- [Santa Contabilidade](https://santacontabilidade-pagina-de-materiais.netlify.app/): site for a digital accounting firm (Netlify CMS, full stack).
+- [Manual do Customer Success](https://manual-customer-success.vercel.app/): landing page for an online course based on Hiram Damin’s book (landing page, full stack).
+- [FFWD](https://ffwd.com.br/): agency site with case studies, like Malwee’s 50th anniversary (Netlify CMS, full stack).
+- [Bad Company](https://github.com/saulofilho/badcompany): site for a creative studio: branding, content and consultancy (site, full stack).
+- [WOGO Filmes](https://wogofilmes.com.br/): site for a video production company (Netlify CMS, full stack).
+- [Jessyca Creative](https://jessycasilva.work/): portfolio for a creative (Netlify CMS, full stack).
+- [Bendito Cheiro Art](https://github.com/saulofilho/benditocheiro): site for a handicraft brand (Netlify CMS, full stack).
+- [ZineTrip](https://github.com/saulofilho/zinetrip): a zine you scroll through (Netlify CMS, full stack).
+- [instaxmmrs](https://github.com/saulofilho/instaxmmrs): a wall of instant photos (Netlify CMS, full stack).
+- [spdwd](https://github.com/saulofilho/spdwd): brand site for Speedweed (site, full stack).
+- [Botanic Daily Data](https://github.com/saulofilho/green-home): an app for building your own harvest database by tracking and analyzing what goes in (app, full stack).
 
 ### Advertising (the old days)
 
-- **Kibon**: key visual em 3D: um picolé plantado num vaso e regado.
-- **Kibon Clock**: um relógio-picolé instalado numa praça de Campinas.
-- **Saraiva Pocket Books**: anúncio impresso: Vinte Mil Léguas Submarinas bordado num bolso de jeans.
-- **Absolut**: conceito de embalagem: frutas em bandejas transparentes no formato da garrafa.
-- **Uber**: UberTRIO, uma promoção dentro do app da Uber.
-- **Barber**: um site para assistir a entrevistas de emprego feitas numa barbearia e contratar os candidatos.
+- **Kibon**: 3D key visual: an ice cream bar planted in a pot and watered.
+- **Kibon Clock**: an ice-cream-bar clock installed on a square in Campinas.
+- **Saraiva Pocket Books**: print ad: Twenty Thousand Leagues Under the Sea embroidered on a jeans pocket.
+- **Absolut**: packaging concept: fruit in clear trays shaped like the bottle.
+- **Uber**: UberTRIO, a promo inside the Uber app.
+- **Barber**: a site where you could watch job interviews held in a barbershop, and hire the candidates.
 
-## Textos
+## Writing
 
-- [A sua Inteligência Artificial é inteligente?](https://saulofilho.github.io/portfolio/post.html?p=a-sua-inteligencia-artificial-e-inteligente) (31 ago. 2026), também no [Medium](https://medium.com/totvsdevelopers/a-sua-intelig%C3%AAncia-artificial-%C3%A9-inteligente-235709afd1ea)
-- [Transformando ruído do time em música para os ouvidos com o Docker](https://saulofilho.github.io/portfolio/post.html?p=transformando-ruido-do-time-em-musica-com-docker) (14 ago. 2026), também no [Medium](https://medium.com/totvsdevelopers/transformando-ru%C3%ADdo-do-time-em-m%C3%BAsica-para-os-ouvidos-com-o-docker-42af7206833a)
-- [Usando a inteligência artificial para atacar a própria API](https://saulofilho.github.io/portfolio/post.html?p=usando-ia-para-atacar-a-propria-api) (3 ago. 2026), também no [Medium](https://medium.com/totvsdevelopers/usando-a-intelig%C3%AAncia-artificial-para-atacar-a-pr%C3%B3pria-api-acc7c343eb69)
+Most posts are in Portuguese.
 
-Todos os textos: https://saulofilho.github.io/portfolio/blog.html
+- [A sua Inteligência Artificial é inteligente?](https://saulofilho.github.io/portfolio/post.html?p=a-sua-inteligencia-artificial-e-inteligente) (Aug 31, 2026), also on [Medium](https://medium.com/totvsdevelopers/a-sua-intelig%C3%AAncia-artificial-%C3%A9-inteligente-235709afd1ea)
+- [Transformando ruído do time em música para os ouvidos com o Docker](https://saulofilho.github.io/portfolio/post.html?p=transformando-ruido-do-time-em-musica-com-docker) (Aug 14, 2026), also on [Medium](https://medium.com/totvsdevelopers/transformando-ru%C3%ADdo-do-time-em-m%C3%BAsica-para-os-ouvidos-com-o-docker-42af7206833a)
+- [Usando a inteligência artificial para atacar a própria API](https://saulofilho.github.io/portfolio/post.html?p=usando-ia-para-atacar-a-propria-api) (Aug 3, 2026), also on [Medium](https://medium.com/totvsdevelopers/usando-a-intelig%C3%AAncia-artificial-para-atacar-a-pr%C3%B3pria-api-acc7c343eb69)
 
-## Contato
+All posts: https://saulofilho.github.io/portfolio/blog.html
+
+## Contact
 
 - [LinkedIn](https://www.linkedin.com/in/saulofilho/)
 - [GitHub](https://github.com/saulofilho)
 - [CV (PDF)](https://saulofilho.github.io/portfolio/cv/cv_saulo_filho_en.pdf)
 - [押忍](https://saulofilho.github.io/portfolio/osu.html)
 
-## Cores
+## Colors
 
-O botão **Colors**, no topo, abre um painel para escolher a cor do fundo e do texto, e também as fontes:
+The **Colors** button in the top bar opens a panel for picking the background and text colors, and the fonts too:
 
-- 11 estilos, adaptados do seletor de temas do [ACID ENGINEER](https://saulofilho.github.io/acid-engineer/), cada um com um par de cores e as suas fontes: Neon, C64, Win 95, Matrix, DOS, Cyberpunk, Phosphor (do GL!TCH), Noir (do COLD CASE), EGA (do Filtro EGA Dither), Proof (do Spectral Relief) e Caipora;
-- 8 combinações prontas, que trocam só as cores e mantêm as fontes do estilo escolhido (Paper, Lime, Cobalt, Bubblegum, Tomato, Mint, Grape, Butter);
-- cores livres, pelo seletor ou digitando o hex;
-- **Surprise me**, que sorteia um par com contraste de pelo menos 7:1;
-- **Reset**, que volta para o branco e preto, com Inter Tight e JetBrains Mono.
+- 11 styles, adapted from the theme picker in [ACID ENGINEER](https://saulofilho.github.io/acid-engineer/), each a color pair with its own fonts: Neon, C64, Win 95, Matrix, DOS, Cyberpunk, Phosphor (from GL!TCH), Noir (from COLD CASE), EGA (from Filtro EGA Dither), Proof (from Spectral Relief) and Caipora;
+- 8 ready-made pairs, which change only the colors and keep the fonts of the chosen style (Paper, Lime, Cobalt, Bubblegum, Tomato, Mint, Grape, Butter);
+- custom colors, from the picker or by typing a hex value;
+- **Surprise me**, which picks a random pair with at least 7:1 contrast;
+- **Reset**, which goes back to black on white, in Inter Tight and JetBrains Mono.
 
-O painel mostra o contraste do par escolhido. A escolha fica salva no navegador (`localStorage`, chave `colors`) e é aplicada pelo `theme.js`, no `<head>`, antes da página aparecer, sem piscar. As fontes de um estilo só são baixadas do Google Fonts quando ele é usado (ou quando o painel abre, para mostrar as amostras), e `font-size-adjust` iguala a altura de x de todas, para que as fontes pixeladas fiquem legíveis no mesmo tamanho. As outras cores do site (texto secundário, linhas, fundos de código) são derivadas dessas duas com `color-mix`.
+The panel shows the contrast of the chosen pair. The choice is saved in the browser (`localStorage`, key `colors`) and applied by `theme.js`, in the `<head>`, before the page paints, so there is no flash. A style's fonts are fetched from Google Fonts only when it is used (or when the panel opens, to show the samples), and `font-size-adjust` evens out their x-height, so the pixel fonts read at the same size. The site's other colors (secondary text, lines, code backgrounds) are derived from those two with `color-mix`.
 
 ## Blog
 
-Os posts ficam em `posts/`, um arquivo `.md` por post. Para publicar, crie o arquivo e dê push na `main`; não há lista para atualizar.
+Posts live in `posts/`, one `.md` file per post. To publish, add the file and push to `main`; there is no list to update.
 
 ```markdown
 ---
-title: Título do post
+title: Post title
 date: 2026-11-17
-description: Uma ou duas frases que aparecem na lista e abaixo do título.
+description: A sentence or two shown in the list and under the title.
 tags: [security, ai]
 lang: pt-BR
 ---
 
-Texto em Markdown. Cada `##` vira um item do índice do post.
+Markdown text. Each `##` becomes an entry in the post's index.
 ```
 
-- O nome do arquivo vira o endereço: `posts/meu-post.md` abre em `post.html?p=meu-post`.
-- Sem `title`, o primeiro `# Título` do texto é usado. Sem `date`, vale um prefixo `AAAA-MM-DD-` no nome do arquivo.
-- `lang` marca o idioma do post (o site é em inglês), o que ajuda leitores de tela e tradutores.
-- `draft: true` esconde o post. Arquivos que começam com `_` também ficam de fora (veja `posts/_template.md`).
-- Imagens podem ficar em `posts/` e ser referenciadas pelo caminho relativo.
-- Para quebrar a linha sem abrir um novo parágrafo, termine a linha com `\`.
-- Blocos de código ganham o nome da linguagem e um botão **Copy**. Títulos `##` e `###` ganham um link `#`.
-- O tempo de leitura é calculado a 220 palavras por minuto.
+- The file name becomes the address: `posts/my-post.md` opens at `post.html?p=my-post`.
+- Without `title`, the first `# Heading` in the text is used. Without `date`, a `YYYY-MM-DD-` prefix in the file name works.
+- `lang` sets the post's language (the site itself is in English), which helps screen readers and translators.
+- `draft: true` hides a post. Files whose names start with `_` are skipped too (see `posts/_template.md`).
+- Images can live in `posts/` and be referenced by relative path.
+- To break a line without starting a new paragraph, end the line with `\`.
+- Code blocks get a language label and a **Copy** button. `##` and `###` headings get a `#` link.
+- Reading time is counted at 220 words per minute.
 
-Para vídeos do YouTube, use uma capa clicável em vez de iframe:
+For YouTube videos, use a clickable thumbnail instead of an iframe:
 
 ```html
-<a class="video" href="https://www.youtube.com/watch?v=ID"><img src="https://i.ytimg.com/vi/ID/hqdefault.jpg" alt="Descrição do vídeo"><span class="play">▶ Ver no YouTube</span></a>
+<a class="video" href="https://www.youtube.com/watch?v=ID"><img src="https://i.ytimg.com/vi/ID/hqdefault.jpg" alt="What the video shows"><span class="play">▶ Watch on YouTube</span></a>
 ```
 
-Para Shorts (vertical), use `class="video short"`.
+For Shorts (vertical), use `class="video short"`.
 
-No GitHub Pages, a lista de posts vem da API do GitHub (`/repos/saulofilho/portfolio/contents/posts`). Localmente, vem da listagem de diretório do servidor. Se as duas falharem, o site tenta `posts/index.json` (`["arquivo.md", ...]`). A lista fica em cache durante a sessão do navegador.
+On GitHub Pages, the list of posts comes from the GitHub API (`/repos/saulofilho/portfolio/contents/posts`). Locally, it comes from the server's directory listing. If both fail, the site tries `posts/index.json` (`["file.md", ...]`). The list is cached for the browser session.
 
-### Tradução (PT / EN)
+### Translation (PT / EN)
 
-Os posts são escritos em português, e a tradução em inglês fica em `posts/en/`, com o mesmo nome de arquivo (`posts/en/meu-post.md`, com `lang: en` no front matter). Quando existe tradução, aparecem botões **PT / EN** na home, no blog e no próprio post; no post em inglês aparece o aviso "Translated from Portuguese".
+Posts are written in Portuguese, and the English translation lives in `posts/en/` under the same file name (`posts/en/my-post.md`, with `lang: en` in the front matter). When a translation exists, **PT / EN** buttons show up on the home page, the blog and the post itself; the English post carries a "Translated from Portuguese" note.
 
-- A escolha vem de `?lang=pt` ou `?lang=en` no endereço; depois, do que o visitante escolheu antes (guardado no navegador); por fim, do idioma do navegador: quem usa o navegador em português lê o original, os demais leem a tradução.
-- Post sem arquivo em `posts/en/` aparece sempre no original, sem botões.
-- A tradução não entra na lista de posts: a pasta `posts/en/` é lida só a partir do post original.
+- The choice comes from `?lang=pt` or `?lang=en` in the address; then from what the visitor picked before (saved in the browser); finally from the browser's language: Portuguese browsers read the original, everyone else reads the translation.
+- A post with no file in `posts/en/` always shows the original, with no buttons.
+- Translations don't enter the post list: `posts/en/` is only read from the original post.
 
-## Compartilhamento
+## Sharing
 
-Todas as páginas têm favicon, ícones para iOS e Android e as tags Open Graph e Twitter. Ao compartilhar um link, aparece `assets/og.png` (1200×630).
+Every page has a favicon, iOS and Android icons, and Open Graph and Twitter tags. A shared link shows `assets/og.png` (1200×630).
 
-Os posts são montados no navegador, e as redes sociais não executam JavaScript. Por isso, um link de post mostra a imagem e a descrição gerais do blog, não as do post.
+Posts are built in the browser, and social networks don't run JavaScript. So a link to a post shows the blog's general image and description, not the post's own.
 
-## Arquivos
+## Files
 
-| Arquivo | O que tem |
+| File | What it holds |
 | --- | --- |
-| `index.html` | Home: About, Work, Writing e contato |
-| `blog.html` | Todos os posts, agrupados por ano |
-| `post.html` | Página de um post |
-| `osu.html`, `osu.css`, `osu.js` | 押忍: o terminal que mostra os dados do visitante e termina no desenho em ASCII. Página independente, não usa `styles.css` nem `main.js` |
-| `blog.js` | Lê os `.md` de `posts/`, interpreta o front matter e renderiza com [marked](https://marked.js.org) |
-| `theme.js` | Estilos (cores e fontes) e aplicação da escolha salva antes da página aparecer |
-| `main.js` | Menu mobile, painel de cores e índice lateral |
-| `styles.css` | Estilos do site: Inter Tight e JetBrains Mono, cores derivadas de `--bg` e `--fg` |
-| `sw.js` | Remove o service worker e o cache deixados pelo portfólio antigo |
-| `assets/` | Ícones (favicon, iOS, Android) e `og.png` |
-| `cv/` | O CV em PDF e o HTML que gera o PDF (`cv_saulo_filho_en.html`) |
-| `posts/` | Os posts do blog (traduções em `posts/en/`) |
-| `.nojekyll` | Impede o Jekyll de converter os `.md` em HTML |
+| `index.html` | Home: About, Work, Writing and contact |
+| `blog.html` | All posts, grouped by year |
+| `post.html` | A single post |
+| `osu.html`, `osu.css`, `osu.js` | 押忍: the terminal that shows the visitor's data and ends on the ASCII drawing. Standalone, it doesn't use `styles.css` or `main.js` |
+| `blog.js` | Reads the `.md` files in `posts/`, parses the front matter and renders with [marked](https://marked.js.org) |
+| `theme.js` | Styles (colors and fonts), and applies the saved choice before the page paints |
+| `main.js` | Mobile menu, colors panel and side index |
+| `styles.css` | Site styles: Inter Tight and JetBrains Mono, colors derived from `--bg` and `--fg` |
+| `sw.js` | Removes the service worker and cache left by the old portfolio |
+| `assets/` | Icons (favicon, iOS, Android) and `og.png` |
+| `cv/` | The CV as a PDF and the HTML it is printed from (`cv_saulo_filho_en.html`) |
+| `posts/` | The blog posts (translations in `posts/en/`) |
+| `.nojekyll` | Stops Jekyll from turning the `.md` files into HTML |
 
-HTML, CSS e JavaScript puros, sem build.
+Plain HTML, CSS and JavaScript, no build step.
 
-## Rodar localmente
+## Run locally
 
 ```bash
 python3 -m http.server 4321
 ```
 
-Depois abra http://localhost:4321.
+Then open http://localhost:4321.
 
-## Publicação
+## Publishing
 
-GitHub Pages, a partir da raiz do branch `main`. Cada push na `main` atualiza o site em cerca de um minuto.
+GitHub Pages, from the root of the `main` branch. Each push to `main` updates the site in about a minute.
 
-## Histórico
+## History
 
-O portfólio anterior, feito em Gatsby, continua no histórico do Git (commit `38efa42`).
+The previous portfolio, built with Gatsby, is still in the Git history (commit `38efa42`).
 
-## Licença
+## License
 
 MIT.

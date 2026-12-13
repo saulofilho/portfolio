@@ -3,7 +3,8 @@
 (function () {
   const REPO = "saulofilho/portfolio";
   const BRANCH = "main";
-  const CACHE_KEY = "posts-v1";
+  const CACHE_KEY = "posts-v2";
+  const CACHE_MS = 5 * 60 * 1000; // a new post shows up within 5 minutes of the push
   const LANG_KEY = "post-lang";
   const LANGS = { pt: "Português", en: "English" };
 
@@ -23,8 +24,8 @@
 
   async function listFiles() {
     try {
-      const cached = sessionStorage.getItem(CACHE_KEY);
-      if (cached) return JSON.parse(cached);
+      const cached = JSON.parse(sessionStorage.getItem(CACHE_KEY) || "null");
+      if (cached && Date.now() - cached.t < CACHE_MS) return cached.files;
     } catch (_) {}
 
     let files = [];
@@ -53,7 +54,12 @@
       } catch (_) {}
     }
     files = [...new Set(files.filter((f) => f.endsWith(".md") && !f.startsWith("_")))];
-    try { sessionStorage.setItem(CACHE_KEY, JSON.stringify(files)); } catch (_) {}
+    // The GitHub API allows 60 requests an hour per visitor: keep the last good list for when it says no
+    try {
+      if (files.length) localStorage.setItem(CACHE_KEY, JSON.stringify(files));
+      else files = JSON.parse(localStorage.getItem(CACHE_KEY) || "[]");
+      sessionStorage.setItem(CACHE_KEY, JSON.stringify({ t: Date.now(), files }));
+    } catch (_) {}
     return files;
   }
 

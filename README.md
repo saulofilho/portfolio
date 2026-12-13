@@ -6,6 +6,12 @@ Saulo Filho's personal site: security tools for AI and the web, firmware for gro
 
 **Live:** https://saulofilho.github.io/portfolio/
 
+[![Live site](https://img.shields.io/badge/site-live-0a0a0a)](https://saulofilho.github.io/portfolio/) ![No build step](https://img.shields.io/badge/build-none-0a0a0a) ![License: MIT](https://img.shields.io/badge/license-MIT-0a0a0a)
+
+**At a glance:** 42 open source projects, 23 for clients · 4 firmwares accepted on [The Firmware Hub](https://thefirmwarehub.com/) · 6 packages on PyPI and RubyGems · 3 papers · 2 talks · plain HTML, CSS and JavaScript, no build step.
+
+**Contents:** [Sections](#sections) · [Projects](#projects) · [Packages](#packages) · [Writing](#writing) · [Contact](#contact) · [Colors](#colors) · [Blog](#blog) · [Files](#files) · [Run locally](#run-locally)
+
 ## Sections
 
 - **About:** the home page opens straight on the intro.
@@ -27,15 +33,15 @@ Saulo Filho's personal site: security tools for AI and the web, firmware for gro
 
 ### Planning and generation (no LLM)
 
-- [agent-eval-planner](https://saulofilho.github.io/agent-eval-planner/): reads an agent’s contract (system prompt, tools, out-of-scope rules) and builds an eval pack: attack prompts, pass/fail criteria, a JSONL suite and fixes.
-- [agent-eval-planner-python](https://saulofilho.github.io/agent-eval-planner-python/): the Python port, with the same output. Also runs in GitHub Actions.
-- [security-pentest-planner](https://saulofilho.github.io/security-pentest-planner/): turns OpenAPI specs, code or design docs into a pentest plan: attack vectors, payloads, fixes and RFCs for the structural ones.
-- [security-pentest-planner-python](https://saulofilho.github.io/security-pentest-planner-python/): the Python port: scope, engagement, contract risks, plan, fixes and selective RFCs.
-- [routes_api_spec_generator](https://saulofilho.github.io/routes_api_spec_generator/): reads a Rails API’s routes and controllers and writes rswag request specs. No OpenAPI file needed.
+- [agent-eval-planner](https://saulofilho.github.io/agent-eval-planner/): reads an agent’s contract (system prompt, tools, out-of-scope rules) and builds an eval pack: attack prompts, pass/fail criteria, a JSONL suite and fixes. [![RubyGems](https://img.shields.io/gem/v/agent_eval_planner?label=RubyGems&color=0a0a0a)](https://rubygems.org/gems/agent_eval_planner)
+- [agent-eval-planner-python](https://saulofilho.github.io/agent-eval-planner-python/): the Python port, with the same output. Also runs in GitHub Actions. [![PyPI](https://img.shields.io/pypi/v/agent-eval-planner?label=PyPI&color=0a0a0a)](https://pypi.org/project/agent-eval-planner/)
+- [security-pentest-planner](https://saulofilho.github.io/security-pentest-planner/): turns OpenAPI specs, code or design docs into a pentest plan: attack vectors, payloads, fixes and RFCs for the structural ones. [![RubyGems](https://img.shields.io/gem/v/security_pentest_planner?label=RubyGems&color=0a0a0a)](https://rubygems.org/gems/security_pentest_planner)
+- [security-pentest-planner-python](https://saulofilho.github.io/security-pentest-planner-python/): the Python port: scope, engagement, contract risks, plan, fixes and selective RFCs. [![PyPI](https://img.shields.io/pypi/v/security-pentest-planner?label=PyPI&color=0a0a0a)](https://pypi.org/project/security-pentest-planner/)
+- [routes_api_spec_generator](https://saulofilho.github.io/routes_api_spec_generator/): reads a Rails API’s routes and controllers and writes rswag request specs. No OpenAPI file needed. [![RubyGems](https://img.shields.io/gem/v/routes_api_spec_generator?label=RubyGems&color=0a0a0a)](https://rubygems.org/gems/routes_api_spec_generator)
 
 ### Analysis and detection
 
-- [SecScan](https://secscan.ai.studio/): an AppSec suite: SAST, a secrets matrix, data flow and a quality gate, with SARIF output.
+- [SecScan](https://secscan.ai.studio/): an AppSec suite: SAST, a secrets matrix, data flow and a quality gate, with SARIF output. [![RubyGems](https://img.shields.io/gem/v/secscan?label=RubyGems&color=0a0a0a)](https://rubygems.org/gems/secscan)
 - [WebAudit Pro](https://webauditpro.ai.studio/): audits a website for security, SEO, performance, accessibility and privacy, with reports and visual diffs.
 - [Exposure Canary](https://saulofilho.github.io/exposure-canary/): plants canary tokens (URL, DNS, email) on assets you own and tells you when, and by whom, each one was touched.
 - [agent-eval-loop](https://saulofilho.github.io/agent-eval-loop/): a local loop to improve LLM agents: collect traces, score them, build datasets, run the suite against the live agent, change the prompt, compare. A SQLite file in your project, no account, and a plugin (MCP and skills) for coding agents. In progress.
@@ -121,10 +127,26 @@ Freelance work through my studio, [Buena Vista Lab](https://buenavistalab.com/).
 - **Uber**: UberTRIO, a promo inside the Uber app.
 - **Barber**: a site where you could watch job interviews held in a barbershop, and hire the candidates.
 
+## Packages
+
+Tools you can install straight from a package registry:
+
+| Package | Registry | Install |
+| --- | --- | --- |
+| agent-eval-planner | [RubyGems](https://rubygems.org/gems/agent_eval_planner) | `gem install agent_eval_planner` |
+| agent-eval-planner (Python) | [PyPI](https://pypi.org/project/agent-eval-planner/) | `pip install agent-eval-planner` |
+| security-pentest-planner | [RubyGems](https://rubygems.org/gems/security_pentest_planner) | `gem install security_pentest_planner` |
+| security-pentest-planner (Python) | [PyPI](https://pypi.org/project/security-pentest-planner/) | `pip install security-pentest-planner` |
+| routes_api_spec_generator | [RubyGems](https://rubygems.org/gems/routes_api_spec_generator) | `gem install routes_api_spec_generator` |
+| SecScan | [RubyGems](https://rubygems.org/gems/secscan) | `gem install secscan` |
+
+On the site, each of these shows a **PyPI** or **RubyGems** badge next to the project, like the **✓ Firmware Hub** badge on the accepted firmwares.
+
 ## Writing
 
-Most posts are in Portuguese.
+Posts are written in Portuguese and each one has an English translation (add `&lang=en` to read it).
 
+- [O Paradoxo do Progresso: por que a evolução tecnológica nos deixou mais fáceis de hackear](https://saulofilho.github.io/portfolio/post.html?p=o-paradoxo-do-progresso) (Dec 10, 2026), in English: [The Paradox of Progress](https://saulofilho.github.io/portfolio/post.html?p=o-paradoxo-do-progresso&lang=en), also on [Medium](https://medium.com/totvsdevelopers/o-paradoxo-do-progresso-por-que-a-evolu%C3%A7%C3%A3o-tecnol%C3%B3gica-nos-deixou-mais-f%C3%A1ceis-de-hackear-faf02ad4109c)
 - [A sua Inteligência Artificial é inteligente?](https://saulofilho.github.io/portfolio/post.html?p=a-sua-inteligencia-artificial-e-inteligente) (Aug 31, 2026), also on [Medium](https://medium.com/totvsdevelopers/a-sua-intelig%C3%AAncia-artificial-%C3%A9-inteligente-235709afd1ea)
 - [Transformando ruído do time em música para os ouvidos com o Docker](https://saulofilho.github.io/portfolio/post.html?p=transformando-ruido-do-time-em-musica-com-docker) (Aug 14, 2026), also on [Medium](https://medium.com/totvsdevelopers/transformando-ru%C3%ADdo-do-time-em-m%C3%BAsica-para-os-ouvidos-com-o-docker-42af7206833a)
 - [Usando a inteligência artificial para atacar a própria API](https://saulofilho.github.io/portfolio/post.html?p=usando-ia-para-atacar-a-propria-api) (Aug 3, 2026), also on [Medium](https://medium.com/totvsdevelopers/usando-a-intelig%C3%AAncia-artificial-para-atacar-a-pr%C3%B3pria-api-acc7c343eb69)
@@ -183,7 +205,7 @@ For YouTube videos, use a clickable thumbnail instead of an iframe:
 
 For Shorts (vertical), use `class="video short"`.
 
-On GitHub Pages, the list of posts comes from the GitHub API (`/repos/saulofilho/portfolio/contents/posts`). Locally, it comes from the server's directory listing. If both fail, the site tries `posts/index.json` (`["file.md", ...]`). The list is cached for the browser session.
+On GitHub Pages, the list of posts comes from the GitHub API (`/repos/saulofilho/portfolio/contents/posts`). Locally, it comes from the server's directory listing. If both fail, the site tries `posts/index.json` (`["file.md", ...]`). The list is cached for 5 minutes in the browser session, so a new post shows up at most 5 minutes after the push. The last good list is also kept in `localStorage`, for when the GitHub API rate limit (60 requests an hour per visitor) says no.
 
 ### Translation (PT / EN)
 
@@ -203,7 +225,7 @@ Posts are built in the browser, and social networks don't run JavaScript. So a l
 
 | File | What it holds |
 | --- | --- |
-| `index.html` | Home: About, Work, Writing and contact |
+| `index.html` | Home: About, Work, Writing and contact. PyPI, RubyGems and Firmware Hub badges use the `hub` class |
 | `blog.html` | All posts, grouped by year |
 | `post.html` | A single post |
 | `osu.html`, `osu.css`, `osu.js` | 押忍: the terminal that shows the visitor's data and ends on the ASCII drawing. Standalone, it doesn't use `styles.css` or `main.js` |

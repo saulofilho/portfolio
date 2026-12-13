@@ -8,7 +8,7 @@ Site pessoal de Saulo Filho: ferramentas de segurança para IA e web, firmwares 
 
 [![Site no ar](https://img.shields.io/badge/site-no_ar-0a0a0a)](https://saulofilho.github.io/portfolio/) ![Sem build](https://img.shields.io/badge/build-nenhum-0a0a0a) ![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-0a0a0a)
 
-**Em resumo:** 44 projetos open source, 23 para clientes · 4 firmwares aceitos no [The Firmware Hub](https://thefirmwarehub.com/) · 7 pacotes no PyPI e no RubyGems · 3 papers · 2 palestras · HTML, CSS e JavaScript puros, sem build.
+**Em resumo:** 43 projetos open source, 23 para clientes · 4 firmwares aceitos no [The Firmware Hub](https://thefirmwarehub.com/) · 7 pacotes no PyPI e no RubyGems · 3 papers · 2 palestras · HTML, CSS e JavaScript puros, sem build.
 
 **Sumário:** [Seções](#seções) · [Projetos](#projetos) · [Pacotes](#pacotes) · [Textos](#textos) · [Contato](#contato) · [Cores](#cores) · [Blog](#blog) · [Arquivos](#arquivos) · [Rodar localmente](#rodar-localmente)
 
@@ -41,8 +41,7 @@ Site pessoal de Saulo Filho: ferramentas de segurança para IA e web, firmwares 
 
 ### Analysis and detection
 
-- [SecScan](https://secscan.ai.studio/): uma suíte de AppSec: SAST, matriz de segredos, fluxo de dados e quality gate, com saída em SARIF.
-- [secscan (Ruby)](https://github.com/saulofilho/secscan-ruby): o motor de análise estática do SecScan como gem e CLI em Ruby: segredos fixos no código e caminhos sensíveis de API em JavaScript e TypeScript, uma nota de risco, relatórios SARIF com os valores mascarados e um bloqueio no CI. [![RubyGems](https://img.shields.io/gem/v/secscan?label=RubyGems&color=0a0a0a)](https://rubygems.org/gems/secscan)
+- [secscan (Ruby)](https://github.com/saulofilho/secscan-ruby): um motor de análise estática como gem e CLI em Ruby: segredos fixos no código e caminhos sensíveis de API em JavaScript e TypeScript, uma nota de risco, relatórios SARIF com os valores mascarados e um bloqueio no CI. [![RubyGems](https://img.shields.io/gem/v/secscan?label=RubyGems&color=0a0a0a)](https://rubygems.org/gems/secscan)
 - [secscan (Python)](https://github.com/saulofilho/secscan-python): a versão em Python do mesmo motor, com as mesmas regras, notas e relatórios. [![PyPI](https://img.shields.io/pypi/v/secscan-sast?label=PyPI&color=0a0a0a)](https://pypi.org/project/secscan-sast/)
 - [WebAudit Pro](https://webauditpro.ai.studio/): audita um site em segurança, SEO, performance, acessibilidade e privacidade, com relatórios e diffs visuais.
 - [Exposure Canary](https://saulofilho.github.io/exposure-canary/): planta canary tokens (URL, DNS, e-mail) em ativos seus e avisa quando, e por quem, cada um foi tocado.

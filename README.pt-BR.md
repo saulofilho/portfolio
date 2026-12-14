@@ -8,7 +8,7 @@ Site pessoal de Saulo Filho: ferramentas de segurança para IA e web, firmwares 
 
 [![Site no ar](https://img.shields.io/badge/site-no_ar-0a0a0a)](https://saulofilho.github.io/portfolio/) ![Sem build](https://img.shields.io/badge/build-nenhum-0a0a0a) ![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-0a0a0a)
 
-**Em resumo:** 43 projetos open source, 23 para clientes · 4 firmwares aceitos no [The Firmware Hub](https://thefirmwarehub.com/) · 7 pacotes no PyPI e no RubyGems · 3 papers · 2 palestras · HTML, CSS e JavaScript puros, sem build.
+**Em resumo:** 45 projetos open source, 23 para clientes · 4 firmwares aceitos no [The Firmware Hub](https://thefirmwarehub.com/) · 7 pacotes no PyPI e no RubyGems · 3 papers · 2 palestras · HTML, CSS e JavaScript puros, sem build.
 
 **Sumário:** [Seções](#seções) · [Projetos](#projetos) · [Pacotes](#pacotes) · [Textos](#textos) · [Contato](#contato) · [Cores](#cores) · [Blog](#blog) · [Arquivos](#arquivos) · [Rodar localmente](#rodar-localmente)
 
@@ -30,6 +30,7 @@ Site pessoal de Saulo Filho: ferramentas de segurança para IA e web, firmwares 
 - [ACID ENGINEER](https://saulofilho.github.io/acid-engineer/): um sintetizador de estudo para entender como funcionam os synths modernos de vários motores: um único núcleo em C++ que toca no navegador via WebAssembly e numa DAW como plugin VST3/AU. Glitch, acid e anos 1970. Em andamento.
 - [paper-kit](https://saulofilho.github.io/paper-kit/): artigos técnicos a partir de HTML, no visual ACM SIGGRAPH dos anos 1990 ou na norma ABNT, com figuras geradas por script e checagem de cada número. Também é uma skill do Claude Code.
 - [O rito](https://saulofilho.github.io/rito-academico/): um guia aberto sobre como se forma uma pesquisadora ou um pesquisador no Brasil, da iniciação científica ao pós-doutorado: as etapas, as bolsas, o funil nos dados públicos da CAPES e do CNPq e as regras que ninguém escreve. Em andamento.
+- [BLACK BOX](https://github.com/saulofilho/black-box): abre a caixa-preta do agente: lê transcrições do Claude Code e mostra o trabalho como um engenheiro veria, com a fase em que o agente estava, o que ele leu antes de mudar alguma coisa, onde quebrou e como foi consertado. O parser, a linha do tempo e o replay não usam IA. Em andamento.
 
 ### Planning and generation (sem LLM)
 
@@ -83,6 +84,7 @@ Site pessoal de Saulo Filho: ferramentas de segurança para IA e web, firmwares 
 - [CHROME BLEED](https://saulofilho.github.io/chrome-bleed/): seis loops em WebGL ao vivo numa página preta, em que cada forma escorre num espectro completo. Dá para editar cada loop no navegador e exportar como GIF sem emenda.
 - [SCRYER](https://saulofilho.github.io/scryer/): um visualizador de feedback de vídeo no navegador: dois canais, um loop de feedback com cara de analógico na GPU, modulação que reage ao áudio, MIDI learn e um gravador que devolve a própria saída para a entrada.
 - [Back to 1985](https://saulofilho.github.io/back-to-1985/): uma ode ao desktop de janelas de 1985, feita do zero para o navegador: janelas lado a lado que nunca se sobrepõem, 640 × 350 em preto e branco puro, com fonte, ícones e ponteiro próprios. Não é um emulador. Em andamento.
+- [Hello 1984](https://saulofilho.github.io/hello-1984/): uma ode à mesa de trabalho de 1984, feita do zero para o navegador: uma barra de menus, janelas que se empilham como papel, um Finder com discos e Lixo, oito acessórios de mesa, um programa de pintura e um editor de texto, em um bit numa tela de 512 × 342. Não é um emulador.
 - [DITHER FLORA](https://saulofilho.github.io/flora/): espécimes em pixel que crescem a partir de código: manchas, estrelas, espirais, explosões e células desenhadas por campos escalares, faixas de contorno e dither ordenado numa grade minúscula. Nenhuma imagem pronta; cada sorteio é um espécime novo.
 - [GENERATION LOSS](https://github.com/saulofilho/generation-loss): passa fotos e vídeos por equipamento de vídeo simulado no navegador: uma câmera digital e o seu codec, um sinal NTSC, uma fita VHS num videocassete cansado, uma TV com defeito e um CRT. Cada etapa simula o aparelho, então os defeitos se somam como nos de verdade. Em planejamento.
 

@@ -8,7 +8,7 @@ Saulo Filho's personal site: security tools for AI and the web, firmware for gro
 
 [![Live site](https://img.shields.io/badge/site-live-0a0a0a)](https://saulofilho.github.io/portfolio/) ![No build step](https://img.shields.io/badge/build-none-0a0a0a) ![License: MIT](https://img.shields.io/badge/license-MIT-0a0a0a)
 
-**At a glance:** 43 open source projects, 23 for clients · 4 firmwares accepted on [The Firmware Hub](https://thefirmwarehub.com/) · 7 packages on PyPI and RubyGems · 3 papers · 2 talks · plain HTML, CSS and JavaScript, no build step.
+**At a glance:** 45 open source projects, 23 for clients · 4 firmwares accepted on [The Firmware Hub](https://thefirmwarehub.com/) · 7 packages on PyPI and RubyGems · 3 papers · 2 talks · plain HTML, CSS and JavaScript, no build step.
 
 **Contents:** [Sections](#sections) · [Projects](#projects) · [Packages](#packages) · [Writing](#writing) · [Contact](#contact) · [Colors](#colors) · [Blog](#blog) · [Files](#files) · [Run locally](#run-locally)
 
@@ -30,6 +30,7 @@ Saulo Filho's personal site: security tools for AI and the web, firmware for gro
 - [ACID ENGINEER](https://saulofilho.github.io/acid-engineer/): a study synth for understanding how modern multi-engine synths work: one C++ core that plays in the browser through WebAssembly and in a DAW as a VST3/AU plugin. Glitch, acid and the 1970s. In progress.
 - [paper-kit](https://saulofilho.github.io/paper-kit/): technical papers from HTML, in the 1990s ACM SIGGRAPH look or the Brazilian ABNT norm, with figures drawn by script and checks for every number. Also a Claude Code skill.
 - [O rito](https://saulofilho.github.io/rito-academico/): an open guide, in Portuguese, to how a researcher is made in Brazil, from undergraduate research to the postdoc: the stages, the grants, the funnel in public CAPES and CNPq data, and the rules nobody writes down. In progress.
+- [BLACK BOX](https://github.com/saulofilho/black-box): opens the agent’s black box: reads Claude Code transcripts and shows the work the way an engineer would see it, with the phase the agent was in, what it read before changing anything, where things broke and how they got fixed. Parser, timeline and replay use no AI. In progress.
 
 ### Planning and generation (no LLM)
 
@@ -83,6 +84,7 @@ Saulo Filho's personal site: security tools for AI and the web, firmware for gro
 - [CHROME BLEED](https://saulofilho.github.io/chrome-bleed/): six live WebGL loops on a black page, where every shape bleeds into a full spectrum. Edit each loop in the browser and export it as a seamless GIF.
 - [SCRYER](https://saulofilho.github.io/scryer/): a video feedback visualizer in the browser: two channels, an analog-style feedback loop on the GPU, audio-reactive modulation, MIDI learn, and a recorder that feeds its own output back in.
 - [Back to 1985](https://saulofilho.github.io/back-to-1985/): an ode to the 1985 windowing desktop, built from scratch for the browser: tiled windows that never overlap, 640 × 350 in pure black and white, with its own font, icons and pointer. Not an emulator. In progress.
+- [Hello 1984](https://saulofilho.github.io/hello-1984/): an ode to the desk of 1984, built from scratch for the browser: one menu bar, windows that overlap like paper, a Finder with disks and a Trash, eight desk accessories, a paint program and a word processor, in one bit on a 512 × 342 screen. Not an emulator.
 - [DITHER FLORA](https://saulofilho.github.io/flora/): pixel specimens grown from code: dithered blobs, stars, spirals, bursts and cells drawn by scalar fields, contour bands and ordered dither on a tiny grid. No image assets; every reroll is a new specimen.
 - [GENERATION LOSS](https://github.com/saulofilho/generation-loss): runs pictures and video through simulated video gear in the browser: a digital camera and its codec, an NTSC signal, a VHS tape in a tired deck, a glitching TV and a CRT. Each stage simulates the gear, so the artifacts combine the way real ones did. In planning.
 

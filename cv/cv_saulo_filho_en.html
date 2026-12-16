@@ -10,45 +10,71 @@
   @page { size: A4; margin: 0 }
   * { box-sizing: border-box }
   html, body { margin: 0; background: #fff; color: #111 }
-  body { font-family: "Space Grotesk", Arial, sans-serif; font-size: 10.6pt; line-height: 1.3; -webkit-print-color-adjust: exact; print-color-adjust: exact }
-  .page { width: 210mm; height: 297mm; padding: 15mm 15mm 12mm 16mm; position: relative; overflow: hidden }
+  body { font-family: "Space Grotesk", Arial, sans-serif; font-size: 10.2pt; line-height: 1.3; -webkit-print-color-adjust: exact; print-color-adjust: exact }
+  .page { width: 210mm; height: 297mm; padding: 14mm 15mm 11mm 16mm; position: relative; overflow: hidden; page-break-after: always; break-after: page }
+  .page:last-child { page-break-after: auto; break-after: auto }
   b, strong { font-weight: 700 }
 
-  header { display: flex; justify-content: space-between; align-items: flex-start; padding-bottom: 4.5mm; border-bottom: 1.2px solid #111 }
+  header { display: flex; justify-content: space-between; align-items: flex-start; padding-bottom: 4mm; border-bottom: 1.2px solid #111 }
   h1 { margin: 0; font-size: 30pt; line-height: 1; font-weight: 700; letter-spacing: -0.01em }
-  .role { margin: 1.6mm 0 0; font-size: 17pt; font-weight: 400 }
-  .contact { text-align: right; font-size: 9.6pt; line-height: 1.45; padding-top: 1mm }
-  .contact .site { display: block; margin-top: 3.2mm }
+  .role { margin: 1.6mm 0 0; font-size: 16pt; font-weight: 400 }
+  .where { margin: 1mm 0 0; font-size: 9.6pt; color: #555 }
+  .contact { text-align: right; font-size: 9.4pt; line-height: 1.45; padding-top: 1mm }
+  .contact .site { display: block; margin-top: 2.6mm }
 
-  section { border-bottom: 1.2px solid #111; padding: 3.6mm 0 3.8mm }
+  .mini { display: flex; justify-content: space-between; font-size: 9pt; color: #555; padding-bottom: 2.4mm; border-bottom: 1.2px solid #111 }
+  .mini b { color: #111 }
+
+  section { border-bottom: 1.2px solid #111; padding: 3.2mm 0 3.4mm }
   section:last-of-type { border-bottom: 0 }
-  h2 { margin: 0 0 2.6mm; font-size: 15pt; font-weight: 700 }
+  h2 { margin: 0 0 2.4mm; font-size: 14pt; font-weight: 700 }
 
-  .profile { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5mm; font-size: 10.2pt }
+  .profile { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5mm; font-size: 9.5pt }
   .profile p { margin: 0 }
 
-  .rows { display: grid; gap: 2.3mm }
-  .row { display: grid; grid-template-columns: 27mm 1fr; column-gap: 6mm }
-  .when { text-align: right; font-size: 10.2pt; font-variant-numeric: tabular-nums }
-  .what { font-size: 10.2pt }
-  .what small { display: block; color: #8a8a8a; font-size: 8.4pt; line-height: 1.35; margin-top: .4mm }
+  .rows { display: grid; gap: 2.4mm }
+  .row { display: grid; grid-template-columns: 25mm 1fr; column-gap: 6mm }
+  .when { text-align: right; font-size: 9.6pt; font-variant-numeric: tabular-nums }
+  .what { font-size: 9.8pt }
+  .what .sub { color: #555; font-size: 8.8pt }
+  .what small { display: block; color: #666; font-size: 8.3pt; line-height: 1.36; margin-top: .4mm }
+  .what ul { margin: .7mm 0 0; padding: 0 0 0 3.4mm; font-size: 8.4pt; line-height: 1.36; color: #333 }
+  .what li { margin: 0 }
+  .what li::marker { content: "→ "; color: #888 }
 
-  .skills { display: grid; grid-template-columns: 1fr 1fr 1fr 34mm; gap: 5mm; align-items: start }
-  .skills h3 { margin: 0 0 .8mm; font-size: 10pt; font-weight: 400; text-decoration: underline; text-underline-offset: 2px }
-  .skills ul { list-style: none; margin: 0; padding: 0; font-size: 8.8pt; line-height: 1.35 }
-  .skills img { width: 27mm; margin: -12mm 0 0 6mm; image-rendering: pixelated }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 7mm }
+  .list { list-style: none; margin: 0; padding: 0; font-size: 8.8pt; line-height: 1.38 }
+  .list li { margin-bottom: 1.2mm }
+  .list li b { font-size: 9.4pt }
+  .list .dim { color: #666 }
+
+  .skills { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr 24mm; gap: 4mm; align-items: start }
+  .skills h3 { margin: 0 0 .8mm; font-size: 9.6pt; font-weight: 400; text-decoration: underline; text-underline-offset: 2px }
+  .skills ul { list-style: none; margin: 0; padding: 0; font-size: 8.5pt; line-height: 1.36 }
+  .skillsec { position: relative }
+  .flower { width: 22mm; margin: -9mm 0 0 2mm; image-rendering: pixelated }
+  .skillsec h2 { margin-bottom: 3.2mm }
+  .p2 section { padding: 2.7mm 0 2.9mm }
+  .p2 h2 { margin-bottom: 1.8mm }
+  .p2 .rows { gap: 1.1mm }
+  .p2 .list li { margin-bottom: .9mm }
+  .p1 .rows { gap: 2mm }
 </style>
 </head>
 <body>
-<div class="page">
+
+<!-- ============ PAGE 1 ============ -->
+<div class="page p1">
 
   <header>
     <div>
       <h1>Saulo Filho</h1>
       <p class="role">Software &amp; cybersecurity engineer</p>
+      <p class="where">São Paulo, Brazil · remote · Portuguese (native), English (professional)</p>
     </div>
     <div class="contact">
       github.com/saulofilho<br>
+      gitlab.com/saulofilho<br>
       linkedin.com/in/saulofilho
       <span class="site">→ saulofilho.github.io/portfolio</span>
     </div>
@@ -57,50 +83,145 @@
   <section>
     <h2>Profile</h2>
     <div class="profile">
-      <p>Born in 1988 in Cuiabá, I’ve been <b>hacking computers</b> since a Pentium 233, DOS and a stack of floppy disks. Over <b>25 years in tech</b>: networks, hardware, then software.</p>
-      <p>Today I build <b>security tools for LLMs and APIs</b>: pentest planners, agent evals, static analysis. Mostly <b>open source</b>, and I’m doing a master’s on social engineering and cybersecurity.</p>
-      <p>Before code, years <b>writing ads</b> for Uber, Unilever, FIAT, Saraiva and Bradesco. I also write <b>firmware</b> for grooveboxes, make generative art and I’m writing a book about chaos.</p>
+      <p>Born in 1988 in Cuiabá, I’ve been <b>hacking computers</b> since a Pentium 233, DOS and a stack of floppy disks. Over <b>25 years in tech</b> and more than a decade of <b>backend and web engineering</b>: networks, hardware, then software.</p>
+      <p>I build and evolve <b>scalable, business-critical systems</b>, in Ruby, Python and JavaScript, with clear architecture, automated tests and pragmatic decisions. Today I also build <b>security tools for LLMs and APIs</b>, mostly open source.</p>
+      <p>Before code, years <b>writing ads</b> for Uber, Unilever, FIAT, Saraiva and P&amp;G, with a Cannes Lions Silver. I also write <b>firmware</b> for grooveboxes, make generative art and I’m writing a book about chaos.</p>
     </div>
   </section>
 
   <section>
     <h2>Experience</h2>
     <div class="rows">
-      <div class="row"><div class="when">Now</div><div class="what">Software &amp; cybersecurity engineer at <b>TOTVS</b><small>AppSec for APIs and AI agents: pentest and eval planning skills, two internal talks, articles for the engineering blog</small></div></div>
-      <div class="row"><div class="when">2021</div><div class="what">Software engineer at <b>FERRERI</b> and <b>GREY</b>, São Paulo<small>Ruby and Python; P&amp;G, Volvo, HBO, Avianca, GSK</small></div></div>
-      <div class="row"><div class="when">2017-2021</div><div class="what">Founder and full stack developer at <b>BUENA VISTA LAB</b><small>Freelance studio: stores and sites for Brastemp, Deco, FFWD and others; full stack for FECMT and DropSmart</small></div></div>
-      <div class="row"><div class="when">2011-2017</div><div class="what">Copywriter and developer at <b>NBS</b>, <b>FBIZ</b>, <b>PEREIRA &amp; O’DELL</b>, <b>PUBLICIS</b>, <b>MCGARRYBOWEN</b>, São Paulo<small>Campaigns and digital for Uber, Unilever, FIAT, Saraiva, Pernod Ricard, Bradesco, Unicef; OneBigAgency, Amsterdam</small></div></div>
-      <div class="row"><div class="when">2009-2010</div><div class="what">Designer at <b>GENIUS PUBLICIDADE</b>, Cuiabá<small>Print and digital design</small></div></div>
-      <div class="row"><div class="when">2004-2009</div><div class="what">IT technician at <b>SECC</b>, Cuiabá<small>Started as a teenage apprentice: networks, hardware, MS-DOS servers and PHP</small></div></div>
+
+      <div class="row"><div class="when">2026-now</div><div class="what">Software &amp; cybersecurity engineer at <b>TOTVS</b> <span class="sub">· RD Station Marketing, Multichannel, remote</span>
+        <ul>
+          <li>Refined BigQuery / Data Lake metrics for Email, WhatsApp and SMS; multichannel APIs on the Data Platform, with a Ruby client</li>
+          <li>Aggregation services for Insights and Big Numbers; predictive best-channel automation and SMS delivery in RDSM</li>
+          <li>API Playbook alignment: error formats, v2 envelopes, versioning</li>
+          <li>Led the Security Wave 1 pentest (API + Data Lake) and turned the findings into RFCs</li>
+          <li>Company AI skills: pentest planner, API spec generator, Playbook review, agent eval planner; two internal tech talks and a TOTVS Developers article</li>
+        </ul></div></div>
+
+      <div class="row"><div class="when">2024-2025</div><div class="what">Software engineer at <b>STEFANINI</b> <span class="sub">· for the Federal Police of Brazil (CGTI), Brasília · remote</span>
+        <ul>
+          <li>Mission-critical internal systems under strict public-sector security and confidentiality standards</li>
+          <li>Led custom development on Redmine (Ruby on Rails): new plugins, workflow changes, performance tuning at scale</li>
+          <li>Build, deploy and monitoring on Red Hat, OpenShift, Kubernetes, Helm, GitLab CI, Jenkins and Backstage</li>
+          <li>Modernised legacy systems as part of the department’s digital transformation</li>
+        </ul></div></div>
+
+      <div class="row"><div class="when">2021-2023</div><div class="what">Software engineer at <b>FERRERI</b> <span class="sub">· backend, Ruby and Python · São Paulo, remote</span>
+        <ul>
+          <li>Microservices, DDD and service objects; SQL, Docker, GitLab CI, Terraform; GCP, AWS and Azure; TDD</li>
+          <li>Built a health benefits product (pharmacy guide, teleconsultations, discounts) that cut plan contracting time by 90%</li>
+          <li>Re-engineered a legacy system in Ruby (+70% efficiency); contract listing page 92% faster</li>
+          <li>Created PLASC (Plan As Code), a manifest-driven tool that automates recurring dev tasks; CRM integration; Minato Logger, Auth and Bootstrap</li>
+        </ul></div></div>
+
+      <div class="row"><div class="when">2020</div><div class="what">Software engineer at <b>DROPSMART</b> <span class="sub">· full stack, Florianópolis, remote</span>
+        <small>Ruby, Node.js, React and React Native for a Shopify dropshipping platform: store creation and order management end to end; automated tests that cut test time by 60%; SQL and NoSQL query tuning</small></div></div>
+
+      <div class="row"><div class="when">2019</div><div class="what">Software engineer at <b>CODEBY</b> <span class="sub">· freelance, VTEX e-commerce</span>
+        <small>JavaScript, React and VTEX stores for Brastemp (B.blend) and Deco, a new store every 15 days, thousands of transactions a day. In parallel: C# server maintenance and PHP payment integrations (PayPal and local gateways) for an Open Tibia game server</small></div></div>
+
+      <div class="row"><div class="when">2017-2021</div><div class="what">Founder and full stack developer at <b>BUENA VISTA LAB</b> <span class="sub">· freelance studio</span>
+        <small>Stores and sites for Brastemp, Deco, FFWD and others. For <b>FECMT</b> (2017-2018), led the migration of the whole system from PHP to JavaScript (React, Vue): 70% lower cost, 90% faster, and a recurring client</small></div></div>
+
+      <div class="row"><div class="when">2011-2016</div><div class="what">Copywriter and web strategist at <b>RD STATION</b>, <b>GREY</b>, <b>UBER</b>, <b>FBIZ</b>, <b>NBS</b>, <b>PEREIRA &amp; O’DELL</b>, <b>PUBLICIS</b>, <b>MCGARRYBOWEN</b> <span class="sub">· São Paulo, Florianópolis</span>
+        <small>Digital campaigns, e-commerce, CRM, inbound and social for P&amp;G (Gillette), Volvo, HBO, Avianca, GSK, Uber, Unilever (Kibon), FIAT, Saraiva, Pernod Ricard, Bradesco and Unicef; OneBigAgency, Amsterdam</small></div></div>
+
+      <div class="row"><div class="when">2004-2010</div><div class="what">Designer at <b>GENIUS PUBLICIDADE</b> and IT technician at <b>SECC</b> <span class="sub">· Cuiabá</span>
+        <small>Started as a teenage apprentice: networks, hardware, MS-DOS servers and PHP; then design</small></div></div>
+
+    </div>
+  </section>
+
+</div>
+
+<!-- ============ PAGE 2 ============ -->
+<div class="page p2">
+
+  <div class="mini"><span><b>Saulo Filho</b> · software &amp; cybersecurity engineer</span><span>saulofilho.github.io/portfolio · 2/2</span></div>
+
+  <section>
+    <h2>Open source</h2>
+    <div class="two">
+      <ul class="list">
+        <li><b>security_pentest_planner</b> <span class="dim">· Ruby gem + AI skill</span><br>OpenAPI spec or design doc in; concrete pentest vectors, code fixes and RFCs out</li>
+        <li><b>agent-eval-planner</b> <span class="dim">· Ruby gem + Python lib</span><br>Reads an agent contract and writes a guardrail eval: attack vectors, a JSONL suite, fixes keyed to each test ID</li>
+        <li><b>routes_api_spec_generator</b> <span class="dim">· Ruby gem</span><br>Reads routes.rb and controllers and writes real RSpec request specs for rswag</li>
+        <li><b>Caipora</b> <span class="dim">· LLM red teaming</span><br>Portuguese attacks, CPF/CNPJ/Pix detection, an agent honeypot, MCP server audits</li>
+        <li><b>SecScan</b> <span class="dim">· AppSec suite</span><br>SAST, secrets matrix, data flow and a quality gate, with SARIF output</li>
+      </ul>
+      <ul class="list">
+        <li><b>hackbot</b> and <b>pentest-harness</b> <span class="dim">· agents</span><br>ReAct and LangGraph agents for authorized AppSec work, with scope guard, approval gate, kill switch</li>
+        <li><b>Exposure Canary</b> <span class="dim">· detection</span><br>Canary tokens (URL, DNS, email) on your own assets; reports when and by whom each was touched</li>
+        <li><b>WebAudit Pro</b> <span class="dim">· web audit</span><br>Security, SEO, performance, accessibility and privacy, with reports and visual diffs</li>
+        <li><b>prompt-engineering-ptbr</b> <span class="dim">· research</span><br>Pre-registered study of Portuguese vs English prompt cost across tokenizers, with an agent skills plugin</li>
+        <li><b>GL!TCH</b>, <b>COQUÍ</b> and other grooveboxes <span class="dim">· firmware</span><br>Synth firmware that also boots in the browser</li>
+      </ul>
     </div>
   </section>
 
   <section>
-    <h2>Studies</h2>
+    <h2>Talks and writing</h2>
     <div class="rows">
-      <div class="row"><div class="when">Now</div><div class="what"><b>Master’s degree</b><br>Social engineering and cybersecurity</div></div>
-      <div class="row"><div class="when">2019-2020</div><div class="what"><b>ROCKETSEAT</b><br>Full stack development (JavaScript, React, Node)</div></div>
-      <div class="row"><div class="when">2010-2012</div><div class="what"><b>MIAMI AD SCHOOL</b><br>Postgraduate in creativity and copywriting, São Paulo</div></div>
-      <div class="row"><div class="when">2006-2010</div><div class="what"><b>UNIVAG</b><br>Bachelor in Social Communication, advertising, Cuiabá</div></div>
+      <div class="row"><div class="when">2026</div><div class="what"><b>Evaluating AI agent guardrails before they reach a user</b> <span class="sub">· tech talk, TOTVS</span></div></div>
+      <div class="row"><div class="when">2026</div><div class="what"><b>Pentest planning with AI and human collaboration</b> <span class="sub">· tech talk at TOTVS, with Rachel Bullmann</span></div></div>
+      <div class="row"><div class="when">2026</div><div class="what"><b>Using AI to attack your own API</b> <span class="sub">· article, TOTVS Developers blog (Medium, in Portuguese)</span></div></div>
     </div>
   </section>
 
   <section>
-    <h2>Skills</h2>
+    <h2>Education</h2>
+    <div class="rows">
+      <div class="row"><div class="when">Now</div><div class="what"><b>Master’s degree</b> · social engineering and cybersecurity</div></div>
+      <div class="row"><div class="when">2024-2027</div><div class="what"><b>UNIAMÉRICA</b> · Bachelor in Computer Science (in progress)</div></div>
+      <div class="row"><div class="when">2024-2025</div><div class="what"><b>CISCO NETWORKING ACADEMY</b> · Network Defense, Network Technician Career Path, Learn&#8209;A&#8209;Thon&nbsp;2025</div></div>
+      <div class="row"><div class="when">2019</div><div class="what"><b>ROCKETSEAT</b> · full stack development (JavaScript, React, Node)</div></div>
+      <div class="row"><div class="when">2010-2012</div><div class="what"><b>MIAMI AD SCHOOL</b> · postgraduate in creativity and copywriting, São Paulo</div></div>
+      <div class="row"><div class="when">2006-2010</div><div class="what"><b>UNIVAG</b> · Bachelor in Social Communication, advertising, Cuiabá</div></div>
+      <div class="row"><div class="when">2000-2006</div><div class="what"><b>INSTITUTO DA LÍNGUA INGLESA</b> · English as a second language</div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Certificates and awards</h2>
+    <div class="two">
+      <ul class="list">
+        <li><b>Microsoft Azure AI Essentials</b><br><span class="dim">Professional certificate, Microsoft and LinkedIn, 2025</span></li>
+        <li><b>Business Analysis Fundamentals</b><br><span class="dim">Microsoft and LinkedIn, 2025</span></li>
+        <li><b>Career Essentials in System Administration</b><br><span class="dim">Microsoft and LinkedIn, 2025</span></li>
+      </ul>
+      <ul class="list">
+        <li><b>Cannes Lions</b>, Silver <span class="dim">· Saraiva Pocket Book, Fbiz, 2015</span></li>
+        <li><b>El Ojo</b>, Plata <span class="dim">· Kibon #goodbyeserious, Fbiz, 2016; also Smarties Silver and Facebook Awards</span></li>
+        <li><b>The One Show</b>, Merit <span class="dim">· Stride Gum, 2012</span></li>
+        <li><b>FIAP</b>, Gold <span class="dim">· Adidas Adizero Feather, 2012</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="skillsec">
+        <h2>Skills</h2>
     <div class="skills">
       <div>
         <h3>Security</h3>
-        <ul><li>appsec - pentest planning</li><li>LLM red teaming - evals</li><li>SAST - OWASP</li><li>supply chain - SBOM</li><li>networks - hardware</li></ul>
+        <ul><li>appsec - pentests</li><li>API security - OWASP</li><li>LLM red teaming - evals</li><li>SAST - secrets - SARIF</li><li>network defense</li></ul>
       </div>
       <div>
-        <h3>Engineering</h3>
-        <ul><li>ruby - rails - python</li><li>javascript - react - node</li><li>C (embedded firmware)</li><li>docker - bigquery - git</li><li>AI tooling and agents</li></ul>
+        <h3>Backend</h3>
+        <ul><li>ruby - rails - rspec</li><li>python - langgraph</li><li>REST APIs - openapi</li><li>DDD - TDD - services</li><li>SQL - bigquery - nosql</li></ul>
       </div>
       <div>
-        <h3>Creative</h3>
-        <ul><li>webgl - glsl - canvas</li><li>generative art</li><li>arduino - synths</li><li>pixel art - retro games</li><li>copywriting</li></ul>
+        <h3>Platform</h3>
+        <ul><li>docker - k8s - helm</li><li>openshift - red hat</li><li>gitlab ci - jenkins</li><li>terraform - backstage</li><li>GCP - AWS - Azure</li></ul>
       </div>
-      <img src="flower.png" alt="">
+      <div>
+        <h3>Front and creative</h3>
+        <ul><li>javascript - react - node</li><li>vue - react native</li><li>shopify - vtex</li><li>C firmware - webgl</li><li>copywriting</li></ul>
+      </div>
+      <img class="flower" src="flower.png" alt="">
     </div>
   </section>
 

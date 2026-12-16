@@ -35,8 +35,8 @@
       <a class="brand" href="./">Saulo Filho <small>SF–1</small></a>
       <ul class="menu" id="menu">
         <li><a href="#about">About</a></li>
-        <li><a href="#work">Work</a></li>
         <li><a href="blog.html">Writing</a></li>
+        <li><a href="#work">Work</a></li>
         <li><a href="#connect">Contact</a></li>
       </ul>
       <button class="theme-btn" id="theme-btn" type="button" aria-haspopup="dialog"><span class="swatch" aria-hidden="true"></span><span class="theme-name">Colors</span></button>
@@ -49,7 +49,8 @@
       <p class="label">Index</p>
       <ol>
         <li><a href="#about">01 / About</a></li>
-        <li><a href="#work">02 / Work</a>
+        <li><a href="#writing">02 / Writing</a></li>
+        <li><a href="#work">03 / Work</a>
           <ol>
             <li><a href="#studies">Studies</a></li>
             <li><a href="#planning">Planning</a></li>
@@ -65,7 +66,6 @@
             <li><a href="#advertising">Advertising</a></li>
           </ol>
         </li>
-        <li><a href="#writing">03 / Writing</a></li>
         <li><a href="#connect">04 / Let’s connect</a></li>
       </ol>
     </aside>
@@ -80,7 +80,18 @@
           <p>Outside of work it’s the same habit with other toys. I play music, which is why I write firmware. I tinker with Arduino, make generative art, and still think Nintendo and Mega Drive pixel art is a fine place to live. I like open source, I like making things, and I’m writing a book about chaos and how it shapes our lives, chaos engineering included.</p>
           <p>If something here is useful to you, take it. If it’s broken, tell me. If you want to build something together, the door is at the bottom of the page.</p>
         </div>
-        <p class="meta label">46 open source projects · 23 for clients · Runs on localhost</p>
+        <p class="meta label">47 open source projects · 23 for clients · Runs on localhost</p>
+      </section>
+
+      <section class="section" id="writing" aria-labelledby="writing-title">
+        <div class="section-head">
+          <h2 id="writing-title">Writing</h2>
+          <div class="section-tools"><div data-lang-switch></div>
+          <a class="label" href="blog.html">All posts →</a></div>
+        </div>
+        <ul class="posts" id="posts" data-limit="5">
+          <li class="label">Loading posts…</li>
+        </ul>
       </section>
 
       <section class="section" id="work" aria-labelledby="work-title">
@@ -174,13 +185,14 @@
           </details>
 
           <details class="group" id="pixel" open>
-            <summary><span class="g-title">Pixel experiments</span><span class="label">Dither, pixels and print · 5</span></summary>
+            <summary><span class="g-title">Pixel experiments</span><span class="label">Dither, pixels and print · 6</span></summary>
             <ul>
               <li><a href="https://saulofilho.github.io/filtro-ega-dither/" target="_blank" rel="noopener">Filtro EGA Dither</a> Turns photos into late-80s PC game art: tall 1:2 pixels, a short magenta palette and checkerboard dither.</li>
               <li><a href="https://saulofilho.github.io/ascii/" target="_blank" rel="noopener">ASCII///LAB</a> Turns images, animated GIFs, video and your webcam into ASCII art in the browser, and exports it as text, PNG or an animated GIF.</li>
               <li><a href="https://saulofilho.github.io/raster-gif/" target="_blank" rel="noopener">RASTER GIF</a> Makes looping glitch-raster GIFs in the browser: moiré stripes, a tiny palette, black sync bars and torn lines.</li>
               <li><a href="https://saulofilho.github.io/flora/" target="_blank" rel="noopener">DITHER FLORA</a> Pixel specimens grown from code: dithered blobs, stars, spirals, bursts and cells drawn by scalar fields, contour bands and ordered dither on a tiny grid. No image assets; every reroll is a new specimen.</li>
               <li><a href="https://saulofilho.github.io/MISPRINT/" target="_blank" rel="noopener">MISPRINT</a> Print-plate elements drawn by code: each one split into yellow, blue, black and red plates, each plate dithered on its own screen, worn in patches and knocked off register. Export a PNG or a layered SVG, one group per ink.</li>
+              <li><a href="https://github.com/saulofilho/stage-select" target="_blank" rel="noopener">STAGE SELECT</a> Drop any image and it becomes a scrolling pixel-art arcade stage: cropped to 384 × 224, reduced to a palette taken from the picture, split into parallax layers, with a crowd, clouds and a front frame. The image never leaves the browser. In progress.</li>
             </ul>
           </details>
 
@@ -237,17 +249,6 @@
             </ul>
           </details>
         </div>
-      </section>
-
-      <section class="section" id="writing" aria-labelledby="writing-title">
-        <div class="section-head">
-          <h2 id="writing-title">Writing</h2>
-          <div class="section-tools"><div data-lang-switch></div>
-          <a class="label" href="blog.html">All posts →</a></div>
-        </div>
-        <ul class="posts" id="posts" data-limit="5">
-          <li class="label">Loading posts…</li>
-        </ul>
       </section>
 
       <section class="section" id="connect" aria-labelledby="connect-title">

@@ -8,7 +8,7 @@ Saulo Filho's personal site: security tools for AI and the web, firmware for gro
 
 [![Live site](https://img.shields.io/badge/site-live-0a0a0a)](https://saulofilho.github.io/portfolio/) ![No build step](https://img.shields.io/badge/build-none-0a0a0a) ![License: MIT](https://img.shields.io/badge/license-MIT-0a0a0a)
 
-**At a glance:** 47 open source projects, 23 for clients · 4 firmwares accepted on [The Firmware Hub](https://thefirmwarehub.com/) · 7 packages on PyPI and RubyGems · 3 papers · 2 talks · plain HTML, CSS and JavaScript, no build step.
+**At a glance:** 48 open source projects, 23 for clients · 4 firmwares accepted on [The Firmware Hub](https://thefirmwarehub.com/) · 7 packages on PyPI and RubyGems · 3 papers · 2 talks · plain HTML, CSS and JavaScript, no build step.
 
 **Contents:** [Sections](#sections) · [Work](#work) · [Lab](#lab) · [Packages](#packages) · [Writing](#writing) · [Contact](#contact) · [Colors](#colors) · [Blog](#blog) · [Files](#files) · [Run locally](#run-locally)
 
@@ -129,6 +129,7 @@ Studies, experiments and papers, in alphabetical order.
 - [DITHER FLORA](https://saulofilho.github.io/flora/): pixel specimens grown from code: dithered blobs, stars, spirals, bursts and cells drawn by scalar fields, contour bands and ordered dither on a tiny grid. No image assets; every reroll is a new specimen.
 - [Filtro EGA Dither](https://saulofilho.github.io/filtro-ega-dither/): turns photos into late-80s PC game art: tall 1:2 pixels, a short magenta palette and checkerboard dither.
 - [MISPRINT](https://saulofilho.github.io/MISPRINT/): print-plate elements drawn by code: each one split into yellow, blue, black and red plates, each plate dithered on its own screen, worn in patches and knocked off register. Export a PNG or a layered SVG, one group per ink.
+- [PORE](https://saulofilho.github.io/PORE/): porous 3D specimens (gyroids, pierced discs, stretched membranes, cell shells) raymarched in WebGL and printed in 1-bit, each shown three ways: dithered on paper, inked on a dark ground and drawn in contour lines.
 - [RASTER GIF](https://saulofilho.github.io/raster-gif/): makes looping glitch-raster GIFs in the browser: moiré stripes, a tiny palette, black sync bars and torn lines.
 - [STAGE SELECT](https://github.com/saulofilho/stage-select): drop any image and it becomes a scrolling pixel-art arcade stage: cropped to 384 × 224, reduced to a palette taken from the picture, split into parallax layers, with a crowd, clouds and a front frame. The image never leaves the browser. In progress.
 

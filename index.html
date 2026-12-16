@@ -37,6 +37,7 @@
         <li><a href="#about">About</a></li>
         <li><a href="blog.html">Writing</a></li>
         <li><a href="#work">Work</a></li>
+        <li><a href="#lab">Lab</a></li>
         <li><a href="#connect">Contact</a></li>
       </ul>
       <button class="theme-btn" id="theme-btn" type="button" aria-haspopup="dialog"><span class="swatch" aria-hidden="true"></span><span class="theme-name">Colors</span></button>
@@ -52,21 +53,25 @@
         <li><a href="#writing">02 / Writing</a></li>
         <li><a href="#work">03 / Work</a>
           <ol>
-            <li><a href="#studies">Studies</a></li>
-            <li><a href="#planning">Planning</a></li>
+            <li><a href="#advertising">Advertising</a></li>
             <li><a href="#analysis">Analysis</a></li>
-            <li><a href="#offensive">Offensive</a></li>
+            <li><a href="#apps">Apps</a></li>
+            <li><a href="#clients">Client work</a></li>
             <li><a href="#firmware">Firmware</a></li>
             <li><a href="#games">Games</a></li>
-            <li><a href="#apps">Apps</a></li>
-            <li><a href="#pixel">Pixel</a></li>
-            <li><a href="#papers">Papers</a></li>
+            <li><a href="#offensive">Offensive</a></li>
+            <li><a href="#planning">Planning</a></li>
             <li><a href="#talks">Talks</a></li>
-            <li><a href="#clients">Client work</a></li>
-            <li><a href="#advertising">Advertising</a></li>
           </ol>
         </li>
-        <li><a href="#connect">04 / Let’s connect</a></li>
+        <li><a href="#lab">04 / Lab</a>
+          <ol>
+            <li><a href="#papers">Papers</a></li>
+            <li><a href="#pixel">Pixel</a></li>
+            <li><a href="#studies">Studies</a></li>
+          </ol>
+        </li>
+        <li><a href="#connect">05 / Let’s connect</a></li>
       </ol>
     </aside>
 
@@ -101,64 +106,80 @@
         </div>
 
         <div class="groups">
-          <details class="group" id="studies" open>
-            <summary><span class="g-title">Studies</span><span class="label">7</span></summary>
+          <details class="group" id="advertising" open>
+            <summary><span class="g-title">Advertising</span><span class="label">The old days · 6</span></summary>
             <ul>
-              <li><a href="https://saulofilho.github.io/prompt-engineering-ptbr/" target="_blank" rel="noopener">prompt-engineering-ptbr</a> Prompts written in Portuguese are legitimate, and they don’t need a translation to be taken seriously.</li>
-              <li><a href="https://github.com/saulofilho/support-your-localhost" target="_blank" rel="noopener">support-your-localhost</a> A hub of security tools that run 100% on your own machine. No cloud, no account, and your targets stay with you.</li>
-              <li><a href="https://saulofilho.github.io/software-engineer-txt/" target="_blank" rel="noopener">Software Engineer Atlas</a> Study notes, docs and papers on software engineering, from algorithms and system design to MCP and LGPD.</li>
-              <li><a href="https://saulofilho.github.io/acid-engineer/" target="_blank" rel="noopener">ACID ENGINEER</a> A study synth for understanding how modern multi-engine synths work: one C++ core that plays in the browser through WebAssembly and in a DAW as a VST3/AU plugin. Glitch, acid and the 1970s. In progress.</li>
-              <li><a href="https://saulofilho.github.io/paper-kit/" target="_blank" rel="noopener">paper-kit</a> Technical papers from HTML, in the 1990s ACM SIGGRAPH look or the Brazilian ABNT norm, with figures drawn by script and checks for every number. Also a Claude Code skill.</li>
-              <li><a href="https://saulofilho.github.io/rito-academico/" target="_blank" rel="noopener">O rito</a> An open guide, in Portuguese, to how a researcher is made in Brazil, from undergraduate research to the postdoc: the stages, the grants, the funnel in public CAPES and CNPq data, and the rules nobody writes down. In progress.</li>
-              <li><a href="https://github.com/saulofilho/black-box" target="_blank" rel="noopener">BLACK BOX</a> Opens the agent’s black box: reads Claude Code transcripts and shows the work the way an engineer would see it, with the phase the agent was in, what it read before changing anything, where things broke and how they got fixed. Parser, timeline and replay use no AI. In progress.</li>
-            </ul>
-          </details>
-
-          <details class="group" id="planning" open>
-            <summary><span class="g-title">Planning and generation</span><span class="label">No LLM · 5</span></summary>
-            <ul>
-              <li><a href="https://saulofilho.github.io/agent-eval-planner/" target="_blank" rel="noopener">agent-eval-planner</a> Reads an agent’s contract (system prompt, tools, out-of-scope rules) and builds an eval pack: attack prompts, pass/fail criteria, a JSONL suite and fixes. <a class="hub" href="https://rubygems.org/gems/agent_eval_planner" target="_blank" rel="noopener" title="Published on RubyGems: gem install agent_eval_planner">RubyGems</a></li>
-              <li><a href="https://saulofilho.github.io/agent-eval-planner-python/" target="_blank" rel="noopener">agent-eval-planner-python</a> The Python port, with the same output. Also runs in GitHub Actions. <a class="hub" href="https://pypi.org/project/agent-eval-planner/" target="_blank" rel="noopener" title="Published on PyPI: pip install agent-eval-planner">PyPI</a></li>
-              <li><a href="https://saulofilho.github.io/security-pentest-planner/" target="_blank" rel="noopener">security-pentest-planner</a> Turns OpenAPI specs, code or design docs into a pentest plan: attack vectors, payloads, fixes and RFCs for the structural ones. <a class="hub" href="https://rubygems.org/gems/security_pentest_planner" target="_blank" rel="noopener" title="Published on RubyGems: gem install security_pentest_planner">RubyGems</a></li>
-              <li><a href="https://saulofilho.github.io/security-pentest-planner-python/" target="_blank" rel="noopener">security-pentest-planner-python</a> The Python port: scope, engagement, contract risks, plan, fixes and selective RFCs. <a class="hub" href="https://pypi.org/project/security-pentest-planner/" target="_blank" rel="noopener" title="Published on PyPI: pip install security-pentest-planner">PyPI</a></li>
-              <li><a href="https://saulofilho.github.io/routes_api_spec_generator/" target="_blank" rel="noopener">routes_api_spec_generator</a> Reads a Rails API’s routes and controllers and writes rswag request specs. No OpenAPI file needed. <a class="hub" href="https://rubygems.org/gems/routes_api_spec_generator" target="_blank" rel="noopener" title="Published on RubyGems: gem install routes_api_spec_generator">RubyGems</a></li>
+              <li><strong class="g-name">Absolut</strong> Packaging concept: fruit in clear trays shaped like the bottle.</li>
+              <li><strong class="g-name">Barber</strong> A site where you could watch job interviews held in a barbershop, and hire the candidates.</li>
+              <li><strong class="g-name">Kibon</strong> A 3D key visual: an ice cream bar planted in a pot and watered.</li>
+              <li><strong class="g-name">Kibon Clock</strong> An ice-cream-bar clock installed on a square in Campinas.</li>
+              <li><strong class="g-name">Saraiva Pocket Books</strong> Print ad: Twenty Thousand Leagues Under the Sea embroidered on a jeans pocket.</li>
+              <li><strong class="g-name">Uber</strong> UberTRIO, a promo inside the Uber app.</li>
             </ul>
           </details>
 
           <details class="group" id="analysis" open>
             <summary><span class="g-title">Analysis and detection</span><span class="label">5</span></summary>
             <ul>
-              <li><a href="https://github.com/saulofilho/secscan-ruby" target="_blank" rel="noopener">secscan (Ruby)</a> A static analysis engine as a Ruby gem and CLI: hardcoded secrets and sensitive API paths in JavaScript and TypeScript, a risk score, masked SARIF reports and a CI gate. <a class="hub" href="https://rubygems.org/gems/secscan" target="_blank" rel="noopener" title="Published on RubyGems: gem install secscan">RubyGems</a></li>
-              <li><a href="https://github.com/saulofilho/secscan-python" target="_blank" rel="noopener">secscan (Python)</a> The Python port of the same engine, with the same rules, scores and reports. <a class="hub" href="https://pypi.org/project/secscan-sast/" target="_blank" rel="noopener" title="Published on PyPI: pip install secscan-sast">PyPI</a></li>
-              <li><a href="https://webauditpro.ai.studio/" target="_blank" rel="noopener">WebAudit Pro</a> Audits a website for security, SEO, performance, accessibility and privacy, with reports and visual diffs.</li>
-              <li><a href="https://saulofilho.github.io/exposure-canary/" target="_blank" rel="noopener">Exposure Canary</a> Plants canary tokens (URL, DNS, email) on assets you own and tells you when, and by whom, each one was touched.</li>
               <li><a href="https://saulofilho.github.io/agent-eval-loop/" target="_blank" rel="noopener">agent-eval-loop</a> A local loop to improve LLM agents: collect traces, score them, build datasets, run the suite against the live agent, change the prompt, compare. A SQLite file in your project, no account, and a plugin (MCP and skills) for coding agents. In progress.</li>
+              <li><a href="https://saulofilho.github.io/exposure-canary/" target="_blank" rel="noopener">Exposure Canary</a> Plants canary tokens (URL, DNS, email) on assets you own and tells you when, and by whom, each one was touched.</li>
+              <li><a href="https://github.com/saulofilho/secscan-python" target="_blank" rel="noopener">secscan (Python)</a> The Python port of the same engine, with the same rules, scores and reports. <a class="hub" href="https://pypi.org/project/secscan-sast/" target="_blank" rel="noopener" title="Published on PyPI: pip install secscan-sast">PyPI</a></li>
+              <li><a href="https://github.com/saulofilho/secscan-ruby" target="_blank" rel="noopener">secscan (Ruby)</a> A static analysis engine as a Ruby gem and CLI: hardcoded secrets and sensitive API paths in JavaScript and TypeScript, a risk score, masked SARIF reports and a CI gate. <a class="hub" href="https://rubygems.org/gems/secscan" target="_blank" rel="noopener" title="Published on RubyGems: gem install secscan">RubyGems</a></li>
+              <li><a href="https://webauditpro.ai.studio/" target="_blank" rel="noopener">WebAudit Pro</a> Audits a website for security, SEO, performance, accessibility and privacy, with reports and visual diffs.</li>
             </ul>
           </details>
 
-          <details class="group" id="offensive" open>
-            <summary><span class="g-title">Offensive</span><span class="label">Authorized use only · 4</span></summary>
+          <details class="group" id="apps" open>
+            <summary><span class="g-title">Apps</span><span class="label">8</span></summary>
             <ul>
-              <li><a href="https://saulofilho.github.io/scopehound/" target="_blank" rel="noopener">scopehound</a> A human-in-the-loop pentest agent. Scope and limits live in a layer the model can’t touch, and every action is logged.</li>
-              <li><a href="https://saulofilho.github.io/pentest-harness/" target="_blank" rel="noopener">pentest-harness</a> LangGraph orchestration for authorized AppSec work, with a scope guard, a human approval gate and dry-run on by default.</li>
-              <li><a href="https://saulofilho.github.io/hackbot/" target="_blank" rel="noopener">hackbot</a> A ReAct agent that picks security tools against an authorized target, with a scope guard and a kill switch.</li>
-              <li><a href="https://saulofilho.github.io/caipora/" target="_blank" rel="noopener">Caipora</a> Red teaming for LLMs and agents with a Brazilian accent: Portuguese attacks, CPF, CNPJ and Pix detection, an agent honeypot and MCP server audits.</li>
+              <li><a href="https://saulofilho.github.io/back-to-1985/" target="_blank" rel="noopener">Back to 1985</a> An ode to the 1985 windowing desktop, built from scratch for the browser: tiled windows that never overlap, 640 × 350 in pure black and white, with its own font, icons and pointer. Not an emulator. In progress.</li>
+              <li><a href="https://saulofilho.github.io/chrome-bleed/" target="_blank" rel="noopener">CHROME BLEED</a> Six live WebGL loops on a black page, where every shape bleeds into a full spectrum. Edit each loop in the browser and export it as a seamless GIF.</li>
+              <li><a href="https://github.com/saulofilho/generation-loss" target="_blank" rel="noopener">GENERATION LOSS</a> Runs pictures and video through simulated video gear in the browser: a digital camera and its codec, an NTSC signal, a VHS tape in a tired deck, a glitching TV and a CRT. Each stage simulates the gear, so the artifacts combine the way real ones did. In planning.</li>
+              <li><a href="https://saulofilho.github.io/germinate-c64/" target="_blank" rel="noopener">GERMINATE</a> A 256-byte intro for the Commodore 64: a baião that sprouts from a seed. It runs on a real C64, in VICE and in the browser. In progress.</li>
+              <li><a href="https://saulofilho.github.io/hello-1984/" target="_blank" rel="noopener">Hello 1984</a> An ode to the desk of 1984, built from scratch for the browser: one menu bar, windows that overlap like paper, a Finder with disks and a Trash, eight desk accessories, a paint program and a word processor, in one bit on a 512 × 342 screen. Not an emulator.</li>
+              <li><a href="https://mare-segura.ai.studio/" target="_blank" rel="noopener">MaréSegura</a> Real-time tide forecasts, live ocean data, under-keel clearance alerts and nautical charts that work fully offline.</li>
+              <li><a href="https://saulofilho.github.io/scryer/" target="_blank" rel="noopener">SCRYER</a> A video feedback visualizer in the browser: two channels, an analog-style feedback loop on the GPU, audio-reactive modulation, MIDI learn, and a recorder that feeds its own output back in.</li>
+              <li><a href="https://saulofilho.github.io/synth-desk/" target="_blank" rel="noopener">SYNTH DESK</a> Learn and set up a synth desk in the browser: patch cables between drawn devices and a judge tells you whether the connection works, and why. In progress.</li>
+            </ul>
+          </details>
+
+          <details class="group" id="clients" open>
+            <summary><span class="g-title">Client work</span><span class="label">Buena Vista Lab · 17</span></summary>
+            <p class="g-note">Freelance work through my studio, <a href="https://buenavistalab.com/" target="_blank" rel="noopener">Buena Vista Lab</a>. Clients include Polícia Federal, Kibon, Uber, Gillette, Brastemp, Saraiva, Absolut and Deco Capinhas.</p>
+            <ul>
+              <li><a href="https://github.com/saulofilho/badcompany" target="_blank" rel="noopener">Bad Company</a> Site for a creative studio: branding, content and consultancy. <span class="stack">Site · Full stack</span></li>
+              <li><a href="https://github.com/saulofilho/benditocheiro" target="_blank" rel="noopener">Bendito Cheiro Art</a> Site for a handicraft brand. <span class="stack">Netlify CMS · Full stack</span></li>
+              <li><a href="https://github.com/saulofilho/green-home" target="_blank" rel="noopener">Botanic Daily Data</a> An app for building your own harvest database by tracking and analyzing what goes in. <span class="stack">App · Full stack</span></li>
+              <li><a href="https://loja.bblend.com.br/" target="_blank" rel="noopener">Brastemp B.blend Cápsulas</a> Store for Brazil’s first alcoholic drink capsules. <span class="stack">VTEX · Full stack</span></li>
+              <li><a href="https://loja.bblend.com.br/maquinas" target="_blank" rel="noopener">Brastemp B.blend Máquinas</a> Store for the B.blend machine that makes drinks, juices and sodas from capsules. <span class="stack">VTEX · Full stack</span></li>
+              <li><a href="https://www.deco.com.br/" target="_blank" rel="noopener">DecoSkin</a> Phone cases, screen protectors and accessories. <span class="stack">VTEX · Full stack</span></li>
+              <li><a href="https://fecmt.org.br/" target="_blank" rel="noopener">FECMT</a> News and services for FECMT, the education and culture federation of Mato Grosso. <span class="stack">Netlify CMS · Full stack</span></li>
+              <li><a href="https://ffwd.com.br/" target="_blank" rel="noopener">FFWD</a> Agency site with case studies, like Malwee’s 50th anniversary. <span class="stack">Netlify CMS · Full stack</span></li>
+              <li><a href="https://github.com/saulofilho/instaxmmrs" target="_blank" rel="noopener">instaxmmrs</a> A wall of instant photos. <span class="stack">Netlify CMS · Full stack</span></li>
+              <li><a href="https://jessycasilva.work/" target="_blank" rel="noopener">Jessyca Creative</a> Portfolio for a creative. <span class="stack">Netlify CMS · Full stack</span></li>
+              <li><strong class="g-name">LAR Home Decor</strong> Home decor store. <span class="stack">Shopify · Full stack</span></li>
+              <li><a href="https://manual-customer-success.vercel.app/" target="_blank" rel="noopener">Manual do Customer Success</a> Landing page for an online course based on Hiram Damin’s book. <span class="stack">Landing page · Full stack</span></li>
+              <li><strong class="g-name">ProductLab</strong> Landing for a sales platform that lets small brands sell like the big players. <span class="stack">Shopify · Front end</span></li>
+              <li><a href="https://santacontabilidade-pagina-de-materiais.netlify.app/" target="_blank" rel="noopener">Santa Contabilidade</a> Site for a digital accounting firm. <span class="stack">Netlify CMS · Full stack</span></li>
+              <li><a href="https://github.com/saulofilho/spdwd" target="_blank" rel="noopener">spdwd</a> Brand site for Speedweed. <span class="stack">Site · Full stack</span></li>
+              <li><a href="https://wogofilmes.com.br/" target="_blank" rel="noopener">WOGO Filmes</a> Site for a video production company. <span class="stack">Netlify CMS · Full stack</span></li>
+              <li><a href="https://github.com/saulofilho/zinetrip" target="_blank" rel="noopener">ZineTrip</a> A zine you scroll through. <span class="stack">Netlify CMS · Full stack</span></li>
             </ul>
           </details>
 
           <details class="group" id="firmware" open>
             <summary><span class="g-title">Firmware</span><span class="label">M-VAVE FM-1 · SMK-37 · 11</span></summary>
             <ul>
-              <li><a href="https://saulofilho.github.io/coqui-fm1/" target="_blank" rel="noopener">COQUÍ</a> A Latin groovebox: congas, bongos, timbales, güiro and clave, plus a HUMAN knob that loosens the sequencer’s grip. <a class="hub" href="https://thefirmwarehub.com/firmware/coqui/" target="_blank" rel="noopener" title="Accepted and available to install on The Firmware Hub">✓ Firmware Hub</a></li>
-              <li><a href="https://saulofilho.github.io/baile-fm1/" target="_blank" rel="noopener">BAILE</a> A funk tracker: tamborzão, Volt Mix, funk 150, mandelão and brega funk, six tracks, patterns chained into a song and 64 live effects. <a class="hub" href="https://thefirmwarehub.com/firmware/baile/" target="_blank" rel="noopener" title="Accepted and available to install on The Firmware Hub">✓ Firmware Hub</a></li>
-              <li><a href="https://saulofilho.github.io/riddim-fm1/" target="_blank" rel="noopener">RIDDIM</a> A roots reggae firmware: one drop, rockers, steppers and dub, a whole band synthesized on the FM-1 and a dub desk to version the tune while it plays.</li>
               <li><a href="https://github.com/saulofilho/afterglow-fm1" target="_blank" rel="noopener">Afterglow</a> A live visualizer for any FM-1: its sound, notes, clock and knobs, drawn as falling panels of diagonal lines. In progress.</li>
-              <li><a href="https://saulofilho.github.io/spectral-relief/" target="_blank" rel="noopener">Spectral Relief</a> A music visualizer study for synths: the sound spectrum drawn as a halftone mountain range, for the FM-1 and Ableton Live.</li>
-              <li><a href="https://github.com/saulofilho/fliperama-fm1" target="_blank" rel="noopener">FLIPERAMA</a> A neighbourhood arcade inside the FM-1: six sound chips, each with its own original game that the music plays by itself. In early development.</li>
-              <li><a href="https://saulofilho.github.io/medieval-monsters-sounds/" target="_blank" rel="noopener">Medieval Monsters Sounds</a> A groovebox where the monsters in the margins of a medieval book play the band. The screen is an illuminated folio, and a beast moves only when its track sounds. <a class="hub" href="https://thefirmwarehub.com/firmware/medievalmonsterssounds/" target="_blank" rel="noopener" title="Accepted and available to install on The Firmware Hub">✓ Firmware Hub</a></li>
+              <li><a href="https://saulofilho.github.io/baile-fm1/" target="_blank" rel="noopener">BAILE</a> A funk tracker: tamborzão, Volt Mix, funk 150, mandelão and brega funk, six tracks, patterns chained into a song and 64 live effects. <a class="hub" href="https://thefirmwarehub.com/firmware/baile/" target="_blank" rel="noopener" title="Accepted and available to install on The Firmware Hub">✓ Firmware Hub</a></li>
               <li><a href="https://saulofilho.github.io/cold-case-fm1/" target="_blank" rel="noopener">COLD CASE</a> Lo-fi noir: a black-and-white city in the rain, drawn in 1-bit, where a noir jazz band plays the case and every part of the song is a scene. In progress.</li>
+              <li><a href="https://saulofilho.github.io/coqui-fm1/" target="_blank" rel="noopener">COQUÍ</a> A Latin groovebox: congas, bongos, timbales, güiro and clave, plus a HUMAN knob that loosens the sequencer’s grip. <a class="hub" href="https://thefirmwarehub.com/firmware/coqui/" target="_blank" rel="noopener" title="Accepted and available to install on The Firmware Hub">✓ Firmware Hub</a></li>
+              <li><a href="https://github.com/saulofilho/fliperama-fm1" target="_blank" rel="noopener">FLIPERAMA</a> A neighbourhood arcade inside the FM-1: six sound chips, each with its own original game that the music plays by itself. In early development.</li>
               <li><a href="https://saulofilho.github.io/glitch/" target="_blank" rel="noopener">GL!TCH</a> A neon-noir groovebox with six cyber scales and seven sound sources. It boots in your browser, no device needed. <a class="hub" href="https://thefirmwarehub.com/firmware/glitch/" target="_blank" rel="noopener" title="Accepted and available to install on The Firmware Hub">✓ Firmware Hub</a></li>
+              <li><a href="https://saulofilho.github.io/medieval-monsters-sounds/" target="_blank" rel="noopener">Medieval Monsters Sounds</a> A groovebox where the monsters in the margins of a medieval book play the band. The screen is an illuminated folio, and a beast moves only when its track sounds. <a class="hub" href="https://thefirmwarehub.com/firmware/medievalmonsterssounds/" target="_blank" rel="noopener" title="Accepted and available to install on The Firmware Hub">✓ Firmware Hub</a></li>
+              <li><a href="https://saulofilho.github.io/riddim-fm1/" target="_blank" rel="noopener">RIDDIM</a> A roots reggae firmware: one drop, rockers, steppers and dub, a whole band synthesized on the FM-1 and a dub desk to version the tune while it plays.</li>
               <li><a href="https://github.com/saulofilho/sanfona-firmware" target="_blank" rel="noopener">SANFONA</a> Turns the M-VAVE SMK-37 Pro keyboard into a forró accordion: the keys are the right hand, the pads the basses, a fader the bellows, with a zabumba and triangle trio. In planning.</li>
+              <li><a href="https://saulofilho.github.io/spectral-relief/" target="_blank" rel="noopener">Spectral Relief</a> A music visualizer study for synths: the sound spectrum drawn as a halftone mountain range, for the FM-1 and Ableton Live.</li>
               <li><a href="https://saulofilho.github.io/synth-firmware/" target="_blank" rel="noopener">synth-firmware</a> A Claude Code plugin that packages the COQUÍ method for building the next FM-1 firmware.</li>
             </ul>
           </details>
@@ -170,38 +191,24 @@
             </ul>
           </details>
 
-          <details class="group" id="apps" open>
-            <summary><span class="g-title">Apps</span><span class="label">8</span></summary>
+          <details class="group" id="offensive" open>
+            <summary><span class="g-title">Offensive</span><span class="label">Authorized use only · 4</span></summary>
             <ul>
-              <li><a href="https://mare-segura.ai.studio/" target="_blank" rel="noopener">MaréSegura</a> Real-time tide forecasts, live ocean data, under-keel clearance alerts and nautical charts that work fully offline.</li>
-              <li><a href="https://saulofilho.github.io/germinate-c64/" target="_blank" rel="noopener">GERMINATE</a> A 256-byte intro for the Commodore 64: a baião that sprouts from a seed. It runs on a real C64, in VICE and in the browser. In progress.</li>
-              <li><a href="https://saulofilho.github.io/synth-desk/" target="_blank" rel="noopener">SYNTH DESK</a> Learn and set up a synth desk in the browser: patch cables between drawn devices and a judge tells you whether the connection works, and why. In progress.</li>
-              <li><a href="https://saulofilho.github.io/chrome-bleed/" target="_blank" rel="noopener">CHROME BLEED</a> Six live WebGL loops on a black page, where every shape bleeds into a full spectrum. Edit each loop in the browser and export it as a seamless GIF.</li>
-              <li><a href="https://saulofilho.github.io/scryer/" target="_blank" rel="noopener">SCRYER</a> A video feedback visualizer in the browser: two channels, an analog-style feedback loop on the GPU, audio-reactive modulation, MIDI learn, and a recorder that feeds its own output back in.</li>
-              <li><a href="https://saulofilho.github.io/back-to-1985/" target="_blank" rel="noopener">Back to 1985</a> An ode to the 1985 windowing desktop, built from scratch for the browser: tiled windows that never overlap, 640 × 350 in pure black and white, with its own font, icons and pointer. Not an emulator. In progress.</li>
-              <li><a href="https://saulofilho.github.io/hello-1984/" target="_blank" rel="noopener">Hello 1984</a> An ode to the desk of 1984, built from scratch for the browser: one menu bar, windows that overlap like paper, a Finder with disks and a Trash, eight desk accessories, a paint program and a word processor, in one bit on a 512 × 342 screen. Not an emulator.</li>
-              <li><a href="https://github.com/saulofilho/generation-loss" target="_blank" rel="noopener">GENERATION LOSS</a> Runs pictures and video through simulated video gear in the browser: a digital camera and its codec, an NTSC signal, a VHS tape in a tired deck, a glitching TV and a CRT. Each stage simulates the gear, so the artifacts combine the way real ones did. In planning.</li>
+              <li><a href="https://saulofilho.github.io/caipora/" target="_blank" rel="noopener">Caipora</a> Red teaming for LLMs and agents with a Brazilian accent: Portuguese attacks, CPF, CNPJ and Pix detection, an agent honeypot and MCP server audits.</li>
+              <li><a href="https://saulofilho.github.io/hackbot/" target="_blank" rel="noopener">hackbot</a> A ReAct agent that picks security tools against an authorized target, with a scope guard and a kill switch.</li>
+              <li><a href="https://saulofilho.github.io/pentest-harness/" target="_blank" rel="noopener">pentest-harness</a> LangGraph orchestration for authorized AppSec work, with a scope guard, a human approval gate and dry-run on by default.</li>
+              <li><a href="https://saulofilho.github.io/scopehound/" target="_blank" rel="noopener">scopehound</a> A human-in-the-loop pentest agent. Scope and limits live in a layer the model can’t touch, and every action is logged.</li>
             </ul>
           </details>
 
-          <details class="group" id="pixel" open>
-            <summary><span class="g-title">Pixel experiments</span><span class="label">Dither, pixels and print · 6</span></summary>
+          <details class="group" id="planning" open>
+            <summary><span class="g-title">Planning and generation</span><span class="label">No LLM · 5</span></summary>
             <ul>
-              <li><a href="https://saulofilho.github.io/filtro-ega-dither/" target="_blank" rel="noopener">Filtro EGA Dither</a> Turns photos into late-80s PC game art: tall 1:2 pixels, a short magenta palette and checkerboard dither.</li>
-              <li><a href="https://saulofilho.github.io/ascii/" target="_blank" rel="noopener">ASCII///LAB</a> Turns images, animated GIFs, video and your webcam into ASCII art in the browser, and exports it as text, PNG or an animated GIF.</li>
-              <li><a href="https://saulofilho.github.io/raster-gif/" target="_blank" rel="noopener">RASTER GIF</a> Makes looping glitch-raster GIFs in the browser: moiré stripes, a tiny palette, black sync bars and torn lines.</li>
-              <li><a href="https://saulofilho.github.io/flora/" target="_blank" rel="noopener">DITHER FLORA</a> Pixel specimens grown from code: dithered blobs, stars, spirals, bursts and cells drawn by scalar fields, contour bands and ordered dither on a tiny grid. No image assets; every reroll is a new specimen.</li>
-              <li><a href="https://saulofilho.github.io/MISPRINT/" target="_blank" rel="noopener">MISPRINT</a> Print-plate elements drawn by code: each one split into yellow, blue, black and red plates, each plate dithered on its own screen, worn in patches and knocked off register. Export a PNG or a layered SVG, one group per ink.</li>
-              <li><a href="https://github.com/saulofilho/stage-select" target="_blank" rel="noopener">STAGE SELECT</a> Drop any image and it becomes a scrolling pixel-art arcade stage: cropped to 384 × 224, reduced to a palette taken from the picture, split into parallax layers, with a crowd, clouds and a front frame. The image never leaves the browser. In progress.</li>
-            </ul>
-          </details>
-
-          <details class="group" id="papers" open>
-            <summary><span class="g-title">Papers</span><span class="label">3</span></summary>
-            <ul>
-              <li><a href="https://saulofilho.github.io/germinate-c64/paper/" target="_blank" rel="noopener">GERMINATE: A Baião That Grows in 252 Bytes</a> A technical paper on a 252-byte Commodore 64 intro where one clock and one LFSR drive both the music and a cellular-automaton field of a thousand trees.</li>
-              <li><a href="https://saulofilho.github.io/cold-case-fm1/paper/" target="_blank" rel="noopener">COLD CASE: A Noir Band and the City It Plays, on a Small Synthesizer</a> A lo-fi noir firmware for the M-VAVE FM-1 in which every motion on the screen comes from the music.</li>
-              <li><a href="https://saulofilho.github.io/acid-engineer/paper/" target="_blank" rel="noopener">ACID ENGINEER: One Synthesizer Core, Two Shells, and a Filter With a Face</a> One C++ synth core shared by a browser page and a DAW plugin, and a face whose mouth is the real filter curve.</li>
+              <li><a href="https://saulofilho.github.io/agent-eval-planner/" target="_blank" rel="noopener">agent-eval-planner</a> Reads an agent’s contract (system prompt, tools, out-of-scope rules) and builds an eval pack: attack prompts, pass/fail criteria, a JSONL suite and fixes. <a class="hub" href="https://rubygems.org/gems/agent_eval_planner" target="_blank" rel="noopener" title="Published on RubyGems: gem install agent_eval_planner">RubyGems</a></li>
+              <li><a href="https://saulofilho.github.io/agent-eval-planner-python/" target="_blank" rel="noopener">agent-eval-planner-python</a> The Python port, with the same output. Also runs in GitHub Actions. <a class="hub" href="https://pypi.org/project/agent-eval-planner/" target="_blank" rel="noopener" title="Published on PyPI: pip install agent-eval-planner">PyPI</a></li>
+              <li><a href="https://saulofilho.github.io/routes_api_spec_generator/" target="_blank" rel="noopener">routes_api_spec_generator</a> Reads a Rails API’s routes and controllers and writes rswag request specs. No OpenAPI file needed. <a class="hub" href="https://rubygems.org/gems/routes_api_spec_generator" target="_blank" rel="noopener" title="Published on RubyGems: gem install routes_api_spec_generator">RubyGems</a></li>
+              <li><a href="https://saulofilho.github.io/security-pentest-planner/" target="_blank" rel="noopener">security-pentest-planner</a> Turns OpenAPI specs, code or design docs into a pentest plan: attack vectors, payloads, fixes and RFCs for the structural ones. <a class="hub" href="https://rubygems.org/gems/security_pentest_planner" target="_blank" rel="noopener" title="Published on RubyGems: gem install security_pentest_planner">RubyGems</a></li>
+              <li><a href="https://saulofilho.github.io/security-pentest-planner-python/" target="_blank" rel="noopener">security-pentest-planner-python</a> The Python port: scope, engagement, contract risks, plan, fixes and selective RFCs. <a class="hub" href="https://pypi.org/project/security-pentest-planner/" target="_blank" rel="noopener" title="Published on PyPI: pip install security-pentest-planner">PyPI</a></li>
             </ul>
           </details>
 
@@ -212,40 +219,47 @@
               <li><a href="https://www.linkedin.com/feed/update/urn:li:activity:7501618206013370370/" target="_blank" rel="noopener">From pentest to AI skill</a> How a cybersecurity study plan became a reusable internal AI skill for pentest planning, and where AI must not replace AppSec. With Rachel Bullmann. <span class="stack">Sep 2026</span></li>
             </ul>
           </details>
+        </div>
+      </section>
 
-          <details class="group" id="clients" open>
-            <summary><span class="g-title">Client work</span><span class="label">Buena Vista Lab · 17</span></summary>
-            <p class="g-note">Freelance work through my studio, <a href="https://buenavistalab.com/" target="_blank" rel="noopener">Buena Vista Lab</a>. Clients include Polícia Federal, Kibon, Uber, Gillette, Brastemp, Saraiva, Absolut and Deco Capinhas.</p>
+      <section class="section" id="lab" aria-labelledby="lab-title">
+        <div class="section-head">
+          <h2 id="lab-title">Lab</h2>
+          <span class="label">Studies, experiments and papers</span>
+        </div>
+
+        <div class="groups">
+          <details class="group" id="papers" open>
+            <summary><span class="g-title">Papers</span><span class="label">3</span></summary>
             <ul>
-              <li><a href="https://loja.bblend.com.br/" target="_blank" rel="noopener">Brastemp B.blend Cápsulas</a> Store for Brazil’s first alcoholic drink capsules. <span class="stack">VTEX · Full stack</span></li>
-              <li><a href="https://loja.bblend.com.br/maquinas" target="_blank" rel="noopener">Brastemp B.blend Máquinas</a> Store for the B.blend machine that makes drinks, juices and sodas from capsules. <span class="stack">VTEX · Full stack</span></li>
-              <li><a href="https://www.deco.com.br/" target="_blank" rel="noopener">DecoSkin</a> Phone cases, screen protectors and accessories. <span class="stack">VTEX · Full stack</span></li>
-              <li><strong class="g-name">LAR Home Decor</strong> Home decor store. <span class="stack">Shopify · Full stack</span></li>
-              <li><strong class="g-name">ProductLab</strong> Landing for a sales platform that lets small brands sell like the big players. <span class="stack">Shopify · Front end</span></li>
-              <li><a href="https://fecmt.org.br/" target="_blank" rel="noopener">FECMT</a> News and services for FECMT, the education and culture federation of Mato Grosso. <span class="stack">Netlify CMS · Full stack</span></li>
-              <li><a href="https://santacontabilidade-pagina-de-materiais.netlify.app/" target="_blank" rel="noopener">Santa Contabilidade</a> Site for a digital accounting firm. <span class="stack">Netlify CMS · Full stack</span></li>
-              <li><a href="https://manual-customer-success.vercel.app/" target="_blank" rel="noopener">Manual do Customer Success</a> Landing page for an online course based on Hiram Damin’s book. <span class="stack">Landing page · Full stack</span></li>
-              <li><a href="https://ffwd.com.br/" target="_blank" rel="noopener">FFWD</a> Agency site with case studies, like Malwee’s 50th anniversary. <span class="stack">Netlify CMS · Full stack</span></li>
-              <li><a href="https://github.com/saulofilho/badcompany" target="_blank" rel="noopener">Bad Company</a> Site for a creative studio: branding, content and consultancy. <span class="stack">Site · Full stack</span></li>
-              <li><a href="https://wogofilmes.com.br/" target="_blank" rel="noopener">WOGO Filmes</a> Site for a video production company. <span class="stack">Netlify CMS · Full stack</span></li>
-              <li><a href="https://jessycasilva.work/" target="_blank" rel="noopener">Jessyca Creative</a> Portfolio for a creative. <span class="stack">Netlify CMS · Full stack</span></li>
-              <li><a href="https://github.com/saulofilho/benditocheiro" target="_blank" rel="noopener">Bendito Cheiro Art</a> Site for a handicraft brand. <span class="stack">Netlify CMS · Full stack</span></li>
-              <li><a href="https://github.com/saulofilho/zinetrip" target="_blank" rel="noopener">ZineTrip</a> A zine you scroll through. <span class="stack">Netlify CMS · Full stack</span></li>
-              <li><a href="https://github.com/saulofilho/instaxmmrs" target="_blank" rel="noopener">instaxmmrs</a> A wall of instant photos. <span class="stack">Netlify CMS · Full stack</span></li>
-              <li><a href="https://github.com/saulofilho/spdwd" target="_blank" rel="noopener">spdwd</a> Brand site for Speedweed. <span class="stack">Site · Full stack</span></li>
-              <li><a href="https://github.com/saulofilho/green-home" target="_blank" rel="noopener">Botanic Daily Data</a> An app for building your own harvest database by tracking and analyzing what goes in. <span class="stack">App · Full stack</span></li>
+              <li><a href="https://saulofilho.github.io/acid-engineer/paper/" target="_blank" rel="noopener">ACID ENGINEER: One Synthesizer Core, Two Shells, and a Filter With a Face</a> One C++ synth core shared by a browser page and a DAW plugin, and a face whose mouth is the real filter curve.</li>
+              <li><a href="https://saulofilho.github.io/cold-case-fm1/paper/" target="_blank" rel="noopener">COLD CASE: A Noir Band and the City It Plays, on a Small Synthesizer</a> A lo-fi noir firmware for the M-VAVE FM-1 in which every motion on the screen comes from the music.</li>
+              <li><a href="https://saulofilho.github.io/germinate-c64/paper/" target="_blank" rel="noopener">GERMINATE: A Baião That Grows in 252 Bytes</a> A technical paper on a 252-byte Commodore 64 intro where one clock and one LFSR drive both the music and a cellular-automaton field of a thousand trees.</li>
             </ul>
           </details>
 
-          <details class="group" id="advertising" open>
-            <summary><span class="g-title">Advertising</span><span class="label">The old days · 6</span></summary>
+          <details class="group" id="pixel" open>
+            <summary><span class="g-title">Pixel experiments</span><span class="label">Dither, pixels and print · 6</span></summary>
             <ul>
-              <li><strong class="g-name">Kibon</strong> A 3D key visual: an ice cream bar planted in a pot and watered.</li>
-              <li><strong class="g-name">Kibon Clock</strong> An ice-cream-bar clock installed on a square in Campinas.</li>
-              <li><strong class="g-name">Saraiva Pocket Books</strong> Print ad: Twenty Thousand Leagues Under the Sea embroidered on a jeans pocket.</li>
-              <li><strong class="g-name">Absolut</strong> Packaging concept: fruit in clear trays shaped like the bottle.</li>
-              <li><strong class="g-name">Uber</strong> UberTRIO, a promo inside the Uber app.</li>
-              <li><strong class="g-name">Barber</strong> A site where you could watch job interviews held in a barbershop, and hire the candidates.</li>
+              <li><a href="https://saulofilho.github.io/ascii/" target="_blank" rel="noopener">ASCII///LAB</a> Turns images, animated GIFs, video and your webcam into ASCII art in the browser, and exports it as text, PNG or an animated GIF.</li>
+              <li><a href="https://saulofilho.github.io/flora/" target="_blank" rel="noopener">DITHER FLORA</a> Pixel specimens grown from code: dithered blobs, stars, spirals, bursts and cells drawn by scalar fields, contour bands and ordered dither on a tiny grid. No image assets; every reroll is a new specimen.</li>
+              <li><a href="https://saulofilho.github.io/filtro-ega-dither/" target="_blank" rel="noopener">Filtro EGA Dither</a> Turns photos into late-80s PC game art: tall 1:2 pixels, a short magenta palette and checkerboard dither.</li>
+              <li><a href="https://saulofilho.github.io/MISPRINT/" target="_blank" rel="noopener">MISPRINT</a> Print-plate elements drawn by code: each one split into yellow, blue, black and red plates, each plate dithered on its own screen, worn in patches and knocked off register. Export a PNG or a layered SVG, one group per ink.</li>
+              <li><a href="https://saulofilho.github.io/raster-gif/" target="_blank" rel="noopener">RASTER GIF</a> Makes looping glitch-raster GIFs in the browser: moiré stripes, a tiny palette, black sync bars and torn lines.</li>
+              <li><a href="https://github.com/saulofilho/stage-select" target="_blank" rel="noopener">STAGE SELECT</a> Drop any image and it becomes a scrolling pixel-art arcade stage: cropped to 384 × 224, reduced to a palette taken from the picture, split into parallax layers, with a crowd, clouds and a front frame. The image never leaves the browser. In progress.</li>
+            </ul>
+          </details>
+
+          <details class="group" id="studies" open>
+            <summary><span class="g-title">Studies</span><span class="label">7</span></summary>
+            <ul>
+              <li><a href="https://saulofilho.github.io/acid-engineer/" target="_blank" rel="noopener">ACID ENGINEER</a> A study synth for understanding how modern multi-engine synths work: one C++ core that plays in the browser through WebAssembly and in a DAW as a VST3/AU plugin. Glitch, acid and the 1970s. In progress.</li>
+              <li><a href="https://github.com/saulofilho/black-box" target="_blank" rel="noopener">BLACK BOX</a> Opens the agent’s black box: reads Claude Code transcripts and shows the work the way an engineer would see it, with the phase the agent was in, what it read before changing anything, where things broke and how they got fixed. Parser, timeline and replay use no AI. In progress.</li>
+              <li><a href="https://saulofilho.github.io/rito-academico/" target="_blank" rel="noopener">O rito</a> An open guide, in Portuguese, to how a researcher is made in Brazil, from undergraduate research to the postdoc: the stages, the grants, the funnel in public CAPES and CNPq data, and the rules nobody writes down. In progress.</li>
+              <li><a href="https://saulofilho.github.io/paper-kit/" target="_blank" rel="noopener">paper-kit</a> Technical papers from HTML, in the 1990s ACM SIGGRAPH look or the Brazilian ABNT norm, with figures drawn by script and checks for every number. Also a Claude Code skill.</li>
+              <li><a href="https://saulofilho.github.io/prompt-engineering-ptbr/" target="_blank" rel="noopener">prompt-engineering-ptbr</a> Prompts written in Portuguese are legitimate, and they don’t need a translation to be taken seriously.</li>
+              <li><a href="https://saulofilho.github.io/software-engineer-txt/" target="_blank" rel="noopener">Software Engineer Atlas</a> Study notes, docs and papers on software engineering, from algorithms and system design to MCP and LGPD.</li>
+              <li><a href="https://github.com/saulofilho/support-your-localhost" target="_blank" rel="noopener">support-your-localhost</a> A hub of security tools that run 100% on your own machine. No cloud, no account, and your targets stay with you.</li>
             </ul>
           </details>
         </div>

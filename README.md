@@ -8,7 +8,7 @@ Saulo Filho's personal site: security tools for AI and the web, firmware for gro
 
 [![Live site](https://img.shields.io/badge/site-live-0a0a0a)](https://saulofilho.github.io/portfolio/) ![No build step](https://img.shields.io/badge/build-none-0a0a0a) ![License: MIT](https://img.shields.io/badge/license-MIT-0a0a0a)
 
-**At a glance:** 48 open source projects, 23 for clients · 4 firmwares accepted on [The Firmware Hub](https://thefirmwarehub.com/) · 7 packages on PyPI and RubyGems · 3 papers · 2 talks · plain HTML, CSS and JavaScript, no build step.
+**At a glance:** 51 open source projects, 23 for clients · 4 firmwares accepted on [The Firmware Hub](https://thefirmwarehub.com/) · 7 packages on PyPI and RubyGems · 3 papers · 2 talks · plain HTML, CSS and JavaScript, no build step.
 
 **Contents:** [Sections](#sections) · [Work](#work) · [Lab](#lab) · [Packages](#packages) · [Writing](#writing) · [Contact](#contact) · [Colors](#colors) · [Blog](#blog) · [Files](#files) · [Run locally](#run-locally)
 
@@ -45,11 +45,13 @@ Groups and the projects inside them are in alphabetical order.
 ### Apps
 
 - [Back to 1985](https://saulofilho.github.io/back-to-1985/): an ode to the 1985 windowing desktop, built from scratch for the browser: tiled windows that never overlap, 640 × 350 in pure black and white, with its own font, icons and pointer. Not an emulator. In progress.
+- [BURN-IN](https://github.com/saulofilho/BURN-IN): drop in any mark and it comes back as the ident of a 1980s cyberpunk megacorporation on a tired CRT: phosphor grille, scanlines, misconverged RGB, bloom, tracking tears and a cold division name underneath. Nothing leaves the browser.
 - [CHROME BLEED](https://saulofilho.github.io/chrome-bleed/): six live WebGL loops on a black page, where every shape bleeds into a full spectrum. Edit each loop in the browser and export it as a seamless GIF.
-- [GENERATION LOSS](https://github.com/saulofilho/generation-loss): runs pictures and video through simulated video gear in the browser: a digital camera and its codec, an NTSC signal, a VHS tape in a tired deck, a glitching TV and a CRT. Each stage simulates the gear, so the artifacts combine the way real ones did. In planning.
+- [GENERATION LOSS](https://saulofilho.github.io/generation-loss/): runs pictures and video through simulated video gear in the browser: a digital camera and its codec, an NTSC signal, a VHS tape in a tired deck, a glitching TV and a CRT. Each stage simulates the gear, so the artifacts combine the way real ones did. In planning.
 - [GERMINATE](https://saulofilho.github.io/germinate-c64/): a 256-byte intro for the Commodore 64: a baião that sprouts from a seed. It runs on a real C64, in VICE and in the browser. In progress.
 - [Hello 1984](https://saulofilho.github.io/hello-1984/): an ode to the desk of 1984, built from scratch for the browser: one menu bar, windows that overlap like paper, a Finder with disks and a Trash, eight desk accessories, a paint program and a word processor, in one bit on a 512 × 342 screen. Not an emulator.
 - [MaréSegura](https://mare-segura.ai.studio/): real-time tide forecasts, live ocean data, under-keel clearance alerts and nautical charts that work fully offline.
+- [PRESS F1](https://saulofilho.github.io/press-f1/): an ode to the power-on self test of a summer 1999 PC: the memory count, the drives answering one by one, the single beep, CMOS Checksum Bad and the blue Setup screen behind F1.
 - [SCRYER](https://saulofilho.github.io/scryer/): a video feedback visualizer in the browser: two channels, an analog-style feedback loop on the GPU, audio-reactive modulation, MIDI learn, and a recorder that feeds its own output back in.
 - [SYNTH DESK](https://saulofilho.github.io/synth-desk/): learn and set up a synth desk in the browser: patch cables between drawn devices and a judge tells you whether the connection works, and why. In progress.
 
@@ -125,18 +127,19 @@ Studies, experiments and papers, in alphabetical order.
 
 ### Pixel experiments
 
+- [AGAR](https://saulofilho.github.io/AGAR/): procedural culture specimens: dithered blobs, stars, rings, worms and colonies grown cell by cell, inked in five colours on cream paper, sometimes off register. A catalogue, a generator with PNG and SVG export, and six poster layouts.
 - [ASCII///LAB](https://saulofilho.github.io/ascii/): turns images, animated GIFs, video and your webcam into ASCII art in the browser, and exports it as text, PNG or an animated GIF.
 - [DITHER FLORA](https://saulofilho.github.io/flora/): pixel specimens grown from code: dithered blobs, stars, spirals, bursts and cells drawn by scalar fields, contour bands and ordered dither on a tiny grid. No image assets; every reroll is a new specimen.
 - [Filtro EGA Dither](https://saulofilho.github.io/filtro-ega-dither/): turns photos into late-80s PC game art: tall 1:2 pixels, a short magenta palette and checkerboard dither.
 - [MISPRINT](https://saulofilho.github.io/MISPRINT/): print-plate elements drawn by code: each one split into yellow, blue, black and red plates, each plate dithered on its own screen, worn in patches and knocked off register. Export a PNG or a layered SVG, one group per ink.
 - [PORE](https://saulofilho.github.io/PORE/): porous 3D specimens (gyroids, pierced discs, stretched membranes, cell shells) raymarched in WebGL and printed in 1-bit, each shown three ways: dithered on paper, inked on a dark ground and drawn in contour lines.
 - [RASTER GIF](https://saulofilho.github.io/raster-gif/): makes looping glitch-raster GIFs in the browser: moiré stripes, a tiny palette, black sync bars and torn lines.
-- [STAGE SELECT](https://github.com/saulofilho/stage-select): drop any image and it becomes a scrolling pixel-art arcade stage: cropped to 384 × 224, reduced to a palette taken from the picture, split into parallax layers, with a crowd, clouds and a front frame. The image never leaves the browser. In progress.
+- [STAGE SELECT](https://saulofilho.github.io/stage-select/): drop any image and it becomes a scrolling pixel-art arcade stage: cropped to 384 × 224, reduced to a palette taken from the picture, split into parallax layers, with a crowd, clouds and a front frame. The image never leaves the browser. In progress.
 
 ### Studies
 
 - [ACID ENGINEER](https://saulofilho.github.io/acid-engineer/): a study synth for understanding how modern multi-engine synths work: one C++ core that plays in the browser through WebAssembly and in a DAW as a VST3/AU plugin. Glitch, acid and the 1970s. In progress.
-- [BLACK BOX](https://github.com/saulofilho/black-box): opens the agent’s black box: reads Claude Code transcripts and shows the work the way an engineer would see it, with the phase the agent was in, what it read before changing anything, where things broke and how they got fixed. Parser, timeline and replay use no AI. In progress.
+- [BLACK BOX](https://saulofilho.github.io/black-box/): opens the agent’s black box: reads Claude Code transcripts and shows the work the way an engineer would see it, with the phase the agent was in, what it read before changing anything, where things broke and how they got fixed. Parser, timeline and replay use no AI. In progress.
 - [O rito](https://saulofilho.github.io/rito-academico/): an open guide, in Portuguese, to how a researcher is made in Brazil, from undergraduate research to the postdoc: the stages, the grants, the funnel in public CAPES and CNPq data, and the rules nobody writes down. In progress.
 - [paper-kit](https://saulofilho.github.io/paper-kit/): technical papers from HTML, in the 1990s ACM SIGGRAPH look or the Brazilian ABNT norm, with figures drawn by script and checks for every number. Also a Claude Code skill.
 - [prompt-engineering-ptbr](https://saulofilho.github.io/prompt-engineering-ptbr/): prompts written in Portuguese are legitimate, and they don’t need a translation to be taken seriously.

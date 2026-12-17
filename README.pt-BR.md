@@ -8,7 +8,7 @@ Site pessoal de Saulo Filho: ferramentas de segurança para IA e web, firmwares 
 
 [![Site no ar](https://img.shields.io/badge/site-no_ar-0a0a0a)](https://saulofilho.github.io/portfolio/) ![Sem build](https://img.shields.io/badge/build-nenhum-0a0a0a) ![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-0a0a0a)
 
-**Em resumo:** 48 projetos open source, 23 para clientes · 4 firmwares aceitos no [The Firmware Hub](https://thefirmwarehub.com/) · 7 pacotes no PyPI e no RubyGems · 3 papers · 2 palestras · HTML, CSS e JavaScript puros, sem build.
+**Em resumo:** 51 projetos open source, 23 para clientes · 4 firmwares aceitos no [The Firmware Hub](https://thefirmwarehub.com/) · 7 pacotes no PyPI e no RubyGems · 3 papers · 2 palestras · HTML, CSS e JavaScript puros, sem build.
 
 **Sumário:** [Seções](#seções) · [Work](#work) · [Lab](#lab) · [Pacotes](#pacotes) · [Textos](#textos) · [Contato](#contato) · [Cores](#cores) · [Blog](#blog) · [Arquivos](#arquivos) · [Rodar localmente](#rodar-localmente)
 
@@ -45,11 +45,13 @@ Os grupos e os projetos dentro deles estão em ordem alfabética.
 ### Apps
 
 - [Back to 1985](https://saulofilho.github.io/back-to-1985/): uma ode ao desktop de janelas de 1985, feita do zero para o navegador: janelas lado a lado que nunca se sobrepõem, 640 × 350 em preto e branco puro, com fonte, ícones e ponteiro próprios. Não é um emulador. Em andamento.
+- [BURN-IN](https://github.com/saulofilho/BURN-IN): solte qualquer marca e ela volta como a vinheta de uma megacorporação cyberpunk dos anos 1980 num CRT cansado: grade de fósforo, linhas de varredura, RGB desalinhado, brilho estourado, rasgos de tracking e o nome frio de uma divisão embaixo. Nada sai do navegador.
 - [CHROME BLEED](https://saulofilho.github.io/chrome-bleed/): seis loops em WebGL ao vivo numa página preta, em que cada forma escorre num espectro completo. Dá para editar cada loop no navegador e exportar como GIF sem emenda.
-- [GENERATION LOSS](https://github.com/saulofilho/generation-loss): passa fotos e vídeos por equipamento de vídeo simulado no navegador: uma câmera digital e o seu codec, um sinal NTSC, uma fita VHS num videocassete cansado, uma TV com defeito e um CRT. Cada etapa simula o aparelho, então os defeitos se somam como nos de verdade. Em planejamento.
+- [GENERATION LOSS](https://saulofilho.github.io/generation-loss/): passa fotos e vídeos por equipamento de vídeo simulado no navegador: uma câmera digital e o seu codec, um sinal NTSC, uma fita VHS num videocassete cansado, uma TV com defeito e um CRT. Cada etapa simula o aparelho, então os defeitos se somam como nos de verdade. Em planejamento.
 - [GERMINATE](https://saulofilho.github.io/germinate-c64/): uma intro de 256 bytes para o Commodore 64: um baião que brota de uma semente. Roda num C64 de verdade, no VICE e no navegador. Em andamento.
 - [Hello 1984](https://saulofilho.github.io/hello-1984/): uma ode à mesa de trabalho de 1984, feita do zero para o navegador: uma barra de menus, janelas que se empilham como papel, um Finder com discos e Lixo, oito acessórios de mesa, um programa de pintura e um editor de texto, em um bit numa tela de 512 × 342. Não é um emulador.
 - [MaréSegura](https://mare-segura.ai.studio/): previsão de marés em tempo real, dados do oceano ao vivo, alertas de folga sob a quilha e cartas náuticas que funcionam totalmente offline.
+- [PRESS F1](https://saulofilho.github.io/press-f1/): uma ode ao teste de inicialização de um PC do verão de 1999: a contagem da memória, os drives respondendo um a um, o bipe único, o CMOS Checksum Bad e a tela azul do Setup atrás do F1.
 - [SCRYER](https://saulofilho.github.io/scryer/): um visualizador de feedback de vídeo no navegador: dois canais, um loop de feedback com cara de analógico na GPU, modulação que reage ao áudio, MIDI learn e um gravador que devolve a própria saída para a entrada.
 - [SYNTH DESK](https://saulofilho.github.io/synth-desk/): aprenda a montar uma mesa de sintetizadores no navegador: ligue cabos entre os aparelhos desenhados e um juiz diz se a conexão funciona, e por quê. Em andamento.
 
@@ -125,18 +127,19 @@ Estudos, experimentos e papers, em ordem alfabética.
 
 ### Pixel experiments
 
+- [AGAR](https://saulofilho.github.io/AGAR/): espécimes de cultura procedurais: manchas, estrelas, anéis, vermes e colônias em dither, crescidos célula por célula e impressos em cinco cores sobre papel creme, às vezes fora de registro. Um catálogo, um gerador com exportação em PNG e SVG e seis layouts de pôster.
 - [ASCII///LAB](https://saulofilho.github.io/ascii/): transforma imagens, GIFs animados, vídeo e a sua webcam em arte ASCII no navegador, e exporta como texto, PNG ou GIF animado.
 - [DITHER FLORA](https://saulofilho.github.io/flora/): espécimes em pixel que crescem a partir de código: manchas, estrelas, espirais, explosões e células desenhadas por campos escalares, faixas de contorno e dither ordenado numa grade minúscula. Nenhuma imagem pronta; cada sorteio é um espécime novo.
 - [Filtro EGA Dither](https://saulofilho.github.io/filtro-ega-dither/): transforma fotos em arte de jogo de PC do fim dos anos 80: pixels altos 1:2, paleta curta magenta e dither em xadrez.
 - [MISPRINT](https://saulofilho.github.io/MISPRINT/): elementos de impressão desenhados por código: cada um separado em chapas amarela, azul, preta e vermelha, cada chapa com o seu próprio retículo de dither, gasta em manchas e fora de registro. Exporta PNG ou SVG em camadas, um grupo por tinta.
 - [PORE](https://saulofilho.github.io/PORE/): espécimes porosos em 3D (giroides, discos furados, membranas esticadas, cascas de células) renderizados com raymarching em WebGL e impressos em 1 bit, cada um mostrado de três jeitos: em dither sobre papel, em tinta sobre fundo escuro e em linhas de contorno.
 - [RASTER GIF](https://saulofilho.github.io/raster-gif/): faz GIFs em loop com raster glitch no navegador: listras de moiré, paleta minúscula, barras pretas de sincronia e linhas rasgadas.
-- [STAGE SELECT](https://github.com/saulofilho/stage-select): solte qualquer imagem e ela vira um cenário de fliperama em pixel art que rola na tela: recortada em 384 × 224, reduzida a uma paleta tirada da própria foto, dividida em camadas de paralaxe, com torcida, nuvens e uma moldura na frente. A imagem não sai do navegador. Em andamento.
+- [STAGE SELECT](https://saulofilho.github.io/stage-select/): solte qualquer imagem e ela vira um cenário de fliperama em pixel art que rola na tela: recortada em 384 × 224, reduzida a uma paleta tirada da própria foto, dividida em camadas de paralaxe, com torcida, nuvens e uma moldura na frente. A imagem não sai do navegador. Em andamento.
 
 ### Studies
 
 - [ACID ENGINEER](https://saulofilho.github.io/acid-engineer/): um sintetizador de estudo para entender como funcionam os synths modernos de vários motores: um único núcleo em C++ que toca no navegador via WebAssembly e numa DAW como plugin VST3/AU. Glitch, acid e anos 1970. Em andamento.
-- [BLACK BOX](https://github.com/saulofilho/black-box): abre a caixa-preta do agente: lê transcrições do Claude Code e mostra o trabalho como um engenheiro veria, com a fase em que o agente estava, o que ele leu antes de mudar alguma coisa, onde quebrou e como foi consertado. O parser, a linha do tempo e o replay não usam IA. Em andamento.
+- [BLACK BOX](https://saulofilho.github.io/black-box/): abre a caixa-preta do agente: lê transcrições do Claude Code e mostra o trabalho como um engenheiro veria, com a fase em que o agente estava, o que ele leu antes de mudar alguma coisa, onde quebrou e como foi consertado. O parser, a linha do tempo e o replay não usam IA. Em andamento.
 - [O rito](https://saulofilho.github.io/rito-academico/): um guia aberto sobre como se forma uma pesquisadora ou um pesquisador no Brasil, da iniciação científica ao pós-doutorado: as etapas, as bolsas, o funil nos dados públicos da CAPES e do CNPq e as regras que ninguém escreve. Em andamento.
 - [paper-kit](https://saulofilho.github.io/paper-kit/): artigos técnicos a partir de HTML, no visual ACM SIGGRAPH dos anos 1990 ou na norma ABNT, com figuras geradas por script e checagem de cada número. Também é uma skill do Claude Code.
 - [prompt-engineering-ptbr](https://saulofilho.github.io/prompt-engineering-ptbr/): prompts escritos em português são legítimos e não precisam de tradução para serem levados a sério.

@@ -15,8 +15,8 @@ Site pessoal de Saulo Filho: ferramentas de segurança para IA e web, firmwares 
 ## Seções
 
 - **About:** a home abre direto na apresentação.
-- **Writing:** os 5 posts mais recentes do blog. A lista completa fica em `blog.html`, agrupada por ano.
-- **Work:** projetos agrupados em Advertising, Analysis and detection, Apps, Client work, Firmware (M-VAVE FM-1 e SMK-37 Pro), Games, Offensive, Planning and generation e Talks, em ordem alfabética.
+- **Writing:** os 5 posts mais recentes do blog e as palestras. A lista completa fica em `blog.html`, agrupada por ano.
+- **Work:** projetos agrupados em Advertising, Analysis and detection, Apps, Client work, Firmware (M-VAVE FM-1 e SMK-37 Pro), Games, Offensive e Planning and generation, em ordem alfabética.
 - **Lab:** Papers, Pixel experiments e Studies, também em ordem alfabética.
 - **Retro:** odes a máquinas antigas: o Commodore 64, as mesas de trabalho de 1984 e 1985 e um PC de 1999.
 - **Let’s connect:** LinkedIn, GitHub, CV, Writing e 押忍.
@@ -107,11 +107,6 @@ Trabalhos freelance pelo meu estúdio, [Buena Vista Lab](https://buenavistalab.c
 - [security-pentest-planner](https://saulofilho.github.io/security-pentest-planner/): transforma specs OpenAPI, código ou design docs num plano de pentest: vetores de ataque, payloads, correções e RFCs para os itens estruturais. [![RubyGems](https://img.shields.io/gem/v/security_pentest_planner?label=RubyGems&color=0a0a0a)](https://rubygems.org/gems/security_pentest_planner)
 - [security-pentest-planner-python](https://saulofilho.github.io/security-pentest-planner-python/): a versão em Python: escopo, engajamento, riscos do contrato, plano, correções e RFCs seletivos. [![PyPI](https://img.shields.io/pypi/v/security-pentest-planner?label=PyPI&color=0a0a0a)](https://pypi.org/project/security-pentest-planner/)
 
-### Talks
-
-- [Evaluating agent guardrails](https://www.linkedin.com/feed/update/urn:li:activity:7515769221109358592/): como testar os limites de um agente de IA antes que ele chegue ao usuário, com o agent-eval-planner e três smoke tests de escopo, injeção e papel (TOTVS, out. 2026).
-- [From pentest to AI skill](https://www.linkedin.com/feed/update/urn:li:activity:7501618206013370370/): como um plano de estudos de cibersegurança virou uma skill de IA interna e reutilizável para planejar pentests, e onde a IA não pode substituir o AppSec. Com Rachel Bullmann (TOTVS, set. 2026).
-
 ## Lab
 
 Estudos, experimentos e papers, em ordem alfabética.
@@ -178,6 +173,11 @@ Os textos são escritos em português e cada um tem tradução para o inglês (a
 - [Usando a inteligência artificial para atacar a própria API](https://saulofilho.github.io/portfolio/post.html?p=usando-ia-para-atacar-a-propria-api) (3 ago. 2026), também no [Medium](https://medium.com/totvsdevelopers/usando-a-intelig%C3%AAncia-artificial-para-atacar-a-pr%C3%B3pria-api-acc7c343eb69)
 
 Todos os textos: https://saulofilho.github.io/portfolio/blog.html
+
+### Talks
+
+- [Evaluating agent guardrails](https://www.linkedin.com/feed/update/urn:li:activity:7515769221109358592/): como testar os limites de um agente de IA antes que ele chegue ao usuário, com o agent-eval-planner e três smoke tests de escopo, injeção e papel (TOTVS, out. 2026).
+- [From pentest to AI skill](https://www.linkedin.com/feed/update/urn:li:activity:7501618206013370370/): como um plano de estudos de cibersegurança virou uma skill de IA interna e reutilizável para planejar pentests, e onde a IA não pode substituir o AppSec. Com Rachel Bullmann (TOTVS, set. 2026).
 
 ## Contato
 

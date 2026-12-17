@@ -271,3 +271,6 @@ h2:hover .anchor, h3:hover .anchor, .anchor:focus { opacity: 1 }
 [data-style] { font-size-adjust: .53; font-synthesis: none }
 [data-style] :is(h1, h2, h3, .g-title, .brand, .readout strong) { letter-spacing: -0.01em }
 [data-style="c64"] :is(h1, h2, h3, .g-title, .brand) { letter-spacing: 0; line-height: 1.25 }
+
+/* Talks sit under the posts in Writing */
+.groups.talks { margin-top: 40px }

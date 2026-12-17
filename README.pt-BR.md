@@ -10,7 +10,7 @@ Site pessoal de Saulo Filho: ferramentas de segurança para IA e web, firmwares 
 
 **Em resumo:** 51 projetos open source, 23 para clientes · 4 firmwares aceitos no [The Firmware Hub](https://thefirmwarehub.com/) · 7 pacotes no PyPI e no RubyGems · 3 papers · 2 palestras · HTML, CSS e JavaScript puros, sem build.
 
-**Sumário:** [Seções](#seções) · [Work](#work) · [Lab](#lab) · [Pacotes](#pacotes) · [Textos](#textos) · [Contato](#contato) · [Cores](#cores) · [Blog](#blog) · [Arquivos](#arquivos) · [Rodar localmente](#rodar-localmente)
+**Sumário:** [Seções](#seções) · [Work](#work) · [Lab](#lab) · [Retro](#retro) · [Pacotes](#pacotes) · [Textos](#textos) · [Contato](#contato) · [Cores](#cores) · [Blog](#blog) · [Arquivos](#arquivos) · [Rodar localmente](#rodar-localmente)
 
 ## Seções
 
@@ -18,6 +18,7 @@ Site pessoal de Saulo Filho: ferramentas de segurança para IA e web, firmwares 
 - **Writing:** os 5 posts mais recentes do blog. A lista completa fica em `blog.html`, agrupada por ano.
 - **Work:** projetos agrupados em Advertising, Analysis and detection, Apps, Client work, Firmware (M-VAVE FM-1 e SMK-37 Pro), Games, Offensive, Planning and generation e Talks, em ordem alfabética.
 - **Lab:** Papers, Pixel experiments e Studies, também em ordem alfabética.
+- **Retro:** odes a máquinas antigas: o Commodore 64, as mesas de trabalho de 1984 e 1985 e um PC de 1999.
 - **Let’s connect:** LinkedIn, GitHub, CV, Writing e 押忍.
 - **押忍** (`osu.html`): um terminal estilo Matrix que lê em voz alta o que o navegador entrega a qualquer site, sem pedir permissão: IP, provedor e cidade aproximada, sistema, GPU, tela, idioma e fuso, bateria, fontes instaladas, um ID de fingerprint e, ao vivo, cursor, cliques e teclas. No fim aparece o desenho em ASCII. Nada é guardado; só a consulta de IP sai do navegador (geojs.io, com ipwho.is e ipinfo.io de reserva). Enter ou espaço pulam a animação, Esc volta para a home.
 
@@ -44,14 +45,10 @@ Os grupos e os projetos dentro deles estão em ordem alfabética.
 
 ### Apps
 
-- [Back to 1985](https://saulofilho.github.io/back-to-1985/): uma ode ao desktop de janelas de 1985, feita do zero para o navegador: janelas lado a lado que nunca se sobrepõem, 640 × 350 em preto e branco puro, com fonte, ícones e ponteiro próprios. Não é um emulador. Em andamento.
 - [BURN-IN](https://github.com/saulofilho/BURN-IN): solte qualquer marca e ela volta como a vinheta de uma megacorporação cyberpunk dos anos 1980 num CRT cansado: grade de fósforo, linhas de varredura, RGB desalinhado, brilho estourado, rasgos de tracking e o nome frio de uma divisão embaixo. Nada sai do navegador.
 - [CHROME BLEED](https://saulofilho.github.io/chrome-bleed/): seis loops em WebGL ao vivo numa página preta, em que cada forma escorre num espectro completo. Dá para editar cada loop no navegador e exportar como GIF sem emenda.
 - [GENERATION LOSS](https://saulofilho.github.io/generation-loss/): passa fotos e vídeos por equipamento de vídeo simulado no navegador: uma câmera digital e o seu codec, um sinal NTSC, uma fita VHS num videocassete cansado, uma TV com defeito e um CRT. Cada etapa simula o aparelho, então os defeitos se somam como nos de verdade. Em planejamento.
-- [GERMINATE](https://saulofilho.github.io/germinate-c64/): uma intro de 256 bytes para o Commodore 64: um baião que brota de uma semente. Roda num C64 de verdade, no VICE e no navegador. Em andamento.
-- [Hello 1984](https://saulofilho.github.io/hello-1984/): uma ode à mesa de trabalho de 1984, feita do zero para o navegador: uma barra de menus, janelas que se empilham como papel, um Finder com discos e Lixo, oito acessórios de mesa, um programa de pintura e um editor de texto, em um bit numa tela de 512 × 342. Não é um emulador.
 - [MaréSegura](https://mare-segura.ai.studio/): previsão de marés em tempo real, dados do oceano ao vivo, alertas de folga sob a quilha e cartas náuticas que funcionam totalmente offline.
-- [PRESS F1](https://saulofilho.github.io/press-f1/): uma ode ao teste de inicialização de um PC do verão de 1999: a contagem da memória, os drives respondendo um a um, o bipe único, o CMOS Checksum Bad e a tela azul do Setup atrás do F1.
 - [SCRYER](https://saulofilho.github.io/scryer/): um visualizador de feedback de vídeo no navegador: dois canais, um loop de feedback com cara de analógico na GPU, modulação que reage ao áudio, MIDI learn e um gravador que devolve a própria saída para a entrada.
 - [SYNTH DESK](https://saulofilho.github.io/synth-desk/): aprenda a montar uma mesa de sintetizadores no navegador: ligue cabos entre os aparelhos desenhados e um juiz diz se a conexão funciona, e por quê. Em andamento.
 
@@ -145,6 +142,15 @@ Estudos, experimentos e papers, em ordem alfabética.
 - [prompt-engineering-ptbr](https://saulofilho.github.io/prompt-engineering-ptbr/): prompts escritos em português são legítimos e não precisam de tradução para serem levados a sério.
 - [Software Engineer Atlas](https://saulofilho.github.io/software-engineer-txt/): anotações de estudo, docs e papers sobre engenharia de software, de algoritmos e system design a MCP e LGPD.
 - [support-your-localhost](https://github.com/saulofilho/support-your-localhost): um hub de ferramentas de segurança que rodam 100% na sua máquina. Sem nuvem, sem conta, sem enviar seus alvos para ninguém.
+
+## Retro
+
+Odes a máquinas antigas, em ordem alfabética. Nenhuma delas é um emulador.
+
+- [Back to 1985](https://saulofilho.github.io/back-to-1985/): uma ode ao desktop de janelas de 1985, feita do zero para o navegador: janelas lado a lado que nunca se sobrepõem, 640 × 350 em preto e branco puro, com fonte, ícones e ponteiro próprios. Não é um emulador. Em andamento.
+- [GERMINATE](https://saulofilho.github.io/germinate-c64/): uma intro de 256 bytes para o Commodore 64: um baião que brota de uma semente. Roda num C64 de verdade, no VICE e no navegador. Em andamento.
+- [Hello 1984](https://saulofilho.github.io/hello-1984/): uma ode à mesa de trabalho de 1984, feita do zero para o navegador: uma barra de menus, janelas que se empilham como papel, um Finder com discos e Lixo, oito acessórios de mesa, um programa de pintura e um editor de texto, em um bit numa tela de 512 × 342. Não é um emulador.
+- [PRESS F1](https://saulofilho.github.io/press-f1/): uma ode ao teste de inicialização de um PC do verão de 1999: a contagem da memória, os drives respondendo um a um, o bipe único, o CMOS Checksum Bad e a tela azul do Setup atrás do F1.
 
 ## Pacotes
 

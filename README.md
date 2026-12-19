@@ -45,7 +45,7 @@ Groups and the projects inside them are in alphabetical order.
 
 ### Apps
 
-- [BURN-IN](https://github.com/saulofilho/BURN-IN): drop in any mark and it comes back as the ident of a 1980s cyberpunk megacorporation on a tired CRT: phosphor grille, scanlines, misconverged RGB, bloom, tracking tears and a cold division name underneath. Nothing leaves the browser.
+- [BURN-IN](https://saulofilho.github.io/BURN-IN/): drop in any mark and it comes back as the ident of a 1980s cyberpunk megacorporation on a tired CRT: phosphor grille, scanlines, misconverged RGB, bloom, tracking tears and a cold division name underneath. Nothing leaves the browser.
 - [Cellframe](https://saulofilho.github.io/cellframe/): a framework-free TUI kit for the web: boxes, tables, bars, sparklines, spinners, buttons and windows drawn in box-drawing and block characters, measured in whole monospace cells. The markup stays the same and a theme gives the look.
 - [CHROME BLEED](https://saulofilho.github.io/chrome-bleed/): six live WebGL loops on a black page, where every shape bleeds into a full spectrum. Edit each loop in the browser and export it as a seamless GIF.
 - [GENERATION LOSS](https://saulofilho.github.io/generation-loss/): runs pictures and video through simulated video gear in the browser: a digital camera and its codec, an NTSC signal, a VHS tape in a tired deck, a glitching TV and a CRT. Each stage simulates the gear, so the artifacts combine the way real ones did. In planning.

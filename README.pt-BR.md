@@ -45,7 +45,7 @@ Os grupos e os projetos dentro deles estão em ordem alfabética.
 
 ### Apps
 
-- [BURN-IN](https://github.com/saulofilho/BURN-IN): solte qualquer marca e ela volta como a vinheta de uma megacorporação cyberpunk dos anos 1980 num CRT cansado: grade de fósforo, linhas de varredura, RGB desalinhado, brilho estourado, rasgos de tracking e o nome frio de uma divisão embaixo. Nada sai do navegador.
+- [BURN-IN](https://saulofilho.github.io/BURN-IN/): solte qualquer marca e ela volta como a vinheta de uma megacorporação cyberpunk dos anos 1980 num CRT cansado: grade de fósforo, linhas de varredura, RGB desalinhado, brilho estourado, rasgos de tracking e o nome frio de uma divisão embaixo. Nada sai do navegador.
 - [Cellframe](https://saulofilho.github.io/cellframe/): um kit de TUI para a web sem framework: caixas, tabelas, barras, sparklines, spinners, botões e janelas desenhados com caracteres de caixa e de bloco, medidos em células monoespaçadas inteiras. A marcação é sempre a mesma e o tema dá a aparência.
 - [CHROME BLEED](https://saulofilho.github.io/chrome-bleed/): seis loops em WebGL ao vivo numa página preta, em que cada forma escorre num espectro completo. Dá para editar cada loop no navegador e exportar como GIF sem emenda.
 - [GENERATION LOSS](https://saulofilho.github.io/generation-loss/): passa fotos e vídeos por equipamento de vídeo simulado no navegador: uma câmera digital e o seu codec, um sinal NTSC, uma fita VHS num videocassete cansado, uma TV com defeito e um CRT. Cada etapa simula o aparelho, então os defeitos se somam como nos de verdade. Em planejamento.

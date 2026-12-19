@@ -8,7 +8,7 @@ Site pessoal de Saulo Filho: ferramentas de segurança para IA e web, firmwares 
 
 [![Site no ar](https://img.shields.io/badge/site-no_ar-0a0a0a)](https://saulofilho.github.io/portfolio/) ![Sem build](https://img.shields.io/badge/build-nenhum-0a0a0a) ![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-0a0a0a)
 
-**Em resumo:** 51 projetos open source, 23 para clientes · 4 firmwares aceitos no [The Firmware Hub](https://thefirmwarehub.com/) · 7 pacotes no PyPI e no RubyGems · 3 papers · 2 palestras · HTML, CSS e JavaScript puros, sem build.
+**Em resumo:** 54 projetos open source, 23 para clientes · 4 firmwares aceitos no [The Firmware Hub](https://thefirmwarehub.com/) · 7 pacotes no PyPI e no RubyGems · 3 papers · 2 palestras · HTML, CSS e JavaScript puros, sem build.
 
 **Sumário:** [Seções](#seções) · [Work](#work) · [Lab](#lab) · [Retro](#retro) · [Pacotes](#pacotes) · [Textos](#textos) · [Contato](#contato) · [Cores](#cores) · [Blog](#blog) · [Arquivos](#arquivos) · [Rodar localmente](#rodar-localmente)
 
@@ -46,8 +46,10 @@ Os grupos e os projetos dentro deles estão em ordem alfabética.
 ### Apps
 
 - [BURN-IN](https://github.com/saulofilho/BURN-IN): solte qualquer marca e ela volta como a vinheta de uma megacorporação cyberpunk dos anos 1980 num CRT cansado: grade de fósforo, linhas de varredura, RGB desalinhado, brilho estourado, rasgos de tracking e o nome frio de uma divisão embaixo. Nada sai do navegador.
+- [Cellframe](https://saulofilho.github.io/cellframe/): um kit de TUI para a web sem framework: caixas, tabelas, barras, sparklines, spinners, botões e janelas desenhados com caracteres de caixa e de bloco, medidos em células monoespaçadas inteiras. A marcação é sempre a mesma e o tema dá a aparência.
 - [CHROME BLEED](https://saulofilho.github.io/chrome-bleed/): seis loops em WebGL ao vivo numa página preta, em que cada forma escorre num espectro completo. Dá para editar cada loop no navegador e exportar como GIF sem emenda.
 - [GENERATION LOSS](https://saulofilho.github.io/generation-loss/): passa fotos e vídeos por equipamento de vídeo simulado no navegador: uma câmera digital e o seu codec, um sinal NTSC, uma fita VHS num videocassete cansado, uma TV com defeito e um CRT. Cada etapa simula o aparelho, então os defeitos se somam como nos de verdade. Em planejamento.
+- [LAGERSTÄTTE](https://saulofilho.github.io/LAGERSTATTE/): um vale do Cretáceo que você observa por gerações: manadas pastam, predadores caçam, ninhos eclodem e os mortos viram fóssil na camada de rocha daquele ano, enquanto as características mudam por herança. Você mantém o caderno de um paleontólogo e escava os estratos. Em andamento.
 - [MaréSegura](https://mare-segura.ai.studio/): previsão de marés em tempo real, dados do oceano ao vivo, alertas de folga sob a quilha e cartas náuticas que funcionam totalmente offline.
 - [SCRYER](https://saulofilho.github.io/scryer/): um visualizador de feedback de vídeo no navegador: dois canais, um loop de feedback com cara de analógico na GPU, modulação que reage ao áudio, MIDI learn e um gravador que devolve a própria saída para a entrada.
 - [SYNTH DESK](https://saulofilho.github.io/synth-desk/): aprenda a montar uma mesa de sintetizadores no navegador: ligue cabos entre os aparelhos desenhados e um juiz diz se a conexão funciona, e por quê. Em andamento.
@@ -123,6 +125,7 @@ Estudos, experimentos e papers, em ordem alfabética.
 - [ASCII///LAB](https://saulofilho.github.io/ascii/): transforma imagens, GIFs animados, vídeo e a sua webcam em arte ASCII no navegador, e exporta como texto, PNG ou GIF animado.
 - [DITHER FLORA](https://saulofilho.github.io/flora/): espécimes em pixel que crescem a partir de código: manchas, estrelas, espirais, explosões e células desenhadas por campos escalares, faixas de contorno e dither ordenado numa grade minúscula. Nenhuma imagem pronta; cada sorteio é um espécime novo.
 - [Filtro EGA Dither](https://saulofilho.github.io/filtro-ega-dither/): transforma fotos em arte de jogo de PC do fim dos anos 80: pixels altos 1:2, paleta curta magenta e dither em xadrez.
+- [HOLOTYPE](https://saulofilho.github.io/holotype/): 9.999 espécimes gerados, um para cada número: forma, tintas, raridade e um nome latino inventado saem do número, na frente e no verso do cartão. No começo do desenvolvimento.
 - [MISPRINT](https://saulofilho.github.io/MISPRINT/): elementos de impressão desenhados por código: cada um separado em chapas amarela, azul, preta e vermelha, cada chapa com o seu próprio retículo de dither, gasta em manchas e fora de registro. Exporta PNG ou SVG em camadas, um grupo por tinta.
 - [PORE](https://saulofilho.github.io/PORE/): espécimes porosos em 3D (giroides, discos furados, membranas esticadas, cascas de células) renderizados com raymarching em WebGL e impressos em 1 bit, cada um mostrado de três jeitos: em dither sobre papel, em tinta sobre fundo escuro e em linhas de contorno.
 - [RASTER GIF](https://saulofilho.github.io/raster-gif/): faz GIFs em loop com raster glitch no navegador: listras de moiré, paleta minúscula, barras pretas de sincronia e linhas rasgadas.

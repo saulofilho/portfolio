@@ -8,7 +8,7 @@ Saulo Filho's personal site: security tools for AI and the web, firmware for gro
 
 [![Live site](https://img.shields.io/badge/site-live-0a0a0a)](https://saulofilho.github.io/portfolio/) ![No build step](https://img.shields.io/badge/build-none-0a0a0a) ![License: MIT](https://img.shields.io/badge/license-MIT-0a0a0a)
 
-**At a glance:** 51 open source projects, 23 for clients · 4 firmwares accepted on [The Firmware Hub](https://thefirmwarehub.com/) · 7 packages on PyPI and RubyGems · 3 papers · 2 talks · plain HTML, CSS and JavaScript, no build step.
+**At a glance:** 54 open source projects, 23 for clients · 4 firmwares accepted on [The Firmware Hub](https://thefirmwarehub.com/) · 7 packages on PyPI and RubyGems · 3 papers · 2 talks · plain HTML, CSS and JavaScript, no build step.
 
 **Contents:** [Sections](#sections) · [Work](#work) · [Lab](#lab) · [Retro](#retro) · [Packages](#packages) · [Writing](#writing) · [Contact](#contact) · [Colors](#colors) · [Blog](#blog) · [Files](#files) · [Run locally](#run-locally)
 
@@ -46,8 +46,10 @@ Groups and the projects inside them are in alphabetical order.
 ### Apps
 
 - [BURN-IN](https://github.com/saulofilho/BURN-IN): drop in any mark and it comes back as the ident of a 1980s cyberpunk megacorporation on a tired CRT: phosphor grille, scanlines, misconverged RGB, bloom, tracking tears and a cold division name underneath. Nothing leaves the browser.
+- [Cellframe](https://saulofilho.github.io/cellframe/): a framework-free TUI kit for the web: boxes, tables, bars, sparklines, spinners, buttons and windows drawn in box-drawing and block characters, measured in whole monospace cells. The markup stays the same and a theme gives the look.
 - [CHROME BLEED](https://saulofilho.github.io/chrome-bleed/): six live WebGL loops on a black page, where every shape bleeds into a full spectrum. Edit each loop in the browser and export it as a seamless GIF.
 - [GENERATION LOSS](https://saulofilho.github.io/generation-loss/): runs pictures and video through simulated video gear in the browser: a digital camera and its codec, an NTSC signal, a VHS tape in a tired deck, a glitching TV and a CRT. Each stage simulates the gear, so the artifacts combine the way real ones did. In planning.
+- [LAGERSTÄTTE](https://saulofilho.github.io/LAGERSTATTE/): a Cretaceous valley you watch over generations: herds graze, predators hunt, nests hatch, and the dead fossilize into that year’s layer of rock while traits drift through inheritance. You keep a paleontologist’s notebook and dig the strata. In progress.
 - [MaréSegura](https://mare-segura.ai.studio/): real-time tide forecasts, live ocean data, under-keel clearance alerts and nautical charts that work fully offline.
 - [SCRYER](https://saulofilho.github.io/scryer/): a video feedback visualizer in the browser: two channels, an analog-style feedback loop on the GPU, audio-reactive modulation, MIDI learn, and a recorder that feeds its own output back in.
 - [SYNTH DESK](https://saulofilho.github.io/synth-desk/): learn and set up a synth desk in the browser: patch cables between drawn devices and a judge tells you whether the connection works, and why. In progress.
@@ -123,6 +125,7 @@ Studies, experiments and papers, in alphabetical order.
 - [ASCII///LAB](https://saulofilho.github.io/ascii/): turns images, animated GIFs, video and your webcam into ASCII art in the browser, and exports it as text, PNG or an animated GIF.
 - [DITHER FLORA](https://saulofilho.github.io/flora/): pixel specimens grown from code: dithered blobs, stars, spirals, bursts and cells drawn by scalar fields, contour bands and ordered dither on a tiny grid. No image assets; every reroll is a new specimen.
 - [Filtro EGA Dither](https://saulofilho.github.io/filtro-ega-dither/): turns photos into late-80s PC game art: tall 1:2 pixels, a short magenta palette and checkerboard dither.
+- [HOLOTYPE](https://saulofilho.github.io/holotype/): 9,999 generated specimens, one for each number: form, inks, rarity and an invented Latin name all come from the number, front and back of the card. In early development.
 - [MISPRINT](https://saulofilho.github.io/MISPRINT/): print-plate elements drawn by code: each one split into yellow, blue, black and red plates, each plate dithered on its own screen, worn in patches and knocked off register. Export a PNG or a layered SVG, one group per ink.
 - [PORE](https://saulofilho.github.io/PORE/): porous 3D specimens (gyroids, pierced discs, stretched membranes, cell shells) raymarched in WebGL and printed in 1-bit, each shown three ways: dithered on paper, inked on a dark ground and drawn in contour lines.
 - [RASTER GIF](https://saulofilho.github.io/raster-gif/): makes looping glitch-raster GIFs in the browser: moiré stripes, a tiny palette, black sync bars and torn lines.

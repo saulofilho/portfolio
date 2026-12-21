@@ -8,7 +8,7 @@ Saulo Filho's personal site: security tools for AI and the web, firmware for gro
 
 [![Live site](https://img.shields.io/badge/site-live-0a0a0a)](https://saulofilho.github.io/portfolio/) ![No build step](https://img.shields.io/badge/build-none-0a0a0a) ![License: MIT](https://img.shields.io/badge/license-MIT-0a0a0a)
 
-**At a glance:** 56 open source projects, 23 for clients · 4 firmwares accepted on [The Firmware Hub](https://thefirmwarehub.com/) · 7 packages on PyPI and RubyGems · 4 papers · 2 talks · plain HTML, CSS and JavaScript, no build step.
+**At a glance:** 57 open source projects, 23 for clients · 4 firmwares accepted on [The Firmware Hub](https://thefirmwarehub.com/) · 7 packages on PyPI and RubyGems · 4 papers · 2 talks · plain HTML, CSS and JavaScript, no build step.
 
 **Contents:** [Sections](#sections) · [Work](#work) · [Lab](#lab) · [Retro](#retro) · [Packages](#packages) · [Writing](#writing) · [Contact](#contact) · [Colors](#colors) · [Blog](#blog) · [Files](#files) · [Run locally](#run-locally)
 
@@ -18,7 +18,7 @@ Saulo Filho's personal site: security tools for AI and the web, firmware for gro
 - **Writing:** the 5 most recent blog posts and the talks. The full list of posts is on `blog.html`, grouped by year.
 - **Work:** projects grouped into Advertising, Analysis and detection, Apps, Client work, Firmware (M-VAVE FM-1 and SMK-37 Pro), Games, Offensive, and Planning and generation, in alphabetical order.
 - **Lab:** Papers, Pixel experiments and Studies, also in alphabetical order.
-- **Retro:** odes to old machines: the Commodore 64, the 1984 and 1985 desks and a 1999 PC.
+- **Retro:** odes to old machines: the Commodore 64, the 1984 and 1985 desks, a 1998 screen saver and a 1999 PC.
 - **Let’s connect:** LinkedIn, GitHub, CV, Writing and 押忍.
 - **押忍** (`osu.html`): a Matrix-style terminal that reads back what your browser hands to any site without asking: IP, provider and rough location, system, GPU, screen, language and timezone, battery, installed fonts, a fingerprint ID and, live, your cursor, clicks and keys. It ends on the ASCII drawing. Nothing is stored; only the IP lookup leaves the browser (geojs.io, with ipwho.is and ipinfo.io as fallbacks). Enter or space skips the animation, Esc goes home.
 
@@ -151,6 +151,7 @@ Odes to old machines, in alphabetical order. None of them is an emulator.
 - [Back to 1985](https://saulofilho.github.io/back-to-1985/): an ode to the 1985 windowing desktop, built from scratch for the browser: tiled windows that never overlap, 640 × 350 in pure black and white, with its own font, icons and pointer. Not an emulator. In progress.
 - [GERMINATE](https://saulofilho.github.io/germinate-c64/): a 256-byte intro for the Commodore 64: a baião that sprouts from a seed. It runs on a real C64, in VICE and in the browser. In progress.
 - [Hello 1984](https://saulofilho.github.io/hello-1984/): an ode to the desk of 1984, built from scratch for the browser: one menu bar, windows that overlap like paper, a Finder with disks and a Trash, eight desk accessories, a paint program and a word processor, in one bit on a 512 × 342 screen. Not an emulator.
+- [IDLE REEF](https://saulofilho.github.io/idle-reef/): an ode to the underwater screen saver of 1998, and it keeps the old rule: the reef only comes if you do nothing, and the longer you wait, the better the company. Any key, click or nudge of the mouse ends it.
 - [PRESS F1](https://saulofilho.github.io/press-f1/): an ode to the power-on self test of a summer 1999 PC: the memory count, the drives answering one by one, the single beep, CMOS Checksum Bad and the blue Setup screen behind F1.
 
 ## Packages

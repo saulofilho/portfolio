@@ -8,7 +8,7 @@ Site pessoal de Saulo Filho: ferramentas de segurança para IA e web, firmwares 
 
 [![Site no ar](https://img.shields.io/badge/site-no_ar-0a0a0a)](https://saulofilho.github.io/portfolio/) ![Sem build](https://img.shields.io/badge/build-nenhum-0a0a0a) ![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-0a0a0a)
 
-**Em resumo:** 54 projetos open source, 23 para clientes · 4 firmwares aceitos no [The Firmware Hub](https://thefirmwarehub.com/) · 7 pacotes no PyPI e no RubyGems · 4 papers · 2 palestras · HTML, CSS e JavaScript puros, sem build.
+**Em resumo:** 55 projetos open source, 23 para clientes · 4 firmwares aceitos no [The Firmware Hub](https://thefirmwarehub.com/) · 7 pacotes no PyPI e no RubyGems · 4 papers · 2 palestras · HTML, CSS e JavaScript puros, sem build.
 
 **Sumário:** [Seções](#seções) · [Work](#work) · [Lab](#lab) · [Retro](#retro) · [Pacotes](#pacotes) · [Textos](#textos) · [Contato](#contato) · [Cores](#cores) · [Blog](#blog) · [Arquivos](#arquivos) · [Rodar localmente](#rodar-localmente)
 
@@ -130,6 +130,7 @@ Estudos, experimentos e papers, em ordem alfabética.
 - [MISPRINT](https://saulofilho.github.io/MISPRINT/): elementos de impressão desenhados por código: cada um separado em chapas amarela, azul, preta e vermelha, cada chapa com o seu próprio retículo de dither, gasta em manchas e fora de registro. Exporta PNG ou SVG em camadas, um grupo por tinta.
 - [PORE](https://saulofilho.github.io/PORE/): espécimes porosos em 3D (giroides, discos furados, membranas esticadas, cascas de células) renderizados com raymarching em WebGL e impressos em 1 bit, cada um mostrado de três jeitos: em dither sobre papel, em tinta sobre fundo escuro e em linhas de contorno.
 - [RASTER GIF](https://saulofilho.github.io/raster-gif/): faz GIFs em loop com raster glitch no navegador: listras de moiré, paleta minúscula, barras pretas de sincronia e linhas rasgadas.
+- [SPARE PARTS](https://saulofilho.github.io/spare-parts/): uma caixa aleatória de formas vetoriais em dither, desenhadas por código: contas, pixels, barras, traços e contornos em cinco tintas sobre papel creme. Dá para abrir cada peça pelas camadas de tinta, montar pôsteres com elas e exportar em SVG ou PNG.
 - [STAGE SELECT](https://saulofilho.github.io/stage-select/): solte qualquer imagem e ela vira um cenário de fliperama em pixel art que rola na tela: recortada em 384 × 224, reduzida a uma paleta tirada da própria foto, dividida em camadas de paralaxe, com torcida, nuvens e uma moldura na frente. A imagem não sai do navegador. Em andamento.
 
 ### Studies

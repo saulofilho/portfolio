@@ -8,7 +8,7 @@ Saulo Filho's personal site: security tools for AI and the web, firmware for gro
 
 [![Live site](https://img.shields.io/badge/site-live-0a0a0a)](https://saulofilho.github.io/portfolio/) ![No build step](https://img.shields.io/badge/build-none-0a0a0a) ![License: MIT](https://img.shields.io/badge/license-MIT-0a0a0a)
 
-**At a glance:** 54 open source projects, 23 for clients · 4 firmwares accepted on [The Firmware Hub](https://thefirmwarehub.com/) · 7 packages on PyPI and RubyGems · 4 papers · 2 talks · plain HTML, CSS and JavaScript, no build step.
+**At a glance:** 55 open source projects, 23 for clients · 4 firmwares accepted on [The Firmware Hub](https://thefirmwarehub.com/) · 7 packages on PyPI and RubyGems · 4 papers · 2 talks · plain HTML, CSS and JavaScript, no build step.
 
 **Contents:** [Sections](#sections) · [Work](#work) · [Lab](#lab) · [Retro](#retro) · [Packages](#packages) · [Writing](#writing) · [Contact](#contact) · [Colors](#colors) · [Blog](#blog) · [Files](#files) · [Run locally](#run-locally)
 
@@ -130,6 +130,7 @@ Studies, experiments and papers, in alphabetical order.
 - [MISPRINT](https://saulofilho.github.io/MISPRINT/): print-plate elements drawn by code: each one split into yellow, blue, black and red plates, each plate dithered on its own screen, worn in patches and knocked off register. Export a PNG or a layered SVG, one group per ink.
 - [PORE](https://saulofilho.github.io/PORE/): porous 3D specimens (gyroids, pierced discs, stretched membranes, cell shells) raymarched in WebGL and printed in 1-bit, each shown three ways: dithered on paper, inked on a dark ground and drawn in contour lines.
 - [RASTER GIF](https://saulofilho.github.io/raster-gif/): makes looping glitch-raster GIFs in the browser: moiré stripes, a tiny palette, black sync bars and torn lines.
+- [SPARE PARTS](https://saulofilho.github.io/spare-parts/): a random bin of dithered vector shapes drawn from code: beads, pixels, bars, ticks and outlines in five inks on cream paper. Open any part by its ink layers, compose posters from them, and export as SVG or PNG.
 - [STAGE SELECT](https://saulofilho.github.io/stage-select/): drop any image and it becomes a scrolling pixel-art arcade stage: cropped to 384 × 224, reduced to a palette taken from the picture, split into parallax layers, with a crowd, clouds and a front frame. The image never leaves the browser. In progress.
 
 ### Studies

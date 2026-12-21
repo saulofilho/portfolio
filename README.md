@@ -90,9 +90,12 @@ Freelance work through my studio, [Buena Vista Lab](https://buenavistalab.com/).
 - [Spectral Relief](https://saulofilho.github.io/spectral-relief/): a music visualizer study for synths: the sound spectrum drawn as a halftone mountain range, for the FM-1 and Ableton Live.
 - [synth-firmware](https://saulofilho.github.io/synth-firmware/): a Claude Code plugin that packages the COQUÍ method for building the next FM-1 firmware.
 
-### Games (in development)
+### Games
 
+- [COLD DECK](https://saulofilho.github.io/cold-case-fm1/cold-deck/play/): klondike solitaire in the COLD CASE city, with a 52-card pixel-art deck: the court is the people of the case files, and every deal is a case number.
 - [Hound.exe](https://saulofilho.github.io/hound-exe/): a 1-bit action metroidvania inside an infected computer. You play the hound from scopehound, sniffing and blasting bugs folder by folder down to the kernel. Planned for Steam.
+- [THE CHASE](https://saulofilho.github.io/cold-case-fm1/the-chase/): a driving game hidden in the COLD CASE firmware: the road bends at every chord change of your own pattern and you steer on the beat to stay on the suspect’s tail lights. The page has a playable sketch.
+- [THE FILES](https://saulofilho.github.io/cold-case-fm1/the-files/play/): a noir puzzle in the browser: eight cold cases told in scenes out of order. Put each night back together by ear, since the band only flows in the right order, then find the red evidence and accuse.
 
 ### Offensive (authorized use only)
 

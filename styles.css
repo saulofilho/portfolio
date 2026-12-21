@@ -30,6 +30,28 @@ a { color: inherit }
 img { max-width: 100%; height: auto }
 ::selection { background: var(--fg); color: var(--bg) }
 
+/* Scrollbar: a thin bar on a hairline rail that thickens under the pointer.
+   It uses the palette, so it follows the Colors dialog */
+::-webkit-scrollbar { width: 14px; height: 14px }
+::-webkit-scrollbar-track { background: var(--bg) }
+::-webkit-scrollbar-track:vertical { border-left: 1px solid var(--line) }
+::-webkit-scrollbar-track:horizontal { border-top: 1px solid var(--line) }
+::-webkit-scrollbar-thumb { background: var(--fg) content-box; border: solid transparent; border-width: 3px 4px 3px 5px; min-height: 48px }
+::-webkit-scrollbar-thumb:horizontal { border-width: 5px 3px 4px; min-width: 48px }
+::-webkit-scrollbar-thumb:hover, ::-webkit-scrollbar-thumb:active { border-width: 3px 2px 3px 3px }
+::-webkit-scrollbar-thumb:horizontal:hover, ::-webkit-scrollbar-thumb:horizontal:active { border-width: 3px 3px 2px }
+::-webkit-scrollbar-corner { background: var(--bg) }
+/* Side index, code blocks and tables: smaller and quieter */
+:is(.toc, .code pre, .table-wrap)::-webkit-scrollbar { width: 6px; height: 6px }
+:is(.toc, .code pre, .table-wrap)::-webkit-scrollbar-track { background: transparent; border: 0 }
+:is(.toc, .code pre, .table-wrap)::-webkit-scrollbar-thumb { background: var(--faint); border: 0 }
+:is(.toc, .code pre, .table-wrap)::-webkit-scrollbar-thumb:hover { background: var(--fg) }
+/* Firefox has no ::-webkit-scrollbar. Kept apart because Chrome drops the rules above when it sees scrollbar-color */
+@supports not selector(::-webkit-scrollbar) {
+  * { scrollbar-width: thin; scrollbar-color: var(--faint) transparent }
+  html { scrollbar-color: var(--fg) var(--bg) }
+}
+
 .container { width: 100%; max-width: calc(var(--max) + 48px); margin: 0 auto;
   padding-left: max(24px, env(safe-area-inset-left, 0px)); padding-right: max(24px, env(safe-area-inset-right, 0px)) }
 .skip { position: absolute; left: 16px; top: -60px; background: var(--fg); color: var(--bg); padding: 8px 14px; z-index: 20 }

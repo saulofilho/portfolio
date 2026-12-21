@@ -254,6 +254,7 @@ h2:hover .anchor, h3:hover .anchor, .anchor:focus { opacity: 1 }
 .footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-top: 56px;
   padding-block: 24px calc(32px + env(safe-area-inset-bottom, 0px)); border-top: 1px solid var(--line) }
 .footer .no { flex-basis: 100%; margin: 0; color: var(--fg) }
+.flag { height: 1.8em; width: auto; margin-left: .5em; vertical-align: -.55em; fill: currentColor }
 .footer a { text-decoration: none }
 .footer a:hover { color: var(--fg) }
 

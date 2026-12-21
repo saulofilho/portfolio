@@ -8,7 +8,7 @@ Site pessoal de Saulo Filho: ferramentas de segurança para IA e web, firmwares 
 
 [![Site no ar](https://img.shields.io/badge/site-no_ar-0a0a0a)](https://saulofilho.github.io/portfolio/) ![Sem build](https://img.shields.io/badge/build-nenhum-0a0a0a) ![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-0a0a0a)
 
-**Em resumo:** 54 projetos open source, 23 para clientes · 4 firmwares aceitos no [The Firmware Hub](https://thefirmwarehub.com/) · 7 pacotes no PyPI e no RubyGems · 3 papers · 2 palestras · HTML, CSS e JavaScript puros, sem build.
+**Em resumo:** 54 projetos open source, 23 para clientes · 4 firmwares aceitos no [The Firmware Hub](https://thefirmwarehub.com/) · 7 pacotes no PyPI e no RubyGems · 4 papers · 2 palestras · HTML, CSS e JavaScript puros, sem build.
 
 **Sumário:** [Seções](#seções) · [Work](#work) · [Lab](#lab) · [Retro](#retro) · [Pacotes](#pacotes) · [Textos](#textos) · [Contato](#contato) · [Cores](#cores) · [Blog](#blog) · [Arquivos](#arquivos) · [Rodar localmente](#rodar-localmente)
 
@@ -118,6 +118,7 @@ Estudos, experimentos e papers, em ordem alfabética.
 - [ACID ENGINEER: One Synthesizer Core, Two Shells, and a Filter With a Face](https://saulofilho.github.io/acid-engineer/paper/): um núcleo de sintetizador em C++ compartilhado por uma página no navegador e um plugin de DAW, e um rosto cuja boca é a curva real do filtro.
 - [COLD CASE: A Noir Band and the City It Plays, on a Small Synthesizer](https://saulofilho.github.io/cold-case-fm1/paper/): artigo técnico sobre um firmware lo-fi noir para o M-VAVE FM-1 em que todo movimento na tela vem da música.
 - [GERMINATE: A Baião That Grows in 252 Bytes](https://saulofilho.github.io/germinate-c64/paper/): artigo técnico sobre uma intro de 252 bytes para o Commodore 64 em que um único relógio e um único LFSR comandam a música e um autômato celular de mil árvores.
+- [LAGERSTÄTTE: A Seeded Cretaceous Valley That Lays Down Its Own Fossil Record](https://saulofilho.github.io/LAGERSTATTE/paper/): artigo técnico sobre um ecossistema no navegador que é função pura de uma semente, medido em 500 anos e 20 sementes, cujas mortes viram as camadas da própria rocha.
 
 ### Pixel experiments
 

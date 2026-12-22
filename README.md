@@ -8,7 +8,7 @@ Saulo Filho's personal site: security tools for AI and the web, firmware for gro
 
 [![Live site](https://img.shields.io/badge/site-live-0a0a0a)](https://saulofilho.github.io/portfolio/) ![No build step](https://img.shields.io/badge/build-none-0a0a0a) ![License: MIT](https://img.shields.io/badge/license-MIT-0a0a0a)
 
-**At a glance:** 57 open source projects, 23 for clients · 4 firmwares accepted on [The Firmware Hub](https://thefirmwarehub.com/) · 7 packages on PyPI and RubyGems · 6 papers · 2 talks · plain HTML, CSS and JavaScript, no build step.
+**At a glance:** 58 open source projects, 23 for clients · 4 firmwares accepted on [The Firmware Hub](https://thefirmwarehub.com/) · 7 packages on PyPI and RubyGems · 6 papers · 2 talks · plain HTML, CSS and JavaScript, no build step.
 
 **Contents:** [Sections](#sections) · [Work](#work) · [Lab](#lab) · [Retro](#retro) · [Packages](#packages) · [Writing](#writing) · [Contact](#contact) · [Colors](#colors) · [Blog](#blog) · [Files](#files) · [Run locally](#run-locally)
 
@@ -143,6 +143,7 @@ Studies, experiments and papers, in alphabetical order.
 
 - [ACID ENGINEER](https://saulofilho.github.io/acid-engineer/): a study synth for understanding how modern multi-engine synths work: one C++ core that plays in the browser through WebAssembly and in a DAW as a VST3/AU plugin. Glitch, acid and the 1970s. In progress.
 - [BLACK BOX](https://saulofilho.github.io/black-box/): opens the agent’s black box: reads Claude Code transcripts and shows the work the way an engineer would see it, with the phase the agent was in, what it read before changing anything, where things broke and how they got fixed. Parser, timeline and replay use no AI. In progress.
+- [FACEPLATE](https://saulofilho.github.io/faceplate/): a study of sound panels in 3D: a synth voice, a four-channel mixer, a ten-band equalizer and a hi-fi receiver, wired in series, with every knob, fader, key and switch working. Point at any part to read why it looks the way it does.
 - [O rito](https://saulofilho.github.io/rito-academico/): an open guide, in Portuguese, to how a researcher is made in Brazil, from undergraduate research to the postdoc: the stages, the grants, the funnel in public CAPES and CNPq data, and the rules nobody writes down. In progress.
 - [paper-kit](https://saulofilho.github.io/paper-kit/): technical papers from HTML, in the 1990s ACM SIGGRAPH look or the Brazilian ABNT norm, with figures drawn by script and checks for every number. Also a Claude Code skill.
 - [prompt-engineering-ptbr](https://saulofilho.github.io/prompt-engineering-ptbr/): prompts written in Portuguese are legitimate, and they don’t need a translation to be taken seriously.

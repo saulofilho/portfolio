@@ -8,7 +8,7 @@ Site pessoal de Saulo Filho: ferramentas de segurança para IA e web, firmwares 
 
 [![Site no ar](https://img.shields.io/badge/site-no_ar-0a0a0a)](https://saulofilho.github.io/portfolio/) ![Sem build](https://img.shields.io/badge/build-nenhum-0a0a0a) ![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-0a0a0a)
 
-**Em resumo:** 57 projetos open source, 23 para clientes · 4 firmwares aceitos no [The Firmware Hub](https://thefirmwarehub.com/) · 7 pacotes no PyPI e no RubyGems · 5 papers · 2 palestras · HTML, CSS e JavaScript puros, sem build.
+**Em resumo:** 57 projetos open source, 23 para clientes · 4 firmwares aceitos no [The Firmware Hub](https://thefirmwarehub.com/) · 7 pacotes no PyPI e no RubyGems · 6 papers · 2 palestras · HTML, CSS e JavaScript puros, sem build.
 
 **Sumário:** [Seções](#seções) · [Work](#work) · [Lab](#lab) · [Retro](#retro) · [Pacotes](#pacotes) · [Textos](#textos) · [Contato](#contato) · [Cores](#cores) · [Blog](#blog) · [Arquivos](#arquivos) · [Rodar localmente](#rodar-localmente)
 
@@ -38,7 +38,7 @@ Os grupos e os projetos dentro deles estão em ordem alfabética.
 ### Analysis and detection
 
 - [agent-eval-loop](https://saulofilho.github.io/agent-eval-loop/): um ciclo local para melhorar agentes de LLM: coleta traces, pontua, monta datasets, roda a suíte contra o agente de verdade, muda o prompt e compara. Um arquivo SQLite no seu projeto, sem conta, e um plugin (MCP e skills) para agentes de código. Em andamento.
-- [Exposure Canary](https://saulofilho.github.io/exposure-canary/): planta canary tokens (URL, DNS, e-mail) em ativos seus e avisa quando, e por quem, cada um foi tocado.
+- [Exposure Canary](https://saulofilho.github.io/exposure-canary/): planta canary tokens (URL, DNS, e-mail) em ativos seus e avisa quando, e de qual origem, cada um foi tocado.
 - [secscan (Python)](https://github.com/saulofilho/secscan-python): a versão em Python do mesmo motor, com as mesmas regras, notas e relatórios. [![PyPI](https://img.shields.io/pypi/v/secscan-sast?label=PyPI&color=0a0a0a)](https://pypi.org/project/secscan-sast/)
 - [secscan (Ruby)](https://github.com/saulofilho/secscan-ruby): um motor de análise estática como gem e CLI em Ruby: segredos fixos no código e caminhos sensíveis de API em JavaScript e TypeScript, uma nota de risco, relatórios SARIF com os valores mascarados e um bloqueio no CI. [![RubyGems](https://img.shields.io/gem/v/secscan?label=RubyGems&color=0a0a0a)](https://rubygems.org/gems/secscan)
 - [WebAudit Pro](https://webauditpro.ai.studio/): audita um site em segurança, SEO, performance, acessibilidade e privacidade, com relatórios e diffs visuais.
@@ -121,6 +121,7 @@ Estudos, experimentos e papers, em ordem alfabética.
 - [ACID ENGINEER: One Synthesizer Core, Two Shells, and a Filter With a Face](https://saulofilho.github.io/acid-engineer/paper/): um núcleo de sintetizador em C++ compartilhado por uma página no navegador e um plugin de DAW, e um rosto cuja boca é a curva real do filtro.
 - [Caipora: Red Teaming de LLMs, Agentes e Servidores MCP com Foco no Brasil](https://saulofilho.github.io/caipora/paper/): artigo em português, no modelo da SBC, que mede a própria ferramenta de red teaming em alvos de comportamento conhecido, corrige os quatro defeitos que encontra e mede de novo.
 - [COLD CASE: A Noir Band and the City It Plays, on a Small Synthesizer](https://saulofilho.github.io/cold-case-fm1/paper/): artigo técnico sobre um firmware lo-fi noir para o M-VAVE FM-1 em que todo movimento na tela vem da música.
+- [Exposure Canary: A Small Registry for Canaries on Assets You Own, and What Its Alerts Mean](https://saulofilho.github.io/exposure-canary/paper/): artigo técnico que mede um registro de canary tokens com eventos de resposta conhecida, corrige as falhas que encontra, entre elas iscas perdidas, e mede de novo.
 - [GERMINATE: A Baião That Grows in 252 Bytes](https://saulofilho.github.io/germinate-c64/paper/): artigo técnico sobre uma intro de 252 bytes para o Commodore 64 em que um único relógio e um único LFSR comandam a música e um autômato celular de mil árvores.
 - [LAGERSTÄTTE: A Seeded Cretaceous Valley That Lays Down Its Own Fossil Record](https://saulofilho.github.io/LAGERSTATTE/paper/): artigo técnico sobre um ecossistema no navegador que é função pura de uma semente, medido em 500 anos e 20 sementes, cujas mortes viram as camadas da própria rocha.
 

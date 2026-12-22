@@ -8,7 +8,7 @@ Saulo Filho's personal site: security tools for AI and the web, firmware for gro
 
 [![Live site](https://img.shields.io/badge/site-live-0a0a0a)](https://saulofilho.github.io/portfolio/) ![No build step](https://img.shields.io/badge/build-none-0a0a0a) ![License: MIT](https://img.shields.io/badge/license-MIT-0a0a0a)
 
-**At a glance:** 57 open source projects, 23 for clients · 4 firmwares accepted on [The Firmware Hub](https://thefirmwarehub.com/) · 7 packages on PyPI and RubyGems · 5 papers · 2 talks · plain HTML, CSS and JavaScript, no build step.
+**At a glance:** 57 open source projects, 23 for clients · 4 firmwares accepted on [The Firmware Hub](https://thefirmwarehub.com/) · 7 packages on PyPI and RubyGems · 6 papers · 2 talks · plain HTML, CSS and JavaScript, no build step.
 
 **Contents:** [Sections](#sections) · [Work](#work) · [Lab](#lab) · [Retro](#retro) · [Packages](#packages) · [Writing](#writing) · [Contact](#contact) · [Colors](#colors) · [Blog](#blog) · [Files](#files) · [Run locally](#run-locally)
 
@@ -38,7 +38,7 @@ Groups and the projects inside them are in alphabetical order.
 ### Analysis and detection
 
 - [agent-eval-loop](https://saulofilho.github.io/agent-eval-loop/): a local loop to improve LLM agents: collect traces, score them, build datasets, run the suite against the live agent, change the prompt, compare. A SQLite file in your project, no account, and a plugin (MCP and skills) for coding agents. In progress.
-- [Exposure Canary](https://saulofilho.github.io/exposure-canary/): plants canary tokens (URL, DNS, email) on assets you own and tells you when, and by whom, each one was touched.
+- [Exposure Canary](https://saulofilho.github.io/exposure-canary/): plants canary tokens (URL, DNS, email) on assets you own and tells you when, and from which source, each one was touched.
 - [secscan (Python)](https://github.com/saulofilho/secscan-python): the Python port of the same engine, with the same rules, scores and reports. [![PyPI](https://img.shields.io/pypi/v/secscan-sast?label=PyPI&color=0a0a0a)](https://pypi.org/project/secscan-sast/)
 - [secscan (Ruby)](https://github.com/saulofilho/secscan-ruby): a static analysis engine as a Ruby gem and CLI: hardcoded secrets and sensitive API paths in JavaScript and TypeScript, a risk score, masked SARIF reports and a CI gate. [![RubyGems](https://img.shields.io/gem/v/secscan?label=RubyGems&color=0a0a0a)](https://rubygems.org/gems/secscan)
 - [WebAudit Pro](https://webauditpro.ai.studio/): audits a website for security, SEO, performance, accessibility and privacy, with reports and visual diffs.
@@ -121,6 +121,7 @@ Studies, experiments and papers, in alphabetical order.
 - [ACID ENGINEER: One Synthesizer Core, Two Shells, and a Filter With a Face](https://saulofilho.github.io/acid-engineer/paper/): one C++ synth core shared by a browser page and a DAW plugin, and a face whose mouth is the real filter curve.
 - [Caipora: Red Teaming de LLMs, Agentes e Servidores MCP com Foco no Brasil](https://saulofilho.github.io/caipora/paper/): a paper in Portuguese, in the SBC format, that measures the red teaming tool itself on targets of known behavior, then fixes the four flaws it finds and measures again.
 - [COLD CASE: A Noir Band and the City It Plays, on a Small Synthesizer](https://saulofilho.github.io/cold-case-fm1/paper/): a technical paper on a lo-fi noir firmware for the M-VAVE FM-1 in which every motion on the screen comes from the music.
+- [Exposure Canary: A Small Registry for Canaries on Assets You Own, and What Its Alerts Mean](https://saulofilho.github.io/exposure-canary/paper/): a technical paper that measures a canary token registry on events whose right answer is known, then repairs the faults it finds, lost canaries among them, and measures again.
 - [GERMINATE: A Baião That Grows in 252 Bytes](https://saulofilho.github.io/germinate-c64/paper/): a technical paper on a 252-byte Commodore 64 intro where one clock and one LFSR drive both the music and a cellular-automaton field of a thousand trees.
 - [LAGERSTÄTTE: A Seeded Cretaceous Valley That Lays Down Its Own Fossil Record](https://saulofilho.github.io/LAGERSTATTE/paper/): a technical paper on a browser ecosystem that is a pure function of a seed, measured over 500 years and 20 seeds, whose deaths become the layers of its rock.
 

@@ -8,7 +8,7 @@ Saulo Filho's personal site: security tools for AI and the web, firmware for gro
 
 [![Live site](https://img.shields.io/badge/site-live-0a0a0a)](https://saulofilho.github.io/portfolio/) ![No build step](https://img.shields.io/badge/build-none-0a0a0a) ![License: MIT](https://img.shields.io/badge/license-MIT-0a0a0a)
 
-**At a glance:** 58 open source projects, 23 for clients · 4 firmwares accepted on [The Firmware Hub](https://thefirmwarehub.com/) · 7 packages on PyPI and RubyGems · 7 papers · 2 talks · plain HTML, CSS and JavaScript, no build step.
+**At a glance:** 58 open source projects, 23 for clients · 4 firmwares accepted on [The Firmware Hub](https://thefirmwarehub.com/) · 7 packages on PyPI and RubyGems · 8 papers · 2 talks · plain HTML, CSS and JavaScript, no build step.
 
 **Contents:** [Sections](#sections) · [Work](#work) · [Lab](#lab) · [Retro](#retro) · [Packages](#packages) · [Writing](#writing) · [Contact](#contact) · [Colors](#colors) · [Blog](#blog) · [Files](#files) · [Run locally](#run-locally)
 
@@ -124,6 +124,7 @@ Studies, experiments and papers, in alphabetical order.
 - [Exposure Canary: A Small Registry for Canaries on Assets You Own, and What Its Alerts Mean](https://saulofilho.github.io/exposure-canary/paper/): a technical paper that measures a canary token registry on events whose right answer is known, then repairs the faults it finds, lost canaries among them, and measures again.
 - [GERMINATE: A Baião That Grows in 252 Bytes](https://saulofilho.github.io/germinate-c64/paper/): a technical paper on a 252-byte Commodore 64 intro where one clock and one LFSR drive both the music and a cellular-automaton field of a thousand trees.
 - [LAGERSTÄTTE: A Seeded Cretaceous Valley That Lays Down Its Own Fossil Record](https://saulofilho.github.io/LAGERSTATTE/paper/): a technical paper on a browser ecosystem that is a pure function of a seed, measured over 500 years and 20 seeds, whose deaths become the layers of its rock.
+- [pentest-harness: A Written Scope as Code, and Where It Is Enforced](https://saulofilho.github.io/pentest-harness/paper/): a technical paper that measures a scope guard for authorized pentests against its own documentation, finds that the run command never calls it, then repairs the gaps and measures again.
 - [synth-firmware: A Firmware Method Packaged for a Coding Agent, and a Test of Its Rules](https://saulofilho.github.io/synth-firmware/paper/): a technical paper that tests a Claude Code plugin's chip rules against the real compiler, finds two of them too broad, then corrects the rules and the linter and measures again.
 
 ### Pixel experiments

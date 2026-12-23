@@ -8,7 +8,7 @@ Site pessoal de Saulo Filho: ferramentas de segurança para IA e web, firmwares 
 
 [![Site no ar](https://img.shields.io/badge/site-no_ar-0a0a0a)](https://saulofilho.github.io/portfolio/) ![Sem build](https://img.shields.io/badge/build-nenhum-0a0a0a) ![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-0a0a0a)
 
-**Em resumo:** 63 projetos open source, 23 para clientes · 4 firmwares aceitos no [The Firmware Hub](https://thefirmwarehub.com/) · 7 pacotes no PyPI e no RubyGems · 8 papers · 2 palestras · HTML, CSS e JavaScript puros, sem build.
+**Em resumo:** 67 projetos open source, 23 para clientes · 4 firmwares aceitos no [The Firmware Hub](https://thefirmwarehub.com/) · 7 pacotes no PyPI e no RubyGems · 8 papers · 2 palestras · HTML, CSS e JavaScript puros, sem build.
 
 **Sumário:** [Seções](#seções) · [Work](#work) · [Lab](#lab) · [Retro](#retro) · [Pacotes](#pacotes) · [Textos](#textos) · [Contato](#contato) · [Cores](#cores) · [Blog](#blog) · [Arquivos](#arquivos) · [Rodar localmente](#rodar-localmente)
 
@@ -18,7 +18,7 @@ Site pessoal de Saulo Filho: ferramentas de segurança para IA e web, firmwares 
 - **Writing:** os 5 posts mais recentes do blog e as palestras. A lista completa fica em `blog.html`, agrupada por ano.
 - **Work:** projetos agrupados em Advertising, Analysis and detection, Apps, Client work, Firmware (M-VAVE FM-1 e SMK-37 Pro), Games, Offensive e Planning and generation, em ordem alfabética.
 - **Lab:** Papers, Pixel experiments e Studies, também em ordem alfabética.
-- **Retro:** odes a máquinas antigas: o Commodore 64, as mesas de trabalho de 1984 e 1985, o protetor de tela e o tocador de música de 1998, e o PC e o gravador de CD de 1999.
+- **Retro:** odes a máquinas antigas: o Commodore 64, as mesas de trabalho de 1984 e 1985, o editor de imagens dos anos noventa, o protetor de tela e o tocador de música de 1998, e o PC e o gravador de CD de 1999.
 - **Let’s connect:** LinkedIn, GitHub, CV, Writing e 押忍.
 - **押忍** (`osu.html`): um terminal estilo Matrix que lê em voz alta o que o navegador entrega a qualquer site, sem pedir permissão: IP, provedor e cidade aproximada, sistema, GPU, tela, idioma e fuso, bateria, fontes instaladas, um ID de fingerprint e, ao vivo, cursor, cliques e teclas. No fim aparece o desenho em ASCII. Nada é guardado; só a consulta de IP sai do navegador (geojs.io, com ipwho.is e ipinfo.io de reserva). Enter ou espaço pulam a animação, Esc volta para a home.
 
@@ -95,7 +95,10 @@ Trabalhos freelance pelo meu estúdio, [Buena Vista Lab](https://buenavistalab.c
 
 - [COLD DECK](https://saulofilho.github.io/cold-case-fm1/cold-deck/play/): paciência Klondike na cidade do COLD CASE, com um baralho de 52 cartas em pixel art: as figuras são os personagens dos casos, e cada partida é um número de caso.
 - [Hound.exe](https://saulofilho.github.io/hound-exe/): um metroidvania de ação em 1-bit dentro de um computador infectado. Você é o cão do scopehound, farejando e caçando bugs pasta por pasta até o kernel. Previsto para a Steam.
+- [LONGER DOG](https://saulofilho.github.io/LONGER-DOG/): uma ode ao jogo da cobrinha, com uma dachshund. Ela cava o jardim atrás de um osso, uma bola ou um gatinho, e tudo o que encontra a deixa mais comprida.
+- [Mesa de Lata](https://saulofilho.github.io/mesa-de-cartas/): um boteco em pixel art com cinco mesas de baralho: truco, paciência, escopa, pife e buraco. As figuras do baralho são doze bichos brasileiros, e são eles que jogam com você.
 - [NOBODY JUMPED](https://saulofilho.github.io/nobody-jumped/): uma ode ao jogo de quebra-cabeça de 1991 sobre bichinhos que andam até alguma coisa parar o passo, e um pedido de desculpas aos animais. Uma equipe de filmagem espera na beira do penhasco, e a sua tarefa é mandá-la para casa sem nada: nove tomadas, oito habilidades e nenhuma bomba.
+- [PAPER DOG](https://saulofilho.github.io/paper-dog/): uma ode ao Paperboy, com uma cachorra na bicicleta. Ela tem sete dias, vinte casas e uma cesta de jornais, e metade da rua está esperando o seu.
 - [THE CHASE](https://saulofilho.github.io/cold-case-fm1/the-chase/): um jogo de perseguição escondido no firmware COLD CASE: a estrada vira a cada troca de acorde do seu próprio pattern e você dirige no tempo da música para não perder as lanternas do suspeito. A página tem um esboço jogável.
 - [THE FILES](https://saulofilho.github.io/cold-case-fm1/the-files/play/): um quebra-cabeça noir no navegador: oito casos arquivados, contados em cenas fora de ordem. Remonte cada noite de ouvido, porque a banda só flui na ordem certa, ache a prova vermelha e acuse.
 
@@ -166,6 +169,7 @@ Odes a máquinas antigas, em ordem alfabética. Nenhuma delas é um emulador.
 - [IDLE REEF](https://saulofilho.github.io/idle-reef/): uma ode ao protetor de tela submarino de 1998, com a regra antiga: o recife só aparece se você não fizer nada e, quanto mais você espera, melhor a companhia. Qualquer tecla, clique ou toque no mouse acaba com ele.
 - [OREN BURNING ROM](https://saulofilho.github.io/burning-rom/): uma ode a gravar CDs em 1999: a barra de capacidade, o log, o buffer e uma Roma em pixels que queima junto com o disco. Você fica com a rabeca, mas cada nota gasta buffer e, no zero, o CD vira porta-copo.
 - [PRESS F1](https://saulofilho.github.io/press-f1/): uma ode ao teste de inicialização de um PC do verão de 1999: a contagem da memória, os drives respondendo um a um, o bipe único, o CMOS Checksum Bad e a tela azul do Setup atrás do F1.
+- [UNTITLED-1](https://saulofilho.github.io/UNTITLED-1/): uma ode ao editor de imagens dos anos noventa: dezesseis ferramentas, camadas, histórico e filtros, numa página branca com o pincel já na mão. Abre e salva arquivos .psd de verdade, e nada é enviado para a internet.
 
 ## Pacotes
 

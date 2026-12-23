@@ -8,7 +8,7 @@ Site pessoal de Saulo Filho: ferramentas de segurança para IA e web, firmwares 
 
 [![Site no ar](https://img.shields.io/badge/site-no_ar-0a0a0a)](https://saulofilho.github.io/portfolio/) ![Sem build](https://img.shields.io/badge/build-nenhum-0a0a0a) ![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-0a0a0a)
 
-**Em resumo:** 62 projetos open source, 23 para clientes · 4 firmwares aceitos no [The Firmware Hub](https://thefirmwarehub.com/) · 7 pacotes no PyPI e no RubyGems · 8 papers · 2 palestras · HTML, CSS e JavaScript puros, sem build.
+**Em resumo:** 63 projetos open source, 23 para clientes · 4 firmwares aceitos no [The Firmware Hub](https://thefirmwarehub.com/) · 7 pacotes no PyPI e no RubyGems · 8 papers · 2 palestras · HTML, CSS e JavaScript puros, sem build.
 
 **Sumário:** [Seções](#seções) · [Work](#work) · [Lab](#lab) · [Retro](#retro) · [Pacotes](#pacotes) · [Textos](#textos) · [Contato](#contato) · [Cores](#cores) · [Blog](#blog) · [Arquivos](#arquivos) · [Rodar localmente](#rodar-localmente)
 
@@ -140,6 +140,7 @@ Estudos, experimentos e papers, em ordem alfabética.
 - [PORE](https://saulofilho.github.io/PORE/): espécimes porosos em 3D (giroides, discos furados, membranas esticadas, cascas de células) renderizados com raymarching em WebGL e impressos em 1 bit, cada um mostrado de três jeitos: em dither sobre papel, em tinta sobre fundo escuro e em linhas de contorno.
 - [RASTER GIF](https://saulofilho.github.io/raster-gif/): faz GIFs em loop com raster glitch no navegador: listras de moiré, paleta minúscula, barras pretas de sincronia e linhas rasgadas.
 - [RELIC_DITHER](https://saulofilho.github.io/relic-dither/): transforma uma foto em fichas de arquivo em dither de 1 bit: fichas de catálogo e de testemunha, uma tira de figuras, um tríptico, uma folha de contato ou uma prancha só, em uma tinta sobre papel liso, com legendas em bitmap e linhas de procedência inventadas. Nada é enviado para fora.
+- [SELVAGE](https://saulofilho.github.io/SELVAGE/): padrões de plantas em ponto contado que crescem de uma semente, no espírito das barras de bordado popular: mostruários, trepadeiras, campinas e estampas corridas. Dá para exportar o módulo que se repete em SVG ou PNG, ou ligar o gráfico e bordar a partir dele.
 - [SPARE PARTS](https://saulofilho.github.io/spare-parts/): uma caixa aleatória de formas vetoriais em dither, desenhadas por código: contas, pixels, barras, traços e contornos em cinco tintas sobre papel creme. Dá para abrir cada peça pelas camadas de tinta, montar pôsteres com elas e exportar em SVG ou PNG.
 - [STAGE SELECT](https://saulofilho.github.io/stage-select/): solte qualquer imagem e ela vira um cenário de fliperama em pixel art que rola na tela: recortada em 384 × 224, reduzida a uma paleta tirada da própria foto, dividida em camadas de paralaxe, com torcida, nuvens e uma moldura na frente. A imagem não sai do navegador. Em andamento.
 

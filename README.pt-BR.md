@@ -8,7 +8,7 @@ Site pessoal de Saulo Filho: ferramentas de segurança para IA e web, firmwares 
 
 [![Site no ar](https://img.shields.io/badge/site-no_ar-0a0a0a)](https://saulofilho.github.io/portfolio/) ![Sem build](https://img.shields.io/badge/build-nenhum-0a0a0a) ![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-0a0a0a)
 
-**Em resumo:** 61 projetos open source, 23 para clientes · 4 firmwares aceitos no [The Firmware Hub](https://thefirmwarehub.com/) · 7 pacotes no PyPI e no RubyGems · 8 papers · 2 palestras · HTML, CSS e JavaScript puros, sem build.
+**Em resumo:** 62 projetos open source, 23 para clientes · 4 firmwares aceitos no [The Firmware Hub](https://thefirmwarehub.com/) · 7 pacotes no PyPI e no RubyGems · 8 papers · 2 palestras · HTML, CSS e JavaScript puros, sem build.
 
 **Sumário:** [Seções](#seções) · [Work](#work) · [Lab](#lab) · [Retro](#retro) · [Pacotes](#pacotes) · [Textos](#textos) · [Contato](#contato) · [Cores](#cores) · [Blog](#blog) · [Arquivos](#arquivos) · [Rodar localmente](#rodar-localmente)
 
@@ -95,6 +95,7 @@ Trabalhos freelance pelo meu estúdio, [Buena Vista Lab](https://buenavistalab.c
 
 - [COLD DECK](https://saulofilho.github.io/cold-case-fm1/cold-deck/play/): paciência Klondike na cidade do COLD CASE, com um baralho de 52 cartas em pixel art: as figuras são os personagens dos casos, e cada partida é um número de caso.
 - [Hound.exe](https://saulofilho.github.io/hound-exe/): um metroidvania de ação em 1-bit dentro de um computador infectado. Você é o cão do scopehound, farejando e caçando bugs pasta por pasta até o kernel. Previsto para a Steam.
+- [NOBODY JUMPED](https://github.com/saulofilho/nobody-jumped): uma ode ao jogo de quebra-cabeça de 1991 sobre bichinhos que andam até alguma coisa parar o passo, e um pedido de desculpas aos animais. Uma equipe de filmagem espera na beira do penhasco, e a sua tarefa é mandá-la para casa sem nada: nove tomadas, oito habilidades e nenhuma bomba.
 - [THE CHASE](https://saulofilho.github.io/cold-case-fm1/the-chase/): um jogo de perseguição escondido no firmware COLD CASE: a estrada vira a cada troca de acorde do seu próprio pattern e você dirige no tempo da música para não perder as lanternas do suspeito. A página tem um esboço jogável.
 - [THE FILES](https://saulofilho.github.io/cold-case-fm1/the-files/play/): um quebra-cabeça noir no navegador: oito casos arquivados, contados em cenas fora de ordem. Remonte cada noite de ouvido, porque a banda só flui na ordem certa, ache a prova vermelha e acuse.
 

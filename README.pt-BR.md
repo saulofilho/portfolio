@@ -8,7 +8,7 @@ Site pessoal de Saulo Filho: ferramentas de segurança para IA e web, firmwares 
 
 [![Site no ar](https://img.shields.io/badge/site-no_ar-0a0a0a)](https://saulofilho.github.io/portfolio/) ![Sem build](https://img.shields.io/badge/build-nenhum-0a0a0a) ![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-0a0a0a)
 
-**Em resumo:** 58 projetos open source, 23 para clientes · 4 firmwares aceitos no [The Firmware Hub](https://thefirmwarehub.com/) · 7 pacotes no PyPI e no RubyGems · 8 papers · 2 palestras · HTML, CSS e JavaScript puros, sem build.
+**Em resumo:** 61 projetos open source, 23 para clientes · 4 firmwares aceitos no [The Firmware Hub](https://thefirmwarehub.com/) · 7 pacotes no PyPI e no RubyGems · 8 papers · 2 palestras · HTML, CSS e JavaScript puros, sem build.
 
 **Sumário:** [Seções](#seções) · [Work](#work) · [Lab](#lab) · [Retro](#retro) · [Pacotes](#pacotes) · [Textos](#textos) · [Contato](#contato) · [Cores](#cores) · [Blog](#blog) · [Arquivos](#arquivos) · [Rodar localmente](#rodar-localmente)
 
@@ -18,7 +18,7 @@ Site pessoal de Saulo Filho: ferramentas de segurança para IA e web, firmwares 
 - **Writing:** os 5 posts mais recentes do blog e as palestras. A lista completa fica em `blog.html`, agrupada por ano.
 - **Work:** projetos agrupados em Advertising, Analysis and detection, Apps, Client work, Firmware (M-VAVE FM-1 e SMK-37 Pro), Games, Offensive e Planning and generation, em ordem alfabética.
 - **Lab:** Papers, Pixel experiments e Studies, também em ordem alfabética.
-- **Retro:** odes a máquinas antigas: o Commodore 64, as mesas de trabalho de 1984 e 1985, um protetor de tela de 1998 e um PC de 1999.
+- **Retro:** odes a máquinas antigas: o Commodore 64, as mesas de trabalho de 1984 e 1985, o protetor de tela e o tocador de música de 1998, e o PC e o gravador de CD de 1999.
 - **Let’s connect:** LinkedIn, GitHub, CV, Writing e 押忍.
 - **押忍** (`osu.html`): um terminal estilo Matrix que lê em voz alta o que o navegador entrega a qualquer site, sem pedir permissão: IP, provedor e cidade aproximada, sistema, GPU, tela, idioma e fuso, bateria, fontes instaladas, um ID de fingerprint e, ao vivo, cursor, cliques e teclas. No fim aparece o desenho em ASCII. Nada é guardado; só a consulta de IP sai do navegador (geojs.io, com ipwho.is e ipinfo.io de reserva). Enter ou espaço pulam a animação, Esc volta para a home.
 
@@ -48,6 +48,7 @@ Os grupos e os projetos dentro deles estão em ordem alfabética.
 - [BURN-IN](https://saulofilho.github.io/BURN-IN/): solte qualquer marca e ela volta como a vinheta de uma megacorporação cyberpunk dos anos 1980 num CRT cansado: grade de fósforo, linhas de varredura, RGB desalinhado, brilho estourado, rasgos de tracking e o nome frio de uma divisão embaixo. Nada sai do navegador.
 - [Cellframe](https://saulofilho.github.io/cellframe/): um kit de TUI para a web sem framework: caixas, tabelas, barras, sparklines, spinners, botões e janelas desenhados com caracteres de caixa e de bloco, medidos em células monoespaçadas inteiras. A marcação é sempre a mesma e o tema dá a aparência.
 - [CHROME BLEED](https://saulofilho.github.io/chrome-bleed/): seis loops em WebGL ao vivo numa página preta, em que cada forma escorre num espectro completo. Dá para editar cada loop no navegador e exportar como GIF sem emenda.
+- [DISCO NOISE](https://saulofilho.github.io/disco-noise/): ruído de vinil para tocar junto com a sua música: comece uma faixa em qualquer lugar, desça a agulha aqui e ouça os dois. O nome do álbum define onde o disco está riscado, e cada risco estala quando passa pela agulha.
 - [GENERATION LOSS](https://saulofilho.github.io/generation-loss/): passa fotos e vídeos por equipamento de vídeo simulado no navegador: uma câmera digital e o seu codec, um sinal NTSC, uma fita VHS num videocassete cansado, uma TV com defeito e um CRT. Cada etapa simula o aparelho, então os defeitos se somam como nos de verdade. Em planejamento.
 - [LAGERSTÄTTE](https://saulofilho.github.io/LAGERSTATTE/): um vale do Cretáceo que você observa por gerações: manadas pastam, predadores caçam, ninhos eclodem e os mortos viram fóssil na camada de rocha daquele ano, enquanto as características mudam por herança. Você mantém o caderno de um paleontólogo e escava os estratos. Em andamento.
 - [MaréSegura](https://mare-segura.ai.studio/): previsão de marés em tempo real, dados do oceano ao vivo, alertas de folga sob a quilha e cartas náuticas que funcionam totalmente offline.
@@ -156,10 +157,12 @@ Estudos, experimentos e papers, em ordem alfabética.
 
 Odes a máquinas antigas, em ordem alfabética. Nenhuma delas é um emulador.
 
+- [128 KBPS](https://saulofilho.github.io/128-kbps/): uma ode ao pequeno tocador de música de 1998: skins, equalizador, playlist e visualizador. A taxa de bits é um botão de verdade: um pequeno codec roda enquanto você ouve, e o LOST toca só o que foi jogado fora.
 - [Back to 1985](https://saulofilho.github.io/back-to-1985/): uma ode ao desktop de janelas de 1985, feita do zero para o navegador: janelas lado a lado que nunca se sobrepõem, 640 × 350 em preto e branco puro, com fonte, ícones e ponteiro próprios. Não é um emulador. Em andamento.
 - [GERMINATE](https://saulofilho.github.io/germinate-c64/): uma intro de 256 bytes para o Commodore 64: um baião que brota de uma semente. Roda num C64 de verdade, no VICE e no navegador. Em andamento.
 - [Hello 1984](https://saulofilho.github.io/hello-1984/): uma ode à mesa de trabalho de 1984, feita do zero para o navegador: uma barra de menus, janelas que se empilham como papel, um Finder com discos e Lixo, oito acessórios de mesa, um programa de pintura e um editor de texto, em um bit numa tela de 512 × 342. Não é um emulador.
 - [IDLE REEF](https://saulofilho.github.io/idle-reef/): uma ode ao protetor de tela submarino de 1998, com a regra antiga: o recife só aparece se você não fizer nada e, quanto mais você espera, melhor a companhia. Qualquer tecla, clique ou toque no mouse acaba com ele.
+- [OREN BURNING ROM](https://saulofilho.github.io/burning-rom/): uma ode a gravar CDs em 1999: a barra de capacidade, o log, o buffer e uma Roma em pixels que queima junto com o disco. Você fica com a rabeca, mas cada nota gasta buffer e, no zero, o CD vira porta-copo.
 - [PRESS F1](https://saulofilho.github.io/press-f1/): uma ode ao teste de inicialização de um PC do verão de 1999: a contagem da memória, os drives respondendo um a um, o bipe único, o CMOS Checksum Bad e a tela azul do Setup atrás do F1.
 
 ## Pacotes

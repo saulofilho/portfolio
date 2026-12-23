@@ -8,7 +8,7 @@ Saulo Filho's personal site: security tools for AI and the web, firmware for gro
 
 [![Live site](https://img.shields.io/badge/site-live-0a0a0a)](https://saulofilho.github.io/portfolio/) ![No build step](https://img.shields.io/badge/build-none-0a0a0a) ![License: MIT](https://img.shields.io/badge/license-MIT-0a0a0a)
 
-**At a glance:** 67 open source projects, 23 for clients · 4 firmwares accepted on [The Firmware Hub](https://thefirmwarehub.com/) · 7 packages on PyPI and RubyGems · 8 papers · 2 talks · plain HTML, CSS and JavaScript, no build step.
+**At a glance:** 68 open source projects, 23 for clients · 4 firmwares accepted on [The Firmware Hub](https://thefirmwarehub.com/) · 7 packages on PyPI and RubyGems · 8 papers · 2 talks · plain HTML, CSS and JavaScript, no build step.
 
 **Contents:** [Sections](#sections) · [Work](#work) · [Lab](#lab) · [Retro](#retro) · [Packages](#packages) · [Writing](#writing) · [Contact](#contact) · [Colors](#colors) · [Blog](#blog) · [Files](#files) · [Run locally](#run-locally)
 
@@ -93,6 +93,7 @@ Freelance work through my studio, [Buena Vista Lab](https://buenavistalab.com/).
 
 ### Games
 
+- [BIG HELMETS](https://saulofilho.github.io/BIG-HELMETS/): an ode to Legend Bowl: pixel football seen from above, eleven a side. Eight clubs, twelve plays on offence, a cup in three rounds, and rain and snow that change how the ball and the players behave.
 - [COLD DECK](https://saulofilho.github.io/cold-case-fm1/cold-deck/play/): klondike solitaire in the COLD CASE city, with a 52-card pixel-art deck: the court is the people of the case files, and every deal is a case number.
 - [Hound.exe](https://saulofilho.github.io/hound-exe/): a 1-bit action metroidvania inside an infected computer. You play the hound from scopehound, sniffing and blasting bugs folder by folder down to the kernel. Planned for Steam.
 - [LONGER DOG](https://saulofilho.github.io/LONGER-DOG/): an ode to Snake, with a dachshund. She digs through the garden looking for a bone, a ball or a kitten, and everything she finds makes her longer.

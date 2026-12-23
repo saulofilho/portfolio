@@ -8,7 +8,7 @@ Site pessoal de Saulo Filho: ferramentas de segurança para IA e web, firmwares 
 
 [![Site no ar](https://img.shields.io/badge/site-no_ar-0a0a0a)](https://saulofilho.github.io/portfolio/) ![Sem build](https://img.shields.io/badge/build-nenhum-0a0a0a) ![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-0a0a0a)
 
-**Em resumo:** 67 projetos open source, 23 para clientes · 4 firmwares aceitos no [The Firmware Hub](https://thefirmwarehub.com/) · 7 pacotes no PyPI e no RubyGems · 8 papers · 2 palestras · HTML, CSS e JavaScript puros, sem build.
+**Em resumo:** 68 projetos open source, 23 para clientes · 4 firmwares aceitos no [The Firmware Hub](https://thefirmwarehub.com/) · 7 pacotes no PyPI e no RubyGems · 8 papers · 2 palestras · HTML, CSS e JavaScript puros, sem build.
 
 **Sumário:** [Seções](#seções) · [Work](#work) · [Lab](#lab) · [Retro](#retro) · [Pacotes](#pacotes) · [Textos](#textos) · [Contato](#contato) · [Cores](#cores) · [Blog](#blog) · [Arquivos](#arquivos) · [Rodar localmente](#rodar-localmente)
 
@@ -93,6 +93,7 @@ Trabalhos freelance pelo meu estúdio, [Buena Vista Lab](https://buenavistalab.c
 
 ### Games
 
+- [BIG HELMETS](https://saulofilho.github.io/BIG-HELMETS/): uma ode ao Legend Bowl: futebol americano em pixels visto de cima, onze de cada lado. Oito clubes, doze jogadas de ataque, uma copa em três rodadas, e chuva e neve que mudam o comportamento da bola e dos jogadores.
 - [COLD DECK](https://saulofilho.github.io/cold-case-fm1/cold-deck/play/): paciência Klondike na cidade do COLD CASE, com um baralho de 52 cartas em pixel art: as figuras são os personagens dos casos, e cada partida é um número de caso.
 - [Hound.exe](https://saulofilho.github.io/hound-exe/): um metroidvania de ação em 1-bit dentro de um computador infectado. Você é o cão do scopehound, farejando e caçando bugs pasta por pasta até o kernel. Previsto para a Steam.
 - [LONGER DOG](https://saulofilho.github.io/LONGER-DOG/): uma ode ao jogo da cobrinha, com uma dachshund. Ela cava o jardim atrás de um osso, uma bola ou um gatinho, e tudo o que encontra a deixa mais comprida.

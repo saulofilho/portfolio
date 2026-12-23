@@ -8,7 +8,7 @@ Saulo Filho's personal site: security tools for AI and the web, firmware for gro
 
 [![Live site](https://img.shields.io/badge/site-live-0a0a0a)](https://saulofilho.github.io/portfolio/) ![No build step](https://img.shields.io/badge/build-none-0a0a0a) ![License: MIT](https://img.shields.io/badge/license-MIT-0a0a0a)
 
-**At a glance:** 68 open source projects, 23 for clients · 4 firmwares accepted on [The Firmware Hub](https://thefirmwarehub.com/) · 7 packages on PyPI and RubyGems · 8 papers · 2 talks · plain HTML, CSS and JavaScript, no build step.
+**At a glance:** 72 open source projects, 23 for clients · 4 firmwares accepted on [The Firmware Hub](https://thefirmwarehub.com/) · 7 packages on PyPI and RubyGems · 8 papers · 2 talks · plain HTML, CSS and JavaScript, no build step.
 
 **Contents:** [Sections](#sections) · [Work](#work) · [Lab](#lab) · [Retro](#retro) · [Packages](#packages) · [Writing](#writing) · [Contact](#contact) · [Colors](#colors) · [Blog](#blog) · [Files](#files) · [Run locally](#run-locally)
 
@@ -93,10 +93,14 @@ Freelance work through my studio, [Buena Vista Lab](https://buenavistalab.com/).
 
 ### Games
 
+- [BIG GLOVES](https://saulofilho.github.io/big-gloves/): an ode to Bruisers 2D Boxing: pixel boxing seen from the side, one ring. Twelve boxers, five punches and three styles, two players on one keyboard, and a climb past ten men where the damage stays with you.
 - [BIG HELMETS](https://saulofilho.github.io/BIG-HELMETS/): an ode to Legend Bowl: pixel football seen from above, eleven a side. Eight clubs, twelve plays on offence, a cup in three rounds, and rain and snow that change how the ball and the players behave.
+- [BIG SKATES](https://saulofilho.github.io/big-skates/): an ode to NHL ’94: pixel hockey, six a side, where the one-timer is still the best shot in the game. Eight clubs, playoffs, shootouts, two players on one keyboard, and a machine that cleans the ice between periods.
+- [BIG SNEAKERS](https://saulofilho.github.io/big-sneakers/): an ode to Hoop Land: pixel basketball, five a side, with a real ball meeting a real ring, so it rattles, rolls and pops out for reasons you can see. Eight clubs, a season with a final, and two players on one keyboard.
 - [COLD DECK](https://saulofilho.github.io/cold-case-fm1/cold-deck/play/): klondike solitaire in the COLD CASE city, with a 52-card pixel-art deck: the court is the people of the case files, and every deal is a case number.
 - [Hound.exe](https://saulofilho.github.io/hound-exe/): a 1-bit action metroidvania inside an infected computer. You play the hound from scopehound, sniffing and blasting bugs folder by folder down to the kernel. Planned for Steam.
 - [LONGER DOG](https://saulofilho.github.io/LONGER-DOG/): an ode to Snake, with a dachshund. She digs through the garden looking for a bone, a ball or a kitten, and everything she finds makes her longer.
+- [MEGAVOLLEY](https://saulofilho.github.io/megavolley/): an ode to Super Volleyball, the 1989 arcade game: pixel volleyball, six a side, seen flat from the side. Three serves, five plays, four hits, a tour of seven halls, and two players on one keyboard.
 - [Mesa de Lata](https://saulofilho.github.io/mesa-de-cartas/): a pixel-art Brazilian bar with five card tables: truco, solitaire, escopa, pife and buraco. The court cards are twelve Brazilian animals, and they are the ones who play against you. In Portuguese.
 - [NOBODY JUMPED](https://saulofilho.github.io/nobody-jumped/): an ode to the 1991 puzzle game about small animals that walk until something stops them, and an apology to the animals. A film crew is waiting at the edge of the cliff, and your job is to send it home with nothing: nine takes, eight skills and no bomb.
 - [PAPER DOG](https://saulofilho.github.io/paper-dog/): an ode to Paperboy, with a dog on the bicycle. She has seven days, twenty houses and a basket of papers, and half the street is waiting for one.

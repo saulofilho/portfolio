@@ -8,7 +8,7 @@ Site pessoal de Saulo Filho: ferramentas de segurança para IA e web, firmwares 
 
 [![Site no ar](https://img.shields.io/badge/site-no_ar-0a0a0a)](https://saulofilho.github.io/portfolio/) ![Sem build](https://img.shields.io/badge/build-nenhum-0a0a0a) ![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-0a0a0a)
 
-**Em resumo:** 68 projetos open source, 23 para clientes · 4 firmwares aceitos no [The Firmware Hub](https://thefirmwarehub.com/) · 7 pacotes no PyPI e no RubyGems · 8 papers · 2 palestras · HTML, CSS e JavaScript puros, sem build.
+**Em resumo:** 72 projetos open source, 23 para clientes · 4 firmwares aceitos no [The Firmware Hub](https://thefirmwarehub.com/) · 7 pacotes no PyPI e no RubyGems · 8 papers · 2 palestras · HTML, CSS e JavaScript puros, sem build.
 
 **Sumário:** [Seções](#seções) · [Work](#work) · [Lab](#lab) · [Retro](#retro) · [Pacotes](#pacotes) · [Textos](#textos) · [Contato](#contato) · [Cores](#cores) · [Blog](#blog) · [Arquivos](#arquivos) · [Rodar localmente](#rodar-localmente)
 
@@ -93,10 +93,14 @@ Trabalhos freelance pelo meu estúdio, [Buena Vista Lab](https://buenavistalab.c
 
 ### Games
 
+- [BIG GLOVES](https://saulofilho.github.io/big-gloves/): uma ode ao Bruisers 2D Boxing: boxe em pixels visto de lado, um ringue só. Doze lutadores, cinco golpes e três estilos, dois jogadores no mesmo teclado, e uma subida contra dez adversários em que o estrago fica com você.
 - [BIG HELMETS](https://saulofilho.github.io/BIG-HELMETS/): uma ode ao Legend Bowl: futebol americano em pixels visto de cima, onze de cada lado. Oito clubes, doze jogadas de ataque, uma copa em três rodadas, e chuva e neve que mudam o comportamento da bola e dos jogadores.
+- [BIG SKATES](https://saulofilho.github.io/big-skates/): uma ode ao NHL ’94: hóquei em pixels, seis de cada lado, em que o chute de primeira ainda é o melhor do jogo. Oito clubes, playoffs, disputa de pênaltis, dois jogadores no mesmo teclado e uma máquina que limpa o gelo entre os períodos.
+- [BIG SNEAKERS](https://saulofilho.github.io/big-sneakers/): uma ode ao Hoop Land: basquete em pixels, cinco de cada lado, com uma bola de verdade batendo num aro de verdade, que gira, rola e escapa por motivos que dá para ver. Oito clubes, uma temporada com final e dois jogadores no mesmo teclado.
 - [COLD DECK](https://saulofilho.github.io/cold-case-fm1/cold-deck/play/): paciência Klondike na cidade do COLD CASE, com um baralho de 52 cartas em pixel art: as figuras são os personagens dos casos, e cada partida é um número de caso.
 - [Hound.exe](https://saulofilho.github.io/hound-exe/): um metroidvania de ação em 1-bit dentro de um computador infectado. Você é o cão do scopehound, farejando e caçando bugs pasta por pasta até o kernel. Previsto para a Steam.
 - [LONGER DOG](https://saulofilho.github.io/LONGER-DOG/): uma ode ao jogo da cobrinha, com uma dachshund. Ela cava o jardim atrás de um osso, uma bola ou um gatinho, e tudo o que encontra a deixa mais comprida.
+- [MEGAVOLLEY](https://saulofilho.github.io/megavolley/): uma ode ao Super Volleyball, o fliperama de 1989: vôlei em pixels, seis de cada lado, visto de lado. Três saques, cinco jogadas, quatro ataques, uma turnê por sete ginásios e dois jogadores no mesmo teclado.
 - [Mesa de Lata](https://saulofilho.github.io/mesa-de-cartas/): um boteco em pixel art com cinco mesas de baralho: truco, paciência, escopa, pife e buraco. As figuras do baralho são doze bichos brasileiros, e são eles que jogam com você.
 - [NOBODY JUMPED](https://saulofilho.github.io/nobody-jumped/): uma ode ao jogo de quebra-cabeça de 1991 sobre bichinhos que andam até alguma coisa parar o passo, e um pedido de desculpas aos animais. Uma equipe de filmagem espera na beira do penhasco, e a sua tarefa é mandá-la para casa sem nada: nove tomadas, oito habilidades e nenhuma bomba.
 - [PAPER DOG](https://saulofilho.github.io/paper-dog/): uma ode ao Paperboy, com uma cachorra na bicicleta. Ela tem sete dias, vinte casas e uma cesta de jornais, e metade da rua está esperando o seu.

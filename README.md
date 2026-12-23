@@ -95,7 +95,7 @@ Freelance work through my studio, [Buena Vista Lab](https://buenavistalab.com/).
 
 - [COLD DECK](https://saulofilho.github.io/cold-case-fm1/cold-deck/play/): klondike solitaire in the COLD CASE city, with a 52-card pixel-art deck: the court is the people of the case files, and every deal is a case number.
 - [Hound.exe](https://saulofilho.github.io/hound-exe/): a 1-bit action metroidvania inside an infected computer. You play the hound from scopehound, sniffing and blasting bugs folder by folder down to the kernel. Planned for Steam.
-- [NOBODY JUMPED](https://github.com/saulofilho/nobody-jumped): an ode to the 1991 puzzle game about small animals that walk until something stops them, and an apology to the animals. A film crew is waiting at the edge of the cliff, and your job is to send it home with nothing: nine takes, eight skills and no bomb.
+- [NOBODY JUMPED](https://saulofilho.github.io/nobody-jumped/): an ode to the 1991 puzzle game about small animals that walk until something stops them, and an apology to the animals. A film crew is waiting at the edge of the cliff, and your job is to send it home with nothing: nine takes, eight skills and no bomb.
 - [THE CHASE](https://saulofilho.github.io/cold-case-fm1/the-chase/): a driving game hidden in the COLD CASE firmware: the road bends at every chord change of your own pattern and you steer on the beat to stay on the suspect’s tail lights. The page has a playable sketch.
 - [THE FILES](https://saulofilho.github.io/cold-case-fm1/the-files/play/): a noir puzzle in the browser: eight cold cases told in scenes out of order. Put each night back together by ear, since the band only flows in the right order, then find the red evidence and accuse.
 

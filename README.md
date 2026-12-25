@@ -8,7 +8,7 @@ Saulo Filho's personal site: security tools for AI and the web, firmware for gro
 
 [![Live site](https://img.shields.io/badge/site-live-0a0a0a)](https://saulofilho.github.io/portfolio/) ![No build step](https://img.shields.io/badge/build-none-0a0a0a) ![License: MIT](https://img.shields.io/badge/license-MIT-0a0a0a)
 
-**At a glance:** 76 open source projects, 23 for clients · 4 firmwares accepted on [The Firmware Hub](https://thefirmwarehub.com/) · 7 packages on PyPI and RubyGems · 8 papers · 2 talks · plain HTML, CSS and JavaScript, no build step.
+**At a glance:** 83 open source projects, 23 for clients · 4 firmwares accepted on [The Firmware Hub](https://thefirmwarehub.com/) · 7 packages on PyPI and RubyGems · 8 papers · 2 talks · plain HTML, CSS and JavaScript, no build step.
 
 **Contents:** [Sections](#sections) · [Work](#work) · [Lab](#lab) · [Retro](#retro) · [Packages](#packages) · [Writing](#writing) · [Contact](#contact) · [Colors](#colors) · [Blog](#blog) · [Files](#files) · [Run locally](#run-locally)
 
@@ -18,7 +18,7 @@ Saulo Filho's personal site: security tools for AI and the web, firmware for gro
 - **Writing:** the 5 most recent blog posts and the talks. The full list of posts is on `blog.html`, grouped by year.
 - **Work:** projects grouped into Advertising, Analysis and detection, Apps, Client work, Firmware (M-VAVE FM-1 and SMK-37 Pro), Games, Offensive, and Planning and generation, in alphabetical order.
 - **Lab:** Papers, Pixel experiments and Studies, also in alphabetical order.
-- **Retro:** odes to old machines: the Commodore 64, the 1984 and 1985 desks, the image editor of the nineties, the screen saver and the music player of 1998, and the PC and the CD burner of 1999.
+- **Retro:** odes to old machines: the Commodore 64, the 1984 and 1985 desks, the image editor of the nineties, the screen saver and the music player of 1998, the PC and the CD burner of 1999, and the black laptop of 2001.
 - **Let’s connect:** LinkedIn, GitHub, CV, Writing and 押忍.
 - **押忍** (`osu.html`): a Matrix-style terminal that reads back what your browser hands to any site without asking: IP, provider and rough location, system, GPU, screen, language and timezone, battery, installed fonts, a fingerprint ID and, live, your cursor, clicks and keys. It ends on the ASCII drawing. Nothing is stored; only the IP lookup leaves the browser (geojs.io, with ipwho.is and ipinfo.io as fallbacks). Enter or space skips the animation, Esc goes home.
 
@@ -54,7 +54,9 @@ Groups and the projects inside them are in alphabetical order.
 - [MaréSegura](https://mare-segura.ai.studio/): real-time tide forecasts, live ocean data, under-keel clearance alerts and nautical charts that work fully offline.
 - [READING FRAME](https://saulofilho.github.io/reading-frame/): plays real genes as music in the browser: three letters make a number, three numbers make a note. It opens with four human genes on a sequencing film, each one a loop that drifts against the others.
 - [SCRYER](https://saulofilho.github.io/scryer/): a video feedback visualizer in the browser: two channels, an analog-style feedback loop on the GPU, audio-reactive modulation, MIDI learn, and a recorder that feeds its own output back in.
+- [SOUR SQUARES](https://saulofilho.github.io/SOUR-SQUARES/): a small acid groovebox in the browser: one acid line, six drums, one page. The big blocks are the pattern, squeezing the lemon changes three small things, and a link carries the whole piece.
 - [SYNTH DESK](https://saulofilho.github.io/synth-desk/): learn and set up a synth desk in the browser: patch cables between drawn devices and a judge tells you whether the connection works, and why. In progress.
+- [SYSTEM BREAKER](https://saulofilho.github.io/system-breaker/): a music studio in text mode, for desktop browsers: 16 tracks, 17 sound engines, 150 presets, a mixer with effects and a generator that writes patterns and whole songs, with a C++ core compiled to WebAssembly. In progress.
 
 ### Client work (Buena Vista Lab)
 
@@ -100,11 +102,13 @@ Freelance work through my studio, [Buena Vista Lab](https://buenavistalab.com/).
 - [BIG SNEAKERS](https://saulofilho.github.io/big-sneakers/): an ode to Hoop Land: pixel basketball, five a side, with a real ball meeting a real ring, so it rattles, rolls and pops out for reasons you can see. Eight clubs, a season with a final, and two players on one keyboard.
 - [BURY ME TWICE](https://saulofilho.github.io/bury-me-twice/): horror pinball in pixels, where the ball is a skull, the flippers are arm bones and the drain has teeth. One tall table in three floors, a cemetery, a wood and a cathedral: break three seals, then break the heart.
 - [COLD DECK](https://saulofilho.github.io/cold-case-fm1/cold-deck/play/): klondike solitaire in the COLD CASE city, with a 52-card pixel-art deck: the court is the people of the case files, and every deal is a case number.
+- [FOX THREE](https://saulofilho.github.io/f14/): an ode to Fleet Defender, the 1994 F-14 simulator: catapult off the carrier, meet the bombers far out with Phoenix missiles, then land on the boat. Two seats, training, two cruises and a grade for every landing.
 - [Hound.exe](https://saulofilho.github.io/hound-exe/): a 1-bit action metroidvania inside an infected computer. You play the hound from scopehound, sniffing and blasting bugs folder by folder down to the kernel. Planned for Steam.
 - [LONGER DOG](https://saulofilho.github.io/LONGER-DOG/): an ode to Snake, with a dachshund. She digs through the garden looking for a bone, a ball or a kitten, and everything she finds makes her longer.
 - [MEGAVOLLEY](https://saulofilho.github.io/megavolley/): an ode to Super Volleyball, the 1989 arcade game: pixel volleyball, six a side, seen flat from the side. Three serves, five plays, four hits, a tour of seven halls, and two players on one keyboard.
 - [Mesa de Lata](https://saulofilho.github.io/mesa-de-cartas/): a pixel-art Brazilian bar with five card tables: truco, solitaire, escopa, pife and buraco. The court cards are twelve Brazilian animals, and they are the ones who play against you. In Portuguese.
 - [NOBODY JUMPED](https://saulofilho.github.io/nobody-jumped/): an ode to the 1991 puzzle game about small animals that walk until something stops them, and an apology to the animals. A film crew is waiting at the edge of the cliff, and your job is to send it home with nothing: nine takes, eight skills and no bomb.
+- [OSS](https://saulofilho.github.io/oss-chess/): samurai chess in pixel art, an ode to Battle Chess. Full rules, five opponents, and every capture is a duel: thirty of them, one for each pairing of attacker and victim. Both sides bow first.
 - [PAPER DOG](https://saulofilho.github.io/paper-dog/): an ode to Paperboy, with a dog on the bicycle. She has seven days, twenty houses and a basket of papers, and half the street is waiting for one.
 - [THE CHASE](https://saulofilho.github.io/cold-case-fm1/the-chase/): a driving game hidden in the COLD CASE firmware: the road bends at every chord change of your own pattern and you steer on the beat to stay on the suspect’s tail lights. The page has a playable sketch.
 - [THE FILES](https://saulofilho.github.io/cold-case-fm1/the-files/play/): a noir puzzle in the browser: eight cold cases told in scenes out of order. Put each night back together by ear, since the band only flows in the right order, then find the red evidence and accuse.
@@ -160,12 +164,14 @@ Studies, experiments and papers, in alphabetical order.
 
 - [ACID ENGINEER](https://saulofilho.github.io/acid-engineer/): a study synth for understanding how modern multi-engine synths work: one C++ core that plays in the browser through WebAssembly and in a DAW as a VST3/AU plugin. Glitch, acid and the 1970s. In progress.
 - [BLACK BOX](https://saulofilho.github.io/black-box/): opens the agent’s black box: reads Claude Code transcripts and shows the work the way an engineer would see it, with the phase the agent was in, what it read before changing anything, where things broke and how they got fixed. Parser, timeline and replay use no AI. In progress.
+- [DARK COCKPIT](https://saulofilho.github.io/dark-cockpit/): working airliner cockpits in pixel art, made for learning: the Airbus A320 and the Boeing 737-800, from a dark, parked aeroplane to a landing and back to dark. A guide shows one control at a time and waits while you use it. In English and Portuguese.
 - [FACEPLATE](https://saulofilho.github.io/faceplate/): a study of sound panels in 3D: a synth voice, a four-channel mixer, a ten-band equalizer and a hi-fi receiver, wired in series, with every knob, fader, key and switch working. Point at any part to read why it looks the way it does.
 - [O rito](https://saulofilho.github.io/rito-academico/): an open guide, in Portuguese, to how a researcher is made in Brazil, from undergraduate research to the postdoc: the stages, the grants, the funnel in public CAPES and CNPq data, and the rules nobody writes down. In progress.
 - [paper-kit](https://saulofilho.github.io/paper-kit/): technical papers from HTML, in the 1990s ACM SIGGRAPH look or the Brazilian ABNT norm, with figures drawn by script and checks for every number. Also a Claude Code skill.
 - [prompt-engineering-ptbr](https://saulofilho.github.io/prompt-engineering-ptbr/): prompts written in Portuguese are legitimate, and they don’t need a translation to be taken seriously.
 - [Software Engineer Atlas](https://saulofilho.github.io/software-engineer-txt/): study notes, docs and papers on software engineering, from algorithms and system design to MCP and LGPD.
 - [support-your-localhost](https://saulofilho.github.io/support-your-localhost/): a hub of security tools that run 100% on your own machine. No cloud, no account, and your targets stay with you.
+- [Vibes em análise](https://saulofilho.github.io/vibes/): moving patches of colour with grain, in one WebGL2 file with no images: a study of the cover background of the book Vibes em Análise, with ten palettes and PNG export. A personal project, not connected to the authors or the publisher.
 
 ## Retro
 
@@ -173,6 +179,7 @@ Odes to old machines, in alphabetical order. None of them is an emulator.
 
 - [128 KBPS](https://saulofilho.github.io/128-kbps/): an ode to the little music player of 1998: skins, an equalizer, a playlist and a visualizer. The bit rate is a knob, and it is real: a small codec runs while you listen, and LOST plays only what was thrown away.
 - [Back to 1985](https://saulofilho.github.io/back-to-1985/): an ode to the 1985 windowing desktop, built from scratch for the browser: tiled windows that never overlap, 640 × 350 in pure black and white, with its own font, icons and pointer. Not an emulator. In progress.
+- [BVL LabPad](https://saulofilho.github.io/labpad/): an ode to the ThinkPad and the small machines of 2001: a black laptop in 3D with a red stick in the middle of the keys. Open the lid, it starts, and leaves you at a chat terminal.
 - [GERMINATE](https://saulofilho.github.io/germinate-c64/): a 256-byte intro for the Commodore 64: a baião that sprouts from a seed. It runs on a real C64, in VICE and in the browser. In progress.
 - [Hello 1984](https://saulofilho.github.io/hello-1984/): an ode to the desk of 1984, built from scratch for the browser: one menu bar, windows that overlap like paper, a Finder with disks and a Trash, eight desk accessories, a paint program and a word processor, in one bit on a 512 × 342 screen. Not an emulator.
 - [IDLE REEF](https://saulofilho.github.io/idle-reef/): an ode to the underwater screen saver of 1998, and it keeps the old rule: the reef only comes if you do nothing, and the longer you wait, the better the company. Any key, click or nudge of the mouse ends it.

@@ -143,6 +143,8 @@ Studies, experiments and papers, in alphabetical order.
 
 ### Papers
 
+[Read all eight on the library shelf](https://saulofilho.github.io/my-library/): each paper is a leather book that opens on a desk, with what it measured tooled in gold on the spine.
+
 - [ACID ENGINEER: One Synthesizer Core, Two Shells, and a Filter With a Face](https://saulofilho.github.io/acid-engineer/paper/): one C++ synth core shared by a browser page and a DAW plugin, and a face whose mouth is the real filter curve.
 - [Caipora: Red Teaming de LLMs, Agentes e Servidores MCP com Foco no Brasil](https://saulofilho.github.io/caipora/paper/): a paper in Portuguese, in the SBC format, that measures the red teaming tool itself on targets of known behavior, then fixes the four flaws it finds and measures again.
 - [COLD CASE: A Noir Band and the City It Plays, on a Small Synthesizer](https://saulofilho.github.io/cold-case-fm1/paper/): a technical paper on a lo-fi noir firmware for the M-VAVE FM-1 in which every motion on the screen comes from the music.

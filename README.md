@@ -16,7 +16,7 @@ Saulo Filho's personal site: security tools for AI and the web, firmware for gro
 
 - **About:** the home page opens straight on the intro.
 - **Writing:** the 5 most recent blog posts and the talks. The full list of posts is on `blog.html`, grouped by year.
-- **Work:** projects grouped into Advertising, Analysis and detection, Apps, Client work, Firmware (M-VAVE FM-1 and SMK-37 Pro), Games, Offensive, and Planning and generation, in alphabetical order.
+- **Work:** projects grouped into Advertising, Analysis and detection, Apps, Client work, Firmware (M-VAVE FM-1 and SMK-37 Pro), Games, Offensive, Planning and generation, and Sound, in alphabetical order.
 - **Lab:** Papers, Pixel experiments and Studies, also in alphabetical order.
 - **Retro:** odes to old machines: the Commodore 64, the 1984 and 1985 desks, the image editor of the nineties, the screen saver and the music player of 1998, the PC and the CD burner of 1999, and the black laptop of 2001.
 - **Let’s connect:** LinkedIn, GitHub, CV, Writing and 押忍.
@@ -48,16 +48,10 @@ Groups and the projects inside them are in alphabetical order.
 - [BURN-IN](https://saulofilho.github.io/BURN-IN/): drop in any mark and it comes back as the ident of a 1980s cyberpunk megacorporation on a tired CRT: phosphor grille, scanlines, misconverged RGB, bloom, tracking tears and a cold division name underneath. Nothing leaves the browser.
 - [Cellframe](https://saulofilho.github.io/cellframe/): a framework-free TUI kit for the web: boxes, tables, bars, sparklines, spinners, buttons and windows drawn in box-drawing and block characters, measured in whole monospace cells. The markup stays the same and a theme gives the look.
 - [CHROME BLEED](https://saulofilho.github.io/chrome-bleed/): six live WebGL loops on a black page, where every shape bleeds into a full spectrum. Edit each loop in the browser and export it as a seamless GIF.
-- [DISCO NOISE](https://saulofilho.github.io/disco-noise/): vinyl noise to play next to your music: start a track anywhere, drop the needle here and hear both. The album name decides where your record is scratched, and each scratch clicks as it passes the needle.
 - [GENERATION LOSS](https://saulofilho.github.io/generation-loss/): runs pictures and video through simulated video gear in the browser: a digital camera and its codec, an NTSC signal, a VHS tape in a tired deck, a glitching TV and a CRT. Each stage simulates the gear, so the artifacts combine the way real ones did. In planning.
 - [LAGERSTÄTTE](https://saulofilho.github.io/LAGERSTATTE/): a Cretaceous valley you watch over generations: herds graze, predators hunt, nests hatch, and the dead fossilize into that year’s layer of rock while traits drift through inheritance. You keep a paleontologist’s notebook and dig the strata. In progress.
 - [MaréSegura](https://mare-segura.ai.studio/): real-time tide forecasts, live ocean data, under-keel clearance alerts and nautical charts that work fully offline.
-- [READING FRAME](https://saulofilho.github.io/reading-frame/): plays real genes as music in the browser: three letters make a number, three numbers make a note. It opens with four human genes on a sequencing film, each one a loop that drifts against the others.
 - [SCRYER](https://saulofilho.github.io/scryer/): a video feedback visualizer in the browser: two channels, an analog-style feedback loop on the GPU, audio-reactive modulation, MIDI learn, and a recorder that feeds its own output back in.
-- [SOUND PROOF](https://saulofilho.github.io/SOUND-PROOF/): drop in a song, pick a passage and a palette, and download the poster of its sound as a PNG: a spectrogram where notes draw steps and drums draw stripes. Press Play and the picture is revealed along with the sound. Your music is never uploaded.
-- [SOUR-SQUARES](https://saulofilho.github.io/SOUR-SQUARES/): a small acid groovebox in the browser: one acid line, six drums, one page. The big blocks are the pattern, squeezing the lemon changes three small things, and a link carries the whole piece.
-- [SYNTH DESK](https://saulofilho.github.io/synth-desk/): learn and set up a synth desk in the browser: patch cables between drawn devices and a judge tells you whether the connection works, and why. In progress.
-- [SYSTEM BREAKER](https://saulofilho.github.io/system-breaker/): a music studio in text mode, for desktop browsers: 16 tracks, 17 sound engines, 150 presets, a mixer with effects and a generator that writes patterns and whole songs, with a C++ core compiled to WebAssembly. In progress.
 
 ### Client work (Buena Vista Lab)
 
@@ -129,6 +123,15 @@ Freelance work through my studio, [Buena Vista Lab](https://buenavistalab.com/).
 - [routes_api_spec_generator](https://saulofilho.github.io/routes_api_spec_generator/): reads a Rails API’s routes and controllers and writes rswag request specs. No OpenAPI file needed. [![RubyGems](https://img.shields.io/gem/v/routes_api_spec_generator?label=RubyGems&color=0a0a0a)](https://rubygems.org/gems/routes_api_spec_generator)
 - [security-pentest-planner](https://saulofilho.github.io/security-pentest-planner/): turns OpenAPI specs, code or design docs into a pentest plan: attack vectors, payloads, fixes and RFCs for the structural ones. [![RubyGems](https://img.shields.io/gem/v/security_pentest_planner?label=RubyGems&color=0a0a0a)](https://rubygems.org/gems/security_pentest_planner)
 - [security-pentest-planner-python](https://saulofilho.github.io/security-pentest-planner-python/): the Python port: scope, engagement, contract risks, plan, fixes and selective RFCs. [![PyPI](https://img.shields.io/pypi/v/security-pentest-planner?label=PyPI&color=0a0a0a)](https://pypi.org/project/security-pentest-planner/)
+
+### Sound
+
+- [DISCO NOISE](https://saulofilho.github.io/disco-noise/): vinyl noise to play next to your music: start a track anywhere, drop the needle here and hear both. The album name decides where your record is scratched, and each scratch clicks as it passes the needle.
+- [READING FRAME](https://saulofilho.github.io/reading-frame/): plays real genes as music in the browser: three letters make a number, three numbers make a note. It opens with four human genes on a sequencing film, each one a loop that drifts against the others.
+- [SOUND PROOF](https://saulofilho.github.io/SOUND-PROOF/): drop in a song, pick a passage and a palette, and download the poster of its sound as a PNG: a spectrogram where notes draw steps and drums draw stripes. Press Play and the picture is revealed along with the sound. Your music is never uploaded.
+- [SOUR-SQUARES](https://saulofilho.github.io/SOUR-SQUARES/): a small acid groovebox in the browser: one acid line, six drums, one page. The big blocks are the pattern, squeezing the lemon changes three small things, and a link carries the whole piece.
+- [SYNTH DESK](https://saulofilho.github.io/synth-desk/): learn and set up a synth desk in the browser: patch cables between drawn devices and a judge tells you whether the connection works, and why. In progress.
+- [SYSTEM BREAKER](https://saulofilho.github.io/system-breaker/): a music studio in text mode, for desktop browsers: 16 tracks, 17 sound engines, 150 presets, a mixer with effects and a generator that writes patterns and whole songs, with a C++ core compiled to WebAssembly. In progress.
 
 ## Lab
 

@@ -16,7 +16,7 @@ Site pessoal de Saulo Filho: ferramentas de segurança para IA e web, firmwares 
 
 - **About:** a home abre direto na apresentação.
 - **Writing:** os 5 posts mais recentes do blog e as palestras. A lista completa fica em `blog.html`, agrupada por ano.
-- **Work:** projetos agrupados em Advertising, Analysis and detection, Apps, Client work, Firmware (M-VAVE FM-1 e SMK-37 Pro), Games, Offensive e Planning and generation, em ordem alfabética.
+- **Work:** projetos agrupados em Advertising, Analysis and detection, Apps, Client work, Firmware (M-VAVE FM-1 e SMK-37 Pro), Games, Offensive, Planning and generation e Sound, em ordem alfabética.
 - **Lab:** Papers, Pixel experiments e Studies, também em ordem alfabética.
 - **Retro:** odes a máquinas antigas: o Commodore 64, as mesas de trabalho de 1984 e 1985, o editor de imagens dos anos noventa, o protetor de tela e o tocador de música de 1998, o PC e o gravador de CD de 1999, e o laptop preto de 2001.
 - **Let’s connect:** LinkedIn, GitHub, CV, Writing e 押忍.
@@ -48,16 +48,10 @@ Os grupos e os projetos dentro deles estão em ordem alfabética.
 - [BURN-IN](https://saulofilho.github.io/BURN-IN/): solte qualquer marca e ela volta como a vinheta de uma megacorporação cyberpunk dos anos 1980 num CRT cansado: grade de fósforo, linhas de varredura, RGB desalinhado, brilho estourado, rasgos de tracking e o nome frio de uma divisão embaixo. Nada sai do navegador.
 - [Cellframe](https://saulofilho.github.io/cellframe/): um kit de TUI para a web sem framework: caixas, tabelas, barras, sparklines, spinners, botões e janelas desenhados com caracteres de caixa e de bloco, medidos em células monoespaçadas inteiras. A marcação é sempre a mesma e o tema dá a aparência.
 - [CHROME BLEED](https://saulofilho.github.io/chrome-bleed/): seis loops em WebGL ao vivo numa página preta, em que cada forma escorre num espectro completo. Dá para editar cada loop no navegador e exportar como GIF sem emenda.
-- [DISCO NOISE](https://saulofilho.github.io/disco-noise/): ruído de vinil para tocar junto com a sua música: comece uma faixa em qualquer lugar, desça a agulha aqui e ouça os dois. O nome do álbum define onde o disco está riscado, e cada risco estala quando passa pela agulha.
 - [GENERATION LOSS](https://saulofilho.github.io/generation-loss/): passa fotos e vídeos por equipamento de vídeo simulado no navegador: uma câmera digital e o seu codec, um sinal NTSC, uma fita VHS num videocassete cansado, uma TV com defeito e um CRT. Cada etapa simula o aparelho, então os defeitos se somam como nos de verdade. Em planejamento.
 - [LAGERSTÄTTE](https://saulofilho.github.io/LAGERSTATTE/): um vale do Cretáceo que você observa por gerações: manadas pastam, predadores caçam, ninhos eclodem e os mortos viram fóssil na camada de rocha daquele ano, enquanto as características mudam por herança. Você mantém o caderno de um paleontólogo e escava os estratos. Em andamento.
 - [MaréSegura](https://mare-segura.ai.studio/): previsão de marés em tempo real, dados do oceano ao vivo, alertas de folga sob a quilha e cartas náuticas que funcionam totalmente offline.
-- [READING FRAME](https://saulofilho.github.io/reading-frame/): toca genes de verdade como música no navegador: três letras formam um número, três números formam uma nota. Abre com quatro genes humanos num filme de sequenciamento, cada um em um loop que se desencontra dos outros.
 - [SCRYER](https://saulofilho.github.io/scryer/): um visualizador de feedback de vídeo no navegador: dois canais, um loop de feedback com cara de analógico na GPU, modulação que reage ao áudio, MIDI learn e um gravador que devolve a própria saída para a entrada.
-- [SOUND PROOF](https://saulofilho.github.io/SOUND-PROOF/): solte uma música, escolha um trecho e uma paleta e baixe o pôster do som em PNG: um espectrograma em que as notas desenham degraus e a bateria desenha listras. Aperte Play e a imagem se revela junto com o som. A sua música nunca é enviada para a internet.
-- [SOUR-SQUARES](https://saulofilho.github.io/SOUR-SQUARES/): uma pequena groovebox de acid no navegador: uma linha de acid, seis peças de bateria, uma página. Os blocos grandes são o padrão, espremer o limão muda três coisinhas, e um link leva a música inteira.
-- [SYNTH DESK](https://saulofilho.github.io/synth-desk/): aprenda a montar uma mesa de sintetizadores no navegador: ligue cabos entre os aparelhos desenhados e um juiz diz se a conexão funciona, e por quê. Em andamento.
-- [SYSTEM BREAKER](https://saulofilho.github.io/system-breaker/): um estúdio de música em modo texto, para navegadores de computador: 16 trilhas, 17 motores de som, 150 presets, um mixer com efeitos e um gerador que escreve padrões e músicas inteiras, com um núcleo em C++ compilado para WebAssembly. Em andamento.
 
 ### Client work (Buena Vista Lab)
 
@@ -129,6 +123,15 @@ Trabalhos freelance pelo meu estúdio, [Buena Vista Lab](https://buenavistalab.c
 - [routes_api_spec_generator](https://saulofilho.github.io/routes_api_spec_generator/): lê as rotas e os controllers de uma API Rails e escreve request specs do rswag. Não precisa de arquivo OpenAPI. [![RubyGems](https://img.shields.io/gem/v/routes_api_spec_generator?label=RubyGems&color=0a0a0a)](https://rubygems.org/gems/routes_api_spec_generator)
 - [security-pentest-planner](https://saulofilho.github.io/security-pentest-planner/): transforma specs OpenAPI, código ou design docs num plano de pentest: vetores de ataque, payloads, correções e RFCs para os itens estruturais. [![RubyGems](https://img.shields.io/gem/v/security_pentest_planner?label=RubyGems&color=0a0a0a)](https://rubygems.org/gems/security_pentest_planner)
 - [security-pentest-planner-python](https://saulofilho.github.io/security-pentest-planner-python/): a versão em Python: escopo, engajamento, riscos do contrato, plano, correções e RFCs seletivos. [![PyPI](https://img.shields.io/pypi/v/security-pentest-planner?label=PyPI&color=0a0a0a)](https://pypi.org/project/security-pentest-planner/)
+
+### Sound
+
+- [DISCO NOISE](https://saulofilho.github.io/disco-noise/): ruído de vinil para tocar junto com a sua música: comece uma faixa em qualquer lugar, desça a agulha aqui e ouça os dois. O nome do álbum define onde o disco está riscado, e cada risco estala quando passa pela agulha.
+- [READING FRAME](https://saulofilho.github.io/reading-frame/): toca genes de verdade como música no navegador: três letras formam um número, três números formam uma nota. Abre com quatro genes humanos num filme de sequenciamento, cada um em um loop que se desencontra dos outros.
+- [SOUND PROOF](https://saulofilho.github.io/SOUND-PROOF/): solte uma música, escolha um trecho e uma paleta e baixe o pôster do som em PNG: um espectrograma em que as notas desenham degraus e a bateria desenha listras. Aperte Play e a imagem se revela junto com o som. A sua música nunca é enviada para a internet.
+- [SOUR-SQUARES](https://saulofilho.github.io/SOUR-SQUARES/): uma pequena groovebox de acid no navegador: uma linha de acid, seis peças de bateria, uma página. Os blocos grandes são o padrão, espremer o limão muda três coisinhas, e um link leva a música inteira.
+- [SYNTH DESK](https://saulofilho.github.io/synth-desk/): aprenda a montar uma mesa de sintetizadores no navegador: ligue cabos entre os aparelhos desenhados e um juiz diz se a conexão funciona, e por quê. Em andamento.
+- [SYSTEM BREAKER](https://saulofilho.github.io/system-breaker/): um estúdio de música em modo texto, para navegadores de computador: 16 trilhas, 17 motores de som, 150 presets, um mixer com efeitos e um gerador que escreve padrões e músicas inteiras, com um núcleo em C++ compilado para WebAssembly. Em andamento.
 
 ## Lab
 

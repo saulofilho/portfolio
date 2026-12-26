@@ -8,7 +8,7 @@ Saulo Filho's personal site: security tools for AI and the web, firmware for gro
 
 [![Live site](https://img.shields.io/badge/site-live-0a0a0a)](https://saulofilho.github.io/portfolio/) ![No build step](https://img.shields.io/badge/build-none-0a0a0a) ![License: MIT](https://img.shields.io/badge/license-MIT-0a0a0a)
 
-**At a glance:** 87 open source projects, 23 for clients · 4 firmwares accepted on [The Firmware Hub](https://thefirmwarehub.com/) · 7 packages on PyPI and RubyGems · 8 papers · 2 talks · plain HTML, CSS and JavaScript, no build step.
+**At a glance:** 88 open source projects, 23 for clients · 4 firmwares accepted on [The Firmware Hub](https://thefirmwarehub.com/) · 7 packages on PyPI and RubyGems · 10 papers · 2 talks · plain HTML, CSS and JavaScript, no build step.
 
 **Contents:** [Sections](#sections) · [Work](#work) · [Lab](#lab) · [Retro](#retro) · [Packages](#packages) · [Writing](#writing) · [Contact](#contact) · [Colors](#colors) · [Blog](#blog) · [Files](#files) · [Run locally](#run-locally)
 
@@ -38,6 +38,7 @@ Groups and the projects inside them are in alphabetical order.
 ### Analysis and detection
 
 - [agent-eval-loop](https://saulofilho.github.io/agent-eval-loop/): a local loop to improve LLM agents: collect traces, score them, build datasets, run the suite against the live agent, change the prompt, compare. A SQLite file in your project, no account, and a plugin (MCP and skills) for coding agents. In progress.
+- [DIALECT](https://saulofilho.github.io/DIALECT/): finds where a repository disagrees with itself about the Node version: .nvmrc, package.json, Docker, CI and the docs. It can fail the build on a disagreement, and it draws the repository as a city where each conflict is a red wall.
 - [Exposure Canary](https://saulofilho.github.io/exposure-canary/): plants canary tokens (URL, DNS, email) on assets you own and tells you when, and from which source, each one was touched.
 - [secscan (Python)](https://github.com/saulofilho/secscan-python): the Python port of the same engine, with the same rules, scores and reports. [![PyPI](https://img.shields.io/pypi/v/secscan-sast?label=PyPI&color=0a0a0a)](https://pypi.org/project/secscan-sast/)
 - [secscan (Ruby)](https://github.com/saulofilho/secscan-ruby): a static analysis engine as a Ruby gem and CLI: hardcoded secrets and sensitive API paths in JavaScript and TypeScript, a risk score, masked SARIF reports and a CI gate. [![RubyGems](https://img.shields.io/gem/v/secscan?label=RubyGems&color=0a0a0a)](https://rubygems.org/gems/secscan)
@@ -184,7 +185,7 @@ Studies, experiments and papers, in alphabetical order.
 - [O rito](https://saulofilho.github.io/rito-academico/): an open guide, in Portuguese, to how a researcher is made in Brazil, from undergraduate research to the postdoc: the stages, the grants, the funnel in public CAPES and CNPq data, and the rules nobody writes down. In progress.
 - [paper-kit](https://saulofilho.github.io/paper-kit/): technical papers from HTML, in the 1990s ACM SIGGRAPH look or the Brazilian ABNT norm, with figures drawn by script and checks for every number. Also a Claude Code skill.
 - [prompt-engineering-ptbr](https://saulofilho.github.io/prompt-engineering-ptbr/): prompts written in Portuguese are legitimate, and they don’t need a translation to be taken seriously.
-- [Software Engineer Atlas](https://saulofilho.github.io/software-engineer-txt/): study notes, docs and papers on software engineering, from algorithms and system design to MCP and LGPD.
+- [Software Engineer Atlas](https://saulofilho.github.io/software-engineer-txt/): more than 160 linked study notes on software engineering, mostly in Portuguese, from algorithms and system design to MCP and LGPD, with examples, pitfalls, study trails, a map and full-text search.
 - [support-your-localhost](https://saulofilho.github.io/support-your-localhost/): a hub of security tools that run 100% on your own machine. No cloud, no account, and your targets stay with you.
 - [VIBES](https://saulofilho.github.io/vibes/): moving patches of colour with grain, in one WebGL2 file with no images: a study of the cover background of the book Vibes em Análise, with ten palettes and PNG export. A personal project, not connected to the authors or the publisher.
 

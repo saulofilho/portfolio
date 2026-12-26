@@ -8,7 +8,7 @@ Site pessoal de Saulo Filho: ferramentas de segurança para IA e web, firmwares 
 
 [![Site no ar](https://img.shields.io/badge/site-no_ar-0a0a0a)](https://saulofilho.github.io/portfolio/) ![Sem build](https://img.shields.io/badge/build-nenhum-0a0a0a) ![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-0a0a0a)
 
-**Em resumo:** 87 projetos open source, 23 para clientes · 4 firmwares aceitos no [The Firmware Hub](https://thefirmwarehub.com/) · 7 pacotes no PyPI e no RubyGems · 8 papers · 2 palestras · HTML, CSS e JavaScript puros, sem build.
+**Em resumo:** 88 projetos open source, 23 para clientes · 4 firmwares aceitos no [The Firmware Hub](https://thefirmwarehub.com/) · 7 pacotes no PyPI e no RubyGems · 10 papers · 2 palestras · HTML, CSS e JavaScript puros, sem build.
 
 **Sumário:** [Seções](#seções) · [Work](#work) · [Lab](#lab) · [Retro](#retro) · [Pacotes](#pacotes) · [Textos](#textos) · [Contato](#contato) · [Cores](#cores) · [Blog](#blog) · [Arquivos](#arquivos) · [Rodar localmente](#rodar-localmente)
 
@@ -38,6 +38,7 @@ Os grupos e os projetos dentro deles estão em ordem alfabética.
 ### Analysis and detection
 
 - [agent-eval-loop](https://saulofilho.github.io/agent-eval-loop/): um ciclo local para melhorar agentes de LLM: coleta traces, pontua, monta datasets, roda a suíte contra o agente de verdade, muda o prompt e compara. Um arquivo SQLite no seu projeto, sem conta, e um plugin (MCP e skills) para agentes de código. Em andamento.
+- [DIALECT](https://saulofilho.github.io/DIALECT/): encontra onde um repositório discorda de si mesmo sobre a versão do Node: .nvmrc, package.json, Docker, CI e a documentação. Pode reprovar o build quando há divergência e desenha o repositório como uma cidade em que cada conflito é um muro vermelho.
 - [Exposure Canary](https://saulofilho.github.io/exposure-canary/): planta canary tokens (URL, DNS, e-mail) em ativos seus e avisa quando, e de qual origem, cada um foi tocado.
 - [secscan (Python)](https://github.com/saulofilho/secscan-python): a versão em Python do mesmo motor, com as mesmas regras, notas e relatórios. [![PyPI](https://img.shields.io/pypi/v/secscan-sast?label=PyPI&color=0a0a0a)](https://pypi.org/project/secscan-sast/)
 - [secscan (Ruby)](https://github.com/saulofilho/secscan-ruby): um motor de análise estática como gem e CLI em Ruby: segredos fixos no código e caminhos sensíveis de API em JavaScript e TypeScript, uma nota de risco, relatórios SARIF com os valores mascarados e um bloqueio no CI. [![RubyGems](https://img.shields.io/gem/v/secscan?label=RubyGems&color=0a0a0a)](https://rubygems.org/gems/secscan)
@@ -184,7 +185,7 @@ Estudos, experimentos e papers, em ordem alfabética.
 - [O rito](https://saulofilho.github.io/rito-academico/): um guia aberto sobre como se forma uma pesquisadora ou um pesquisador no Brasil, da iniciação científica ao pós-doutorado: as etapas, as bolsas, o funil nos dados públicos da CAPES e do CNPq e as regras que ninguém escreve. Em andamento.
 - [paper-kit](https://saulofilho.github.io/paper-kit/): artigos técnicos a partir de HTML, no visual ACM SIGGRAPH dos anos 1990 ou na norma ABNT, com figuras geradas por script e checagem de cada número. Também é uma skill do Claude Code.
 - [prompt-engineering-ptbr](https://saulofilho.github.io/prompt-engineering-ptbr/): prompts escritos em português são legítimos e não precisam de tradução para serem levados a sério.
-- [Software Engineer Atlas](https://saulofilho.github.io/software-engineer-txt/): anotações de estudo, docs e papers sobre engenharia de software, de algoritmos e system design a MCP e LGPD.
+- [Software Engineer Atlas](https://saulofilho.github.io/software-engineer-txt/): mais de 160 notas de estudo de engenharia de software ligadas entre si, de algoritmos e system design a MCP e LGPD, com exemplos, armadilhas, trilhas de estudo, um mapa e busca no texto inteiro.
 - [support-your-localhost](https://saulofilho.github.io/support-your-localhost/): um hub de ferramentas de segurança que rodam 100% na sua máquina. Sem nuvem, sem conta, sem enviar seus alvos para ninguém.
 - [VIBES](https://saulofilho.github.io/vibes/): manchas de cor com grão, em movimento, num único arquivo WebGL2 sem imagens: um estudo do fundo da capa do livro Vibes em Análise, com dez paletas e exportação em PNG. Projeto pessoal, sem ligação com os autores ou a editora.
 

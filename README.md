@@ -8,7 +8,7 @@ Saulo Filho's personal site: security tools for AI and the web, firmware for gro
 
 [![Live site](https://img.shields.io/badge/site-live-0a0a0a)](https://saulofilho.github.io/portfolio/) ![No build step](https://img.shields.io/badge/build-none-0a0a0a) ![License: MIT](https://img.shields.io/badge/license-MIT-0a0a0a)
 
-**At a glance:** 84 open source projects, 23 for clients · 4 firmwares accepted on [The Firmware Hub](https://thefirmwarehub.com/) · 7 packages on PyPI and RubyGems · 8 papers · 2 talks · plain HTML, CSS and JavaScript, no build step.
+**At a glance:** 86 open source projects, 23 for clients · 4 firmwares accepted on [The Firmware Hub](https://thefirmwarehub.com/) · 7 packages on PyPI and RubyGems · 8 papers · 2 talks · plain HTML, CSS and JavaScript, no build step.
 
 **Contents:** [Sections](#sections) · [Work](#work) · [Lab](#lab) · [Retro](#retro) · [Packages](#packages) · [Writing](#writing) · [Contact](#contact) · [Colors](#colors) · [Blog](#blog) · [Files](#files) · [Run locally](#run-locally)
 
@@ -130,7 +130,9 @@ Freelance work through my studio, [Buena Vista Lab](https://buenavistalab.com/).
 
 ### Sound
 
+- [16K of Air](https://saulofilho.github.io/16k-of-air/): a study of early-eighties sampling in the browser. One sound is 16,384 bytes of 8 bits: draw it, open it from a file or take it apart into harmonics, see it as a landscape, then play it on eight voice cards and a pattern page that saves a WAV.
 - [DISCO NOISE](https://saulofilho.github.io/disco-noise/): vinyl noise to play next to your music: start a track anywhere, drop the needle here and hear both. The album name decides where your record is scratched, and each scratch clicks as it passes the needle.
+- [NIGHT SHIFT](https://saulofilho.github.io/NIGHT-SHIFT/): a pixel-art street corner where it is always about 2 AM, with a jazz band played by the real world: earthquakes on bass, rain on drums, solar storms on vibes and wind on muted trumpet. The stranger the night, the more windows are lit.
 - [READING FRAME](https://saulofilho.github.io/reading-frame/): plays real genes as music in the browser: three letters make a number, three numbers make a note. It opens with four human genes on a sequencing film, each one a loop that drifts against the others.
 - [SOUND PROOF](https://saulofilho.github.io/SOUND-PROOF/): drop in a song, pick a passage and a palette, and download the poster of its sound as a PNG: a spectrogram where notes draw steps and drums draw stripes. Press Play and the picture is revealed along with the sound. Your music is never uploaded.
 - [SOUR-SQUARES](https://saulofilho.github.io/SOUR-SQUARES/): a small acid groovebox in the browser: one acid line, six drums, one page. The big blocks are the pattern, squeezing the lemon changes three small things, and a link carries the whole piece.

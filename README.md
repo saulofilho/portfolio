@@ -16,7 +16,7 @@ Saulo Filho's personal site: security tools for AI and the web, firmware for gro
 
 - **About:** the home page opens straight on the intro.
 - **Writing:** the 5 most recent blog posts and the talks. The full list of posts is on `blog.html`, grouped by year.
-- **Work:** projects grouped into Advertising, Analysis and detection, Apps, Client work, Firmware (M-VAVE FM-1 and SMK-37 Pro), Games, Offensive, Planning and generation, and Sound, in alphabetical order.
+- **Work:** projects grouped into Advertising, Analysis and detection, Apps, Firmware (M-VAVE FM-1 and SMK-37 Pro), Games, Offensive, Planning and generation, and Sound, in alphabetical order.
 - **Lab:** Papers, Pixel experiments and Studies, also in alphabetical order.
 - **Retro:** odes to old machines: the Commodore 64, the 1984 and 1985 desks, the image editor of the nineties, the screen saver and the music player of 1998, the PC and the CD burner of 1999, and the black laptop of 2001.
 - **Let’s connect:** LinkedIn, GitHub, CV, Writing and 押忍.
@@ -53,6 +53,8 @@ Groups and the projects inside them are in alphabetical order.
 - [MaréSegura](https://mare-segura.ai.studio/): real-time tide forecasts, live ocean data, under-keel clearance alerts and nautical charts that work fully offline.
 - [SCRYER](https://saulofilho.github.io/scryer/): a video feedback visualizer in the browser: two channels, an analog-style feedback loop on the GPU, audio-reactive modulation, MIDI learn, and a recorder that feeds its own output back in.
 
+<!-- Client work, hidden for now
+
 ### Client work (Buena Vista Lab)
 
 Freelance work through my studio, [Buena Vista Lab](https://buenavistalab.com/). Clients include Polícia Federal, Kibon, Uber, Gillette, Brastemp, Saraiva, Absolut and Deco Capinhas.
@@ -74,6 +76,8 @@ Freelance work through my studio, [Buena Vista Lab](https://buenavistalab.com/).
 - [spdwd](https://github.com/saulofilho/spdwd): brand site for Speedweed (site, full stack).
 - [WOGO Filmes](https://wogofilmes.com.br/): site for a video production company (Netlify CMS, full stack).
 - [ZineTrip](https://github.com/saulofilho/zinetrip): a zine you scroll through (Netlify CMS, full stack).
+
+-->
 
 ### Firmware (M-VAVE FM-1 and SMK-37 Pro)
 

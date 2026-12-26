@@ -16,7 +16,7 @@ Site pessoal de Saulo Filho: ferramentas de segurança para IA e web, firmwares 
 
 - **About:** a home abre direto na apresentação.
 - **Writing:** os 5 posts mais recentes do blog e as palestras. A lista completa fica em `blog.html`, agrupada por ano.
-- **Work:** projetos agrupados em Advertising, Analysis and detection, Apps, Client work, Firmware (M-VAVE FM-1 e SMK-37 Pro), Games, Offensive, Planning and generation e Sound, em ordem alfabética.
+- **Work:** projetos agrupados em Advertising, Analysis and detection, Apps, Firmware (M-VAVE FM-1 e SMK-37 Pro), Games, Offensive, Planning and generation e Sound, em ordem alfabética.
 - **Lab:** Papers, Pixel experiments e Studies, também em ordem alfabética.
 - **Retro:** odes a máquinas antigas: o Commodore 64, as mesas de trabalho de 1984 e 1985, o editor de imagens dos anos noventa, o protetor de tela e o tocador de música de 1998, o PC e o gravador de CD de 1999, e o laptop preto de 2001.
 - **Let’s connect:** LinkedIn, GitHub, CV, Writing e 押忍.
@@ -53,6 +53,8 @@ Os grupos e os projetos dentro deles estão em ordem alfabética.
 - [MaréSegura](https://mare-segura.ai.studio/): previsão de marés em tempo real, dados do oceano ao vivo, alertas de folga sob a quilha e cartas náuticas que funcionam totalmente offline.
 - [SCRYER](https://saulofilho.github.io/scryer/): um visualizador de feedback de vídeo no navegador: dois canais, um loop de feedback com cara de analógico na GPU, modulação que reage ao áudio, MIDI learn e um gravador que devolve a própria saída para a entrada.
 
+<!-- Client work, hidden for now
+
 ### Client work (Buena Vista Lab)
 
 Trabalhos freelance pelo meu estúdio, [Buena Vista Lab](https://buenavistalab.com/). Clientes incluem Polícia Federal, Kibon, Uber, Gillette, Brastemp, Saraiva, Absolut e Deco Capinhas.
@@ -74,6 +76,8 @@ Trabalhos freelance pelo meu estúdio, [Buena Vista Lab](https://buenavistalab.c
 - [spdwd](https://github.com/saulofilho/spdwd): site da marca Speedweed (site, full stack).
 - [WOGO Filmes](https://wogofilmes.com.br/): site de uma produtora de vídeo (Netlify CMS, full stack).
 - [ZineTrip](https://github.com/saulofilho/zinetrip): um zine para rolar a tela (Netlify CMS, full stack).
+
+-->
 
 ### Firmware (M-VAVE FM-1 e SMK-37 Pro)
 

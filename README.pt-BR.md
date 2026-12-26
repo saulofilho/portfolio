@@ -145,7 +145,7 @@ Estudos, experimentos e papers, em ordem alfabética.
 
 ### Papers
 
-[Leia os oito na estante](https://saulofilho.github.io/my-library/): cada paper é um livro de couro que abre sobre uma mesa, com o que ele mediu gravado em ouro na lombada.
+[Leia os dez na estante](https://saulofilho.github.io/my-library/): cada paper é um livro de couro que abre sobre uma mesa, com o que ele mediu gravado em ouro na lombada.
 
 - [ACID ENGINEER: One Synthesizer Core, Two Shells, and a Filter With a Face](https://saulofilho.github.io/acid-engineer/paper/): um núcleo de sintetizador em C++ compartilhado por uma página no navegador e um plugin de DAW, e um rosto cuja boca é a curva real do filtro.
 - [Caipora: Red Teaming de LLMs, Agentes e Servidores MCP com Foco no Brasil](https://saulofilho.github.io/caipora/paper/): artigo em português, no modelo da SBC, que mede a própria ferramenta de red teaming em alvos de comportamento conhecido, corrige os quatro defeitos que encontra e mede de novo.
@@ -154,6 +154,8 @@ Estudos, experimentos e papers, em ordem alfabética.
 - [GERMINATE: A Baião That Grows in 252 Bytes](https://saulofilho.github.io/germinate-c64/paper/): artigo técnico sobre uma intro de 252 bytes para o Commodore 64 em que um único relógio e um único LFSR comandam a música e um autômato celular de mil árvores.
 - [LAGERSTÄTTE: A Seeded Cretaceous Valley That Lays Down Its Own Fossil Record](https://saulofilho.github.io/LAGERSTATTE/paper/): artigo técnico sobre um ecossistema no navegador que é função pura de uma semente, medido em 500 anos e 20 sementes, cujas mortes viram as camadas da própria rocha.
 - [pentest-harness: A Written Scope as Code, and Where It Is Enforced](https://saulofilho.github.io/pentest-harness/paper/): artigo técnico que mede uma guarda de escopo para pentests autorizados contra a própria documentação, descobre que o comando run nunca a chama, corrige as falhas e mede de novo.
+- [Prompt PT-BR: “Quando” custa menos que “qd”: contagem de tokens de prompts em português brasileiro](https://saulofilho.github.io/prompt-engineering-ptbr/docs/paper/): artigo em português, na norma ABNT, que conta quanto doze prompts custam em tokens: 12,8% a mais que em inglês, e nenhuma economia ao tirar acentos ou abreviar.
+- [Spectral Relief: The Dots Move, the Tone Stays: An Integer Port of a Printed Spectrogram](https://saulofilho.github.io/spectral-relief/docs/paper/): artigo técnico que dá os mesmos espectros ao motor em ponto flutuante e ao porte com inteiros, mede o que se mantém e encontra um marcador de pico que trava em notas graves e fortes.
 - [synth-firmware: A Firmware Method Packaged for a Coding Agent, and a Test of Its Rules](https://saulofilho.github.io/synth-firmware/paper/): artigo técnico que testa as regras de chip de um plugin do Claude Code no compilador de verdade, descobre que duas são amplas demais, corrige as regras e o linter e mede de novo.
 
 ### Pixel experiments
@@ -176,7 +178,7 @@ Estudos, experimentos e papers, em ordem alfabética.
 
 - [ACID ENGINEER](https://saulofilho.github.io/acid-engineer/): um sintetizador de estudo para entender como funcionam os synths modernos de vários motores: um único núcleo em C++ que toca no navegador via WebAssembly e numa DAW como plugin VST3/AU. Glitch, acid e anos 1970. Em andamento.
 - [BLACK BOX](https://saulofilho.github.io/black-box/): abre a caixa-preta do agente: lê transcrições do Claude Code e mostra o trabalho como um engenheiro veria, com a fase em que o agente estava, o que ele leu antes de mudar alguma coisa, onde quebrou e como foi consertado. O parser, a linha do tempo e o replay não usam IA. Em andamento.
-- [ESTANTE](https://saulofilho.github.io/my-library/): oito papers técnicos encadernados em couro numa estante de biblioteca escura, com o que cada um mediu gravado em ouro na lombada. Clique num livro e ele voa até a mesa, abre a capa e vira as páginas de verdade do paper. Em inglês e português.
+- [ESTANTE](https://saulofilho.github.io/my-library/): dez papers técnicos encadernados em couro numa estante de biblioteca escura, com o que cada um mediu gravado em ouro na lombada. Clique num livro e ele voa até a mesa, abre a capa e vira as páginas de verdade do paper. Em inglês e português.
 - [FACEPLATE](https://saulofilho.github.io/faceplate/): um estudo de painéis de som em 3D: uma voz de sintetizador, um mixer de quatro canais, um equalizador de dez bandas e um receiver, ligados em série, com todos os botões, faders, teclas e chaves funcionando. Aponte para qualquer peça para ler por que ela é daquele jeito.
 - [LEARN TO FLY](https://saulofilho.github.io/learn-to-fly/): cockpits de avião em pixel art que funcionam, feitos para aprender: três comerciais (Airbus A320, Boeing 737-800, Embraer E190) e quatro militares (F-14A Tomcat, A-29 Super Tucano, F-5E Tiger II, Mirage III), cada um do avião apagado no pátio até o pouso e de volta ao escuro. Um guia mostra um controle por vez e espera você usar. Em inglês e português.
 - [O rito](https://saulofilho.github.io/rito-academico/): um guia aberto sobre como se forma uma pesquisadora ou um pesquisador no Brasil, da iniciação científica ao pós-doutorado: as etapas, as bolsas, o funil nos dados públicos da CAPES e do CNPq e as regras que ninguém escreve. Em andamento.

@@ -8,7 +8,7 @@ Saulo Filho's personal site: security tools for AI and the web, firmware for gro
 
 [![Live site](https://img.shields.io/badge/site-live-0a0a0a)](https://saulofilho.github.io/portfolio/) ![No build step](https://img.shields.io/badge/build-none-0a0a0a) ![License: MIT](https://img.shields.io/badge/license-MIT-0a0a0a)
 
-**At a glance:** 83 open source projects, 23 for clients · 4 firmwares accepted on [The Firmware Hub](https://thefirmwarehub.com/) · 7 packages on PyPI and RubyGems · 8 papers · 2 talks · plain HTML, CSS and JavaScript, no build step.
+**At a glance:** 84 open source projects, 23 for clients · 4 firmwares accepted on [The Firmware Hub](https://thefirmwarehub.com/) · 7 packages on PyPI and RubyGems · 8 papers · 2 talks · plain HTML, CSS and JavaScript, no build step.
 
 **Contents:** [Sections](#sections) · [Work](#work) · [Lab](#lab) · [Retro](#retro) · [Packages](#packages) · [Writing](#writing) · [Contact](#contact) · [Colors](#colors) · [Blog](#blog) · [Files](#files) · [Run locally](#run-locally)
 
@@ -54,6 +54,7 @@ Groups and the projects inside them are in alphabetical order.
 - [MaréSegura](https://mare-segura.ai.studio/): real-time tide forecasts, live ocean data, under-keel clearance alerts and nautical charts that work fully offline.
 - [READING FRAME](https://saulofilho.github.io/reading-frame/): plays real genes as music in the browser: three letters make a number, three numbers make a note. It opens with four human genes on a sequencing film, each one a loop that drifts against the others.
 - [SCRYER](https://saulofilho.github.io/scryer/): a video feedback visualizer in the browser: two channels, an analog-style feedback loop on the GPU, audio-reactive modulation, MIDI learn, and a recorder that feeds its own output back in.
+- [SOUND PROOF](https://saulofilho.github.io/SOUND-PROOF/): drop in a song, pick a passage and a palette, and download the poster of its sound as a PNG: a spectrogram where notes draw steps and drums draw stripes. Press Play and the picture is revealed along with the sound. Your music is never uploaded.
 - [SOUR-SQUARES](https://saulofilho.github.io/SOUR-SQUARES/): a small acid groovebox in the browser: one acid line, six drums, one page. The big blocks are the pattern, squeezing the lemon changes three small things, and a link carries the whole piece.
 - [SYNTH DESK](https://saulofilho.github.io/synth-desk/): learn and set up a synth desk in the browser: patch cables between drawn devices and a judge tells you whether the connection works, and why. In progress.
 - [SYSTEM BREAKER](https://saulofilho.github.io/system-breaker/): a music studio in text mode, for desktop browsers: 16 tracks, 17 sound engines, 150 presets, a mixer with effects and a generator that writes patterns and whole songs, with a C++ core compiled to WebAssembly. In progress.

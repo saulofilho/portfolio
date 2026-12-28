@@ -96,6 +96,8 @@ Freelance work through my studio, [Buena Vista Lab](https://buenavistalab.com/).
 
 ### Games
 
+[Pick one off the shelf at GAME PARADISE](https://saulofilho.github.io/game-paradise/), a 1990s rental shop: take a box to the counter, read the back and play.
+
 - [BIG GLOVES](https://saulofilho.github.io/big-gloves/): an ode to Bruisers 2D Boxing: pixel boxing seen from the side, one ring. Twelve boxers, five punches and three styles, two players on one keyboard, and a climb past ten men where the damage stays with you.
 - [BIG HELMETS](https://saulofilho.github.io/BIG-HELMETS/): an ode to Legend Bowl: pixel football seen from above, eleven a side. Eight clubs, twelve plays on offence, a cup in three rounds, and rain and snow that change how the ball and the players behave.
 - [BIG SKATES](https://saulofilho.github.io/big-skates/): an ode to NHL ’94: pixel hockey, six a side, where the one-timer is still the best shot in the game. Eight clubs, playoffs, shootouts, two players on one keyboard, and a machine that cleans the ice between periods.
@@ -184,6 +186,7 @@ Studies, experiments and papers, in alphabetical order.
 - [BLACK BOX](https://saulofilho.github.io/black-box/): opens the agent’s black box: reads Claude Code transcripts and shows the work the way an engineer would see it, with the phase the agent was in, what it read before changing anything, where things broke and how they got fixed. Parser, timeline and replay use no AI. In progress.
 - [ESTANTE](https://saulofilho.github.io/my-library/): thirteen technical papers bound in leather on a dark library shelf, with what each one measured tooled in gold on its spine. Click a book and it flies to the desk, opens its cover and turns its real pages. In English and Portuguese.
 - [FACEPLATE](https://saulofilho.github.io/faceplate/): a study of sound panels in 3D: a synth voice, a four-channel mixer, a ten-band equalizer and a hi-fi receiver, wired in series, with every knob, fader, key and switch working. Point at any part to read why it looks the way it does.
+- [GAME PARADISE](https://saulofilho.github.io/game-paradise/): a 1990s game rental shop in pixel art, with twenty of my games on the shelves in seven kinds of box, from cassette to CD-ROM. Point at a box and the game comes up on the television; take it to the counter, turn it round and play.
 - [LEARN TO FLY](https://saulofilho.github.io/learn-to-fly/): working aircraft cockpits in pixel art, made for learning: three airliners (Airbus A320, Boeing 737-800, Embraer E190) and four military aircraft (F-14A Tomcat, A-29 Super Tucano, F-5E Tiger II, Mirage III), each from a dark, parked aeroplane to a landing and back to dark. A guide shows one control at a time and waits while you use it. In English and Portuguese.
 - [O rito](https://saulofilho.github.io/rito-academico/): an open guide, in Portuguese, to how a researcher is made in Brazil, from undergraduate research to the postdoc: the stages, the grants, the funnel in public CAPES and CNPq data, and the rules nobody writes down. In progress.
 - [paper-kit](https://saulofilho.github.io/paper-kit/): technical papers from HTML, in the 1990s ACM SIGGRAPH look or the Brazilian ABNT norm, with figures drawn by script and a check that every number has a source. Also a Claude Code skill.

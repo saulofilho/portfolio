@@ -8,7 +8,7 @@ Site pessoal de Saulo Filho: ferramentas de segurança para IA e web, firmwares 
 
 [![Site no ar](https://img.shields.io/badge/site-no_ar-0a0a0a)](https://saulofilho.github.io/portfolio/) ![Sem build](https://img.shields.io/badge/build-nenhum-0a0a0a) ![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-0a0a0a)
 
-**Em resumo:** 95 projetos open source, 23 para clientes · 4 firmwares aceitos no [The Firmware Hub](https://thefirmwarehub.com/) · 7 pacotes no PyPI e no RubyGems · 13 papers · 2 palestras · HTML, CSS e JavaScript puros, sem build.
+**Em resumo:** 96 projetos open source, 23 para clientes · 4 firmwares aceitos no [The Firmware Hub](https://thefirmwarehub.com/) · 7 pacotes no PyPI e no RubyGems · 13 papers · 2 palestras · HTML, CSS e JavaScript puros, sem build.
 
 **Sumário:** [Seções](#seções) · [Work](#work) · [Lab](#lab) · [Retro](#retro) · [Pacotes](#pacotes) · [Textos](#textos) · [Contato](#contato) · [Cores](#cores) · [Blog](#blog) · [Arquivos](#arquivos) · [Rodar localmente](#rodar-localmente)
 
@@ -549,6 +549,14 @@ Trabalhos freelance pelo meu estúdio, [Buena Vista Lab](https://buenavistalab.c
 <td>
 
 **[NIGHT SHIFT](https://saulofilho.github.io/NIGHT-SHIFT/)**: uma esquina em pixel art onde são sempre umas 2 da manhã, com uma banda de jazz tocada pelo mundo real: terremotos no baixo, chuva na bateria, tempestades solares no vibrafone e vento no trompete com surdina. Quanto mais estranha a noite, mais janelas acesas.
+
+</td>
+</tr>
+<tr>
+<td width="260"><a href="https://saulofilho.github.io/Oscilloscope/"><img src="assets/readme/oscilloscope.webp" width="240" alt="Oscilloscope"></a></td>
+<td>
+
+**[Oscilloscope](https://saulofilho.github.io/Oscilloscope/)**: dois canais, afinador, X-Y e espectro no navegador, para sintetizadores, guitarras e pedais. Ligue um deles na interface de áudio e veja o som em oito visuais, do tubo de fósforo ao ponto-cruz. O seu som nunca sai da página.
 
 </td>
 </tr>

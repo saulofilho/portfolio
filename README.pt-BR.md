@@ -1031,6 +1031,7 @@ Os posts são montados no navegador, e as redes sociais não executam JavaScript
 | `osu.html`, `osu.css`, `osu.js` | 押忍: o terminal que mostra os dados do visitante e termina no desenho em ASCII. Página independente, não usa `styles.css` nem `main.js` |
 | `blog.js` | Lê os `.md` de `posts/`, interpreta o front matter e renderiza com [marked](https://marked.js.org) |
 | `theme.js` | Estilos (cores e fontes) e aplicação da escolha salva antes da página aparecer |
+| `popup.js`, `assets/popup/` | O pop-up de vídeo no estilo de 1999 que abre junto com a home; o X ou Esc fecha |
 | `main.js` | Menu mobile, painel de cores e índice lateral |
 | `styles.css` | Estilos do site: Inter Tight e JetBrains Mono, cores derivadas de `--bg` e `--fg` |
 | `sw.js` | Remove o service worker e o cache deixados pelo portfólio antigo |

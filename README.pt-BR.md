@@ -8,7 +8,7 @@ Site pessoal de Saulo Filho: ferramentas de segurança para IA e web, firmwares 
 
 [![Site no ar](https://img.shields.io/badge/site-no_ar-0a0a0a)](https://saulofilho.github.io/portfolio/) ![Sem build](https://img.shields.io/badge/build-nenhum-0a0a0a) ![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-0a0a0a)
 
-**Em resumo:** 88 projetos open source, 23 para clientes · 4 firmwares aceitos no [The Firmware Hub](https://thefirmwarehub.com/) · 7 pacotes no PyPI e no RubyGems · 10 papers · 2 palestras · HTML, CSS e JavaScript puros, sem build.
+**Em resumo:** 95 projetos open source, 23 para clientes · 4 firmwares aceitos no [The Firmware Hub](https://thefirmwarehub.com/) · 7 pacotes no PyPI e no RubyGems · 13 papers · 2 palestras · HTML, CSS e JavaScript puros, sem build.
 
 **Sumário:** [Seções](#seções) · [Work](#work) · [Lab](#lab) · [Retro](#retro) · [Pacotes](#pacotes) · [Textos](#textos) · [Contato](#contato) · [Cores](#cores) · [Blog](#blog) · [Arquivos](#arquivos) · [Rodar localmente](#rodar-localmente)
 
@@ -48,6 +48,7 @@ Os grupos e os projetos dentro deles estão em ordem alfabética.
 
 - [BURN-IN](https://saulofilho.github.io/BURN-IN/): solte qualquer marca e ela volta como a vinheta de uma megacorporação cyberpunk dos anos 1980 num CRT cansado: grade de fósforo, linhas de varredura, RGB desalinhado, brilho estourado, rasgos de tracking e o nome frio de uma divisão embaixo. Nada sai do navegador.
 - [Cellframe](https://saulofilho.github.io/cellframe/): um kit de TUI para a web sem framework: caixas, tabelas, barras, sparklines, spinners, botões e janelas desenhados com caracteres de caixa e de bloco, medidos em células monoespaçadas inteiras. A marcação é sempre a mesma e o tema dá a aparência.
+- [CÉU E MAR](https://saulofilho.github.io/CEU-E-MAR/): o tempo e a maré em pixel art, para qualquer cidade: arraste pelas horas, e a luz, o céu e o mar acompanham o dia do lugar. Dez dias de previsão, nove de maré e 114 cenas desenhadas por código. Vira app e abre sem internet.
 - [CHROME BLEED](https://saulofilho.github.io/chrome-bleed/): seis loops em WebGL ao vivo numa página preta, em que cada forma escorre num espectro completo. Dá para editar cada loop no navegador e exportar como GIF sem emenda.
 - [GENERATION LOSS](https://saulofilho.github.io/generation-loss/): passa fotos e vídeos por equipamento de vídeo simulado no navegador: uma câmera digital e o seu codec, um sinal NTSC, uma fita VHS num videocassete cansado, uma TV com defeito e um CRT. Cada etapa simula o aparelho, então os defeitos se somam como nos de verdade. Em planejamento.
 - [LAGERSTÄTTE](https://saulofilho.github.io/LAGERSTATTE/): um vale do Cretáceo que você observa por gerações: manadas pastam, predadores caçam, ninhos eclodem e os mortos viram fóssil na camada de rocha daquele ano, enquanto as características mudam por herança. Você mantém o caderno de um paleontólogo e escava os estratos. Em andamento.
@@ -103,6 +104,7 @@ Trabalhos freelance pelo meu estúdio, [Buena Vista Lab](https://buenavistalab.c
 - [BIG SKATES](https://saulofilho.github.io/big-skates/): uma ode ao NHL ’94: hóquei em pixels, seis de cada lado, em que o chute de primeira ainda é o melhor do jogo. Oito clubes, playoffs, disputa de pênaltis, dois jogadores no mesmo teclado e uma máquina que limpa o gelo entre os períodos.
 - [BIG SNEAKERS](https://saulofilho.github.io/big-sneakers/): uma ode ao Hoop Land: basquete em pixels, cinco de cada lado, com uma bola de verdade batendo num aro de verdade, que gira, rola e escapa por motivos que dá para ver. Oito clubes, uma temporada com final e dois jogadores no mesmo teclado.
 - [BURY ME TWICE](https://saulofilho.github.io/bury-me-twice/): pinball de terror em pixels, em que a bola é uma caveira, os flippers são ossos de braço e o ralo tem dentes. Uma mesa alta em três andares, com cemitério, bosque e catedral: quebre três selos e depois o coração.
+- [CIDADE DA GAROA](https://saulofilho.github.io/GAROA/): você assume a prefeitura de uma São Paulo que já alaga, já ferve e já dá medo, num mapa com os rios e distritos de verdade. Abra córregos enterrados, plante sombra e ilumine ruas antes que a cidade desmonte; se der certo, a garoa volta. Em português e inglês.
 - [COLD DECK](https://saulofilho.github.io/cold-case-fm1/cold-deck/play/): paciência Klondike na cidade do COLD CASE, com um baralho de 52 cartas em pixel art: as figuras são os personagens dos casos, e cada partida é um número de caso.
 - [f14](https://saulofilho.github.io/f14/): uma ode ao Fleet Defender, o simulador de F-14 de 1994: decole da catapulta, encontre os bombardeiros bem longe com mísseis Phoenix e depois pouse no porta-aviões. Dois assentos, treino, duas campanhas e nota para cada pouso.
 - [Hound.exe](https://saulofilho.github.io/hound-exe/): um metroidvania de ação em 1-bit dentro de um computador infectado. Você é o cão do scopehound, farejando e caçando bugs pasta por pasta até o kernel. Previsto para a Steam.
@@ -181,6 +183,7 @@ Estudos, experimentos e papers, em ordem alfabética.
 - [SELVAGE](https://saulofilho.github.io/SELVAGE/): padrões de plantas em ponto contado que crescem de uma semente, no espírito das barras de bordado popular: mostruários, trepadeiras, campinas e estampas corridas. Dá para exportar o módulo que se repete em SVG ou PNG, ou ligar o gráfico e bordar a partir dele.
 - [SPARE PARTS](https://saulofilho.github.io/spare-parts/): uma caixa aleatória de formas vetoriais em dither, desenhadas por código: contas, pixels, barras, traços e contornos em cinco tintas sobre papel creme. Dá para abrir cada peça pelas camadas de tinta, montar pôsteres com elas e exportar em SVG ou PNG.
 - [STAGE SELECT](https://saulofilho.github.io/stage-select/): solte qualquer imagem e ela vira um cenário de fliperama em pixel art que rola na tela: recortada em 384 × 224, reduzida a uma paleta tirada da própria foto, dividida em camadas de paralaxe, com torcida, nuvens e uma moldura na frente. A imagem não sai do navegador. Em andamento.
+- [WEB-GALAXY](https://saulofilho.github.io/WEB-GALAXY/): a Via Láctea, 24 estrelas reais, o sistema solar e seus planetas em pixel art, para atravessar voando. Os planetas estão onde estão hoje, e cada um toca uma nota ao dar a volta. Sem bibliotecas nem imagens: cada pixel é calculado.
 
 ### Studies
 
@@ -195,6 +198,7 @@ Estudos, experimentos e papers, em ordem alfabética.
 - [prompt-engineering-ptbr](https://saulofilho.github.io/prompt-engineering-ptbr/): prompts escritos em português são legítimos e não precisam de tradução para serem levados a sério.
 - [Software Engineer Atlas](https://saulofilho.github.io/software-engineer-txt/): mais de 160 notas de estudo de engenharia de software ligadas entre si, de algoritmos e system design a MCP e LGPD, com exemplos, armadilhas, trilhas de estudo, um mapa e busca no texto inteiro.
 - [support-your-localhost](https://saulofilho.github.io/support-your-localhost/): um hub de ferramentas de segurança que rodam 100% na sua máquina. Sem nuvem, sem conta, sem enviar seus alvos para ninguém.
+- [the informatico](https://saulofilho.github.io/the-informatico/): uma emissora de TV bem pequena, comandada por uma flor: uma televisão antiga que passa filmes curtos sobre os projetos desta página, com links para experimentar.
 - [VIBES](https://saulofilho.github.io/vibes/): manchas de cor com grão, em movimento, num único arquivo WebGL2 sem imagens: um estudo do fundo da capa do livro Vibes em Análise, com dez paletas e exportação em PNG. Projeto pessoal, sem ligação com os autores ou a editora.
 
 ## Retro

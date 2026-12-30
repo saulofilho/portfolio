@@ -8,7 +8,7 @@ Site pessoal de Saulo Filho: ferramentas de segurança para IA e web, firmwares 
 
 [![Site no ar](https://img.shields.io/badge/site-no_ar-0a0a0a)](https://saulofilho.github.io/portfolio/) ![Sem build](https://img.shields.io/badge/build-nenhum-0a0a0a) ![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-0a0a0a)
 
-**Em resumo:** 97 projetos open source, 23 para clientes · 4 firmwares aceitos no [The Firmware Hub](https://thefirmwarehub.com/) · 7 pacotes no PyPI e no RubyGems · 13 papers · 2 palestras · HTML, CSS e JavaScript puros, sem build.
+**Em resumo:** 97 projetos open source, 23 para clientes · 4 firmwares aceitos no [The Firmware Hub](https://thefirmwarehub.com/) · 7 pacotes no PyPI e no RubyGems · 15 papers · 2 palestras · HTML, CSS e JavaScript puros, sem build.
 
 **Sumário:** [Seções](#seções) · [Work](#work) · [Lab](#lab) · [Retro](#retro) · [Pacotes](#pacotes) · [Textos](#textos) · [Contato](#contato) · [Cores](#cores) · [Blog](#blog) · [Arquivos](#arquivos) · [Rodar localmente](#rodar-localmente)
 
@@ -608,7 +608,7 @@ Estudos, experimentos e papers, em ordem alfabética.
 
 ### Papers
 
-[Leia os treze na estante](https://saulofilho.github.io/my-library/): cada paper é um livro de couro que abre sobre uma mesa, com o que ele mediu gravado em ouro na lombada.
+[Leia os quinze na estante](https://saulofilho.github.io/my-library/): cada paper é um livro de couro que abre sobre uma mesa, com o que ele mediu gravado em ouro na lombada.
 
 - [ACID ENGINEER: One Synthesizer Core, Two Shells, and a Filter With a Face](https://saulofilho.github.io/acid-engineer/paper/): um núcleo de sintetizador em C++ compartilhado por uma página no navegador e um plugin de DAW, e um rosto cuja boca é a curva real do filtro.
 - [Caipora: Red Teaming de LLMs, Agentes e Servidores MCP com Foco no Brasil](https://saulofilho.github.io/caipora/paper/): artigo em português, no modelo da SBC, que mede a própria ferramenta de red teaming em alvos de comportamento conhecido, corrige os quatro defeitos que encontra e mede de novo.
@@ -623,6 +623,13 @@ Estudos, experimentos e papers, em ordem alfabética.
 - [scopehound: One Way Out, and the Tools That Go Around It](https://saulofilho.github.io/scopehound/paper/): artigo técnico que testa oito formas de sair do escopo de um pentest em quatro clientes, encontra duas falhas na proteção, corrige uma e mede de novo.
 - [Spectral Relief: The Dots Move, the Tone Stays: An Integer Port of a Printed Spectrogram](https://saulofilho.github.io/spectral-relief/docs/paper/): artigo técnico que dá os mesmos espectros ao motor em ponto flutuante e ao porte com inteiros, mede o que se mantém e encontra um marcador de pico que trava em notas graves e fortes.
 - [synth-firmware: A Firmware Method Packaged for a Coding Agent, and a Test of Its Rules](https://saulofilho.github.io/synth-firmware/paper/): artigo técnico que testa as regras de chip de um plugin do Claude Code no compilador de verdade, descobre que duas são amplas demais, corrige as regras e o linter e mede de novo.
+
+#### Bug bounty
+
+Papers que saíram de testes em servidores MCP de programas de bug bounty.
+
+- [HARDENED MCP: Anatomy of a Hardened MCP's Authorization](https://saulofilho.github.io/my-library/papers/hardened-mcp/): artigo técnico sobre como um servidor MCP comercial maduro decide quem pode fazer o quê: um seletor de conta conferido contra a lista de membros e um único executor de escrita atrás de três checagens independentes. Nenhuma brecha foi encontrada, e o programa de teste é reutilizável.
+- [MCP METHOD: Testing MCP Servers for Broken Access Control and Prompt Injection](https://saulofilho.github.io/my-library/papers/mcp-method/): artigo técnico sobre um método com duas contas: uma planta um registro, a outra tenta ler, com um protocolo para injeção indireta de prompt e excesso de autonomia do agente de IA. Num alvo comercial maduro, as dezessete tentativas deram limpo.
 
 ### Pixel experiments
 

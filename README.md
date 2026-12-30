@@ -8,7 +8,7 @@ Saulo Filho's personal site: security tools for AI and the web, firmware for gro
 
 [![Live site](https://img.shields.io/badge/site-live-0a0a0a)](https://saulofilho.github.io/portfolio/) ![No build step](https://img.shields.io/badge/build-none-0a0a0a) ![License: MIT](https://img.shields.io/badge/license-MIT-0a0a0a)
 
-**At a glance:** 97 open source projects, 23 for clients · 4 firmwares accepted on [The Firmware Hub](https://thefirmwarehub.com/) · 7 packages on PyPI and RubyGems · 13 papers · 2 talks · plain HTML, CSS and JavaScript, no build step.
+**At a glance:** 97 open source projects, 23 for clients · 4 firmwares accepted on [The Firmware Hub](https://thefirmwarehub.com/) · 7 packages on PyPI and RubyGems · 15 papers · 2 talks · plain HTML, CSS and JavaScript, no build step.
 
 **Contents:** [Sections](#sections) · [Work](#work) · [Lab](#lab) · [Retro](#retro) · [Packages](#packages) · [Writing](#writing) · [Contact](#contact) · [Colors](#colors) · [Blog](#blog) · [Files](#files) · [Run locally](#run-locally)
 
@@ -608,7 +608,7 @@ Studies, experiments and papers, in alphabetical order.
 
 ### Papers
 
-[Read all thirteen on the library shelf](https://saulofilho.github.io/my-library/): each paper is a leather book that opens on a desk, with what it measured tooled in gold on the spine.
+[Read all fifteen on the library shelf](https://saulofilho.github.io/my-library/): each paper is a leather book that opens on a desk, with what it measured tooled in gold on the spine.
 
 - [ACID ENGINEER: One Synthesizer Core, Two Shells, and a Filter With a Face](https://saulofilho.github.io/acid-engineer/paper/): one C++ synth core shared by a browser page and a DAW plugin, and a face whose mouth is the real filter curve.
 - [Caipora: Red Teaming de LLMs, Agentes e Servidores MCP com Foco no Brasil](https://saulofilho.github.io/caipora/paper/): a paper in Portuguese, in the SBC format, that measures the red teaming tool itself on targets of known behavior, then fixes the four flaws it finds and measures again.
@@ -623,6 +623,13 @@ Studies, experiments and papers, in alphabetical order.
 - [scopehound: One Way Out, and the Tools That Go Around It](https://saulofilho.github.io/scopehound/paper/): a technical paper that tries eight ways of leaving the scope of a pentest on four clients, finds two gaps in the guard, repairs one and measures again.
 - [Spectral Relief: The Dots Move, the Tone Stays: An Integer Port of a Printed Spectrogram](https://saulofilho.github.io/spectral-relief/docs/paper/): a technical paper that feeds the same spectra to a floating-point engine and its integer port, measures what survives, and finds a peak marker that sticks on loud low notes.
 - [synth-firmware: A Firmware Method Packaged for a Coding Agent, and a Test of Its Rules](https://saulofilho.github.io/synth-firmware/paper/): a technical paper that tests a Claude Code plugin's chip rules against the real compiler, finds two of them too broad, then corrects the rules and the linter and measures again.
+
+#### Bug bounty
+
+Papers from testing MCP servers in bug bounty programs.
+
+- [HARDENED MCP: Anatomy of a Hardened MCP's Authorization](https://saulofilho.github.io/my-library/papers/hardened-mcp/): a technical paper on how a mature commercial MCP server decides who may do what: one tenant selector checked against membership, and one write executor behind three independent checks. No way in was found, and the harness that tested it is reusable.
+- [MCP METHOD: Testing MCP Servers for Broken Access Control and Prompt Injection](https://saulofilho.github.io/my-library/papers/mcp-method/): a technical paper on a two-account method: one account seeds a record, the other tries to read it, with a protocol for indirect prompt injection and excessive agency against the AI agent. On a mature commercial target, all seventeen probes came back clean.
 
 ### Pixel experiments
 

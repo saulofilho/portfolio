@@ -299,7 +299,7 @@ h2:hover .anchor, h3:hover .anchor, .anchor:focus { opacity: 1 }
 /* Talks sit under the posts in Writing */
 .groups.talks { margin-top: 40px }
 
-/* Pop-up video (popup.js). Its colours are fixed: a 1999 window ignores the page's palette */
+/* Pop-up windows (popup.js). Their colours are fixed: a 1999 window ignores the page's palette */
 .popup {
   position: fixed; z-index: 60; right: 28px; bottom: 28px;
   width: min(360px, calc(100vw - 24px)); padding: 3px;
@@ -326,8 +326,48 @@ h2:hover .anchor, h3:hover .anchor, .anchor:focus { opacity: 1 }
 .popup video { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; background: #000 }
 .popup .popup-sound { display: block; width: 100%; margin-top: 3px; padding: 8px; color: #0000c8; text-decoration: underline }
 .popup .popup-sound[hidden] { display: none }
+.popup p { margin: 0; max-width: none }
+.popup .popup-ad { margin: 3px 0 }
+.popup .popup-go {
+  display: block; width: 100%; box-sizing: border-box; padding: 10px 8px; text-align: center; text-decoration: none;
+  font: 900 16px/1.2 Verdana, Tahoma, Geneva, sans-serif; color: #000; background: #39e639;
+  border: 3px solid; border-color: #c9ffc9 #0a6b0a #0a6b0a #c9ffc9; cursor: pointer;
+}
+.popup .popup-go:hover { background: #ffef00 }
+.popup .popup-go:disabled { background: #a8a8a8; color: #333; border-color: #808080; cursor: default }
+.popup .popup-go:focus-visible { outline: 2px solid #000; outline-offset: 1px; box-shadow: 0 0 0 5px #ffef00 }
+.popup .popup-small { padding: 6px 4px 3px; font: 400 11px/1.35 Verdana, Tahoma, Geneva, sans-serif; text-align: center }
+.popup-casino { right: auto; bottom: auto; left: max(12px, calc(50vw - 330px)); top: 84px; width: min(340px, calc(100vw - 24px)) }
+.popup-casino .popup-ad { background: #d01818; color: #ffef00 }
+.casino-table { padding: 10px; background: repeating-conic-gradient(#06632b 0 25%, #075a28 0 50%) 0 0 / 8px 8px }
+.casino-wheel { display: block; width: min(100%, 260px); height: auto; margin: 0 auto }
+.casino-wheel text { font: 700 8px Verdana, Tahoma, sans-serif; fill: #fff; text-anchor: middle }
+.casino-rotor, .casino-ball { transform-origin: 100px 100px }
+.popup .casino-result { padding: 8px 4px; background: #000; color: #39e639; text-align: center; font-family: "Courier New", monospace; font-size: 14px; margin-bottom: 3px }
+.casino-n { display: inline-block; min-width: 1.6em; padding: 1px 4px; color: #fff; border: 1px solid #fff }
+.casino-red { background: #d01818 } .casino-black { background: #141414 } .casino-green { background: #0a7a34 }
+.popup-spam { width: min(330px, calc(100vw - 24px)); right: auto; bottom: auto }
+.popup-spam-1 { left: max(8px, calc(50vw - 80px)); top: 48px }
+.popup-spam-2 { left: max(16px, calc(50vw - 440px)); top: 210px }
+.spam-body { padding: 8px; background: var(--ad-bg, #fff); color: var(--ad-fg, #000); text-align: center }
+.spam-body img { display: block; width: 100%; height: 150px; object-fit: cover; border: 2px solid #000; box-sizing: border-box }
+.popup .spam-body p { margin: 8px 0 }
+.popup-spam .popup-ad { font-size: 15px; background: var(--ad-hot, #ffef00); color: var(--ad-hot-fg, #c40000) }
+.popup-skin-alert { --ad-hot: #d00000; --ad-hot-fg: #fff; --ad-bg: #ffef00 }
+.popup-skin-ram { --ad-hot: #0000c8; --ad-hot-fg: #ffef00; --ad-bg: #c8f7ff }
+.popup-skin-sea { --ad-hot: #00e5ff; --ad-hot-fg: #00156b; --ad-bg: #003a8c; --ad-fg: #fff }
+.popup-skin-disco { --ad-hot: #000; --ad-hot-fg: #39ff14; --ad-bg: #5a0a8c; --ad-fg: #fff }
+.popup-skin-money { --ad-hot: #0a5c1e; --ad-hot-fg: #ffef00; --ad-bg: #d9ffd0 }
+.popup-skin-love { --ad-hot: #ff2e93; --ad-hot-fg: #000; --ad-bg: #ffd6ea }
 @keyframes popup-blink { 70% { visibility: hidden } }
-@media (max-width: 600px) { .popup { right: 12px; bottom: 12px; width: min(300px, calc(100vw - 24px)) } }
-@media (max-height: 460px) { .popup { width: 230px; bottom: 8px } .popup-ad { display: none } }
+@media (max-width: 600px) {
+  .popup { right: 12px; bottom: 12px; width: min(300px, calc(100vw - 24px)) }
+  .popup-casino { right: auto; bottom: auto; left: 12px; top: 76px }
+  .popup-spam { right: auto; bottom: auto; width: min(290px, calc(100vw - 40px)) }
+  .popup-spam-1 { left: 28px; top: 96px } .popup-spam-2 { left: 10px; top: 170px }
+  .spam-body img { height: 110px }
+}
+@media (max-height: 640px) { .casino-wheel { width: 170px } .popup-casino, .popup-spam-1 { top: 8px } .popup-spam-2 { top: 40px } .spam-body img { height: 80px } }
+@media (max-height: 460px) { .popup { width: 230px; bottom: 8px } .popup-casino, .popup-spam { bottom: auto; width: 260px } .popup .popup-ad { display: none } .casino-wheel { width: 120px } .spam-body img { height: 56px } }
 @media (prefers-reduced-motion: reduce) { .popup-ad span { animation: none } }
 @media print { .popup { display: none } }

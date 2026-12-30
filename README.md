@@ -1047,7 +1047,7 @@ Posts are built in the browser, and social networks don't run JavaScript. So a l
 | `osu.html`, `osu.css`, `osu.js` | 押忍: the terminal that shows the visitor's data and ends on the ASCII drawing. Standalone, it doesn't use `styles.css` or `main.js` |
 | `blog.js` | Reads the `.md` files in `posts/`, parses the front matter and renders with [marked](https://marked.js.org) |
 | `theme.js` | Styles (colors and fonts), and applies the saved choice before the page paints |
-| `popup.js`, `assets/popup/` | The 1999-style pop-up video that opens with the home page; the X or Esc closes it |
+| `popup.js`, `assets/popup/` | The 1999-style pop-ups on the home page: a video that opens with it and, 15 seconds later, a joke casino. Closing it ends the joke; spinning the roulette opens two spam ads for projects on the page. The X or Esc closes any of them |
 | `main.js` | Mobile menu, colors panel and side index |
 | `styles.css` | Site styles: Inter Tight and JetBrains Mono, colors derived from `--bg` and `--fg` |
 | `sw.js` | Removes the service worker and cache left by the old portfolio |

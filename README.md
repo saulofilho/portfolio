@@ -8,7 +8,7 @@ Saulo Filho's personal site: security tools for AI and the web, firmware for gro
 
 [![Live site](https://img.shields.io/badge/site-live-0a0a0a)](https://saulofilho.github.io/portfolio/) ![No build step](https://img.shields.io/badge/build-none-0a0a0a) ![License: MIT](https://img.shields.io/badge/license-MIT-0a0a0a)
 
-**At a glance:** 96 open source projects, 23 for clients · 4 firmwares accepted on [The Firmware Hub](https://thefirmwarehub.com/) · 7 packages on PyPI and RubyGems · 13 papers · 2 talks · plain HTML, CSS and JavaScript, no build step.
+**At a glance:** 97 open source projects, 23 for clients · 4 firmwares accepted on [The Firmware Hub](https://thefirmwarehub.com/) · 7 packages on PyPI and RubyGems · 13 papers · 2 talks · plain HTML, CSS and JavaScript, no build step.
 
 **Contents:** [Sections](#sections) · [Work](#work) · [Lab](#lab) · [Retro](#retro) · [Packages](#packages) · [Writing](#writing) · [Contact](#contact) · [Colors](#colors) · [Blog](#blog) · [Files](#files) · [Run locally](#run-locally)
 
@@ -736,6 +736,14 @@ Studies, experiments and papers, in alphabetical order.
 <td>
 
 **[WEB-GALAXY](https://saulofilho.github.io/WEB-GALAXY/)**: the Milky Way, 24 real stars, the solar system and its planets in pixel art you can fly through. The planets are where they are today, and each one rings a note as it goes round. No libraries and no images: every pixel is computed.
+
+</td>
+</tr>
+<tr>
+<td width="260"><a href="https://saulofilho.github.io/wrong-bits/"><img src="assets/readme/wrong-bits.webp" width="240" alt="WRONG BITS"></a></td>
+<td>
+
+**[WRONG BITS](https://saulofilho.github.io/wrong-bits/)**: puts your photo through a simulated 12-bit camera sensor, then lets you flip the switches that cross its wires: cut a bit and the sky breaks into rainbow bands, lose a clock pulse and the columns leak. Open a photo or use your camera, and save the result as a PNG. Nothing is uploaded.
 
 </td>
 </tr>

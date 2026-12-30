@@ -8,7 +8,7 @@ Site pessoal de Saulo Filho: ferramentas de segurança para IA e web, firmwares 
 
 [![Site no ar](https://img.shields.io/badge/site-no_ar-0a0a0a)](https://saulofilho.github.io/portfolio/) ![Sem build](https://img.shields.io/badge/build-nenhum-0a0a0a) ![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-0a0a0a)
 
-**Em resumo:** 96 projetos open source, 23 para clientes · 4 firmwares aceitos no [The Firmware Hub](https://thefirmwarehub.com/) · 7 pacotes no PyPI e no RubyGems · 13 papers · 2 palestras · HTML, CSS e JavaScript puros, sem build.
+**Em resumo:** 97 projetos open source, 23 para clientes · 4 firmwares aceitos no [The Firmware Hub](https://thefirmwarehub.com/) · 7 pacotes no PyPI e no RubyGems · 13 papers · 2 palestras · HTML, CSS e JavaScript puros, sem build.
 
 **Sumário:** [Seções](#seções) · [Work](#work) · [Lab](#lab) · [Retro](#retro) · [Pacotes](#pacotes) · [Textos](#textos) · [Contato](#contato) · [Cores](#cores) · [Blog](#blog) · [Arquivos](#arquivos) · [Rodar localmente](#rodar-localmente)
 
@@ -736,6 +736,14 @@ Estudos, experimentos e papers, em ordem alfabética.
 <td>
 
 **[WEB-GALAXY](https://saulofilho.github.io/WEB-GALAXY/)**: a Via Láctea, 24 estrelas reais, o sistema solar e seus planetas em pixel art, para atravessar voando. Os planetas estão onde estão hoje, e cada um toca uma nota ao dar a volta. Sem bibliotecas nem imagens: cada pixel é calculado.
+
+</td>
+</tr>
+<tr>
+<td width="260"><a href="https://saulofilho.github.io/wrong-bits/"><img src="assets/readme/wrong-bits.webp" width="240" alt="WRONG BITS"></a></td>
+<td>
+
+**[WRONG BITS](https://saulofilho.github.io/wrong-bits/)**: passa a sua foto por um sensor de câmera simulado de 12 bits e deixa você virar as chaves que cruzam os fios: corte um bit e o céu se quebra em faixas de arco-íris, perca um pulso de clock e as colunas escorrem. Abra uma foto ou use a câmera e salve o resultado em PNG. Nada é enviado.
 
 </td>
 </tr>

@@ -8,7 +8,7 @@ Saulo Filho's personal site: security tools for AI and the web, firmware for gro
 
 [![Live site](https://img.shields.io/badge/site-live-0a0a0a)](https://saulofilho.github.io/portfolio/) ![No build step](https://img.shields.io/badge/build-none-0a0a0a) ![License: MIT](https://img.shields.io/badge/license-MIT-0a0a0a)
 
-**At a glance:** 97 open source projects, 23 for clients · 4 firmwares accepted on [The Firmware Hub](https://thefirmwarehub.com/) · 7 packages on PyPI and RubyGems · 15 papers · 2 talks · plain HTML, CSS and JavaScript, no build step.
+**At a glance:** 98 open source projects, 23 for clients · 4 firmwares accepted on [The Firmware Hub](https://thefirmwarehub.com/) · 7 packages on PyPI and RubyGems · 15 papers · 2 talks · plain HTML, CSS and JavaScript, no build step.
 
 **Contents:** [Sections](#sections) · [Work](#work) · [Lab](#lab) · [Retro](#retro) · [Packages](#packages) · [Writing](#writing) · [Contact](#contact) · [Colors](#colors) · [Blog](#blog) · [Files](#files) · [Run locally](#run-locally)
 
@@ -430,6 +430,14 @@ Freelance work through my studio, [Buena Vista Lab](https://buenavistalab.com/).
 <td>
 
 **[THE FILES](https://saulofilho.github.io/cold-case-fm1/the-files/play/)**: a noir puzzle in the browser: eight cold cases told in scenes out of order. Put each night back together by ear, since the band only flows in the right order, then find the red evidence and accuse.
+
+</td>
+</tr>
+<tr>
+<td width="260"><a href="https://saulofilho.github.io/THE-LONG-WAY-HOME/"><img src="assets/readme/the-long-way-home.webp" width="240" alt="THE LONG WAY HOME"></a></td>
+<td>
+
+**[THE LONG WAY HOME](https://saulofilho.github.io/THE-LONG-WAY-HOME/)**: a travel game on a pixel globe. Leave Santos, circle the world by train, ship and plane, and be back in 60 days before the money runs out. Ten stops, each with its own animated poster, and prices and departures that change every game.
 
 </td>
 </tr>

@@ -8,7 +8,7 @@ Site pessoal de Saulo Filho: ferramentas de segurança para IA e web, firmwares 
 
 [![Site no ar](https://img.shields.io/badge/site-no_ar-0a0a0a)](https://saulofilho.github.io/portfolio/) ![Sem build](https://img.shields.io/badge/build-nenhum-0a0a0a) ![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-0a0a0a)
 
-**Em resumo:** 97 projetos open source, 23 para clientes · 4 firmwares aceitos no [The Firmware Hub](https://thefirmwarehub.com/) · 7 pacotes no PyPI e no RubyGems · 15 papers · 2 palestras · HTML, CSS e JavaScript puros, sem build.
+**Em resumo:** 98 projetos open source, 23 para clientes · 4 firmwares aceitos no [The Firmware Hub](https://thefirmwarehub.com/) · 7 pacotes no PyPI e no RubyGems · 15 papers · 2 palestras · HTML, CSS e JavaScript puros, sem build.
 
 **Sumário:** [Seções](#seções) · [Work](#work) · [Lab](#lab) · [Retro](#retro) · [Pacotes](#pacotes) · [Textos](#textos) · [Contato](#contato) · [Cores](#cores) · [Blog](#blog) · [Arquivos](#arquivos) · [Rodar localmente](#rodar-localmente)
 
@@ -430,6 +430,14 @@ Trabalhos freelance pelo meu estúdio, [Buena Vista Lab](https://buenavistalab.c
 <td>
 
 **[THE FILES](https://saulofilho.github.io/cold-case-fm1/the-files/play/)**: um quebra-cabeça noir no navegador: oito casos arquivados, contados em cenas fora de ordem. Remonte cada noite de ouvido, porque a banda só flui na ordem certa, ache a prova vermelha e acuse.
+
+</td>
+</tr>
+<tr>
+<td width="260"><a href="https://saulofilho.github.io/THE-LONG-WAY-HOME/"><img src="assets/readme/the-long-way-home.webp" width="240" alt="THE LONG WAY HOME"></a></td>
+<td>
+
+**[THE LONG WAY HOME](https://saulofilho.github.io/THE-LONG-WAY-HOME/)**: um jogo de viagem num globo em pixel art. Saia de Santos, dê a volta ao mundo de trem, navio e avião e volte em 60 dias, antes que o dinheiro acabe. Dez paradas, cada uma com seu cartaz animado, e preços e partidas que mudam a cada jogo. Em inglês.
 
 </td>
 </tr>

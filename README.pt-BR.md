@@ -8,7 +8,7 @@ Site pessoal de Saulo Filho: ferramentas de segurança para IA e web, firmwares 
 
 [![Site no ar](https://img.shields.io/badge/site-no_ar-0a0a0a)](https://saulofilho.github.io/portfolio/) ![Sem build](https://img.shields.io/badge/build-nenhum-0a0a0a) ![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-0a0a0a)
 
-**Em resumo:** 99 projetos open source, 23 para clientes · 4 firmwares aceitos no [The Firmware Hub](https://thefirmwarehub.com/) · 7 pacotes no PyPI e no RubyGems · 15 papers · 2 palestras · HTML, CSS e JavaScript puros, sem build.
+**Em resumo:** 100 projetos open source, 23 para clientes · 4 firmwares aceitos no [The Firmware Hub](https://thefirmwarehub.com/) · 7 pacotes no PyPI e no RubyGems · 15 papers · 2 palestras · HTML, CSS e JavaScript puros, sem build.
 
 **Sumário:** [Seções](#seções) · [Work](#work) · [Lab](#lab) · [Retro](#retro) · [Pacotes](#pacotes) · [Textos](#textos) · [Contato](#contato) · [Cores](#cores) · [Blog](#blog) · [Arquivos](#arquivos) · [Rodar localmente](#rodar-localmente)
 
@@ -767,6 +767,14 @@ Papers que saíram de testes em servidores MCP de programas de bug bounty.
 <td>
 
 **[WRONG BITS](https://saulofilho.github.io/wrong-bits/)**: passa a sua foto por um sensor de câmera simulado de 12 bits e deixa você virar as chaves que cruzam os fios: corte um bit e o céu se quebra em faixas de arco-íris, perca um pulso de clock e as colunas escorrem. Abra uma foto ou use a câmera e salve o resultado em PNG. Nada é enviado.
+
+</td>
+</tr>
+<tr>
+<td width="260"><a href="https://saulofilho.github.io/YOU-WERE-HERE/"><img src="assets/readme/you-were-here.webp" width="240" alt="YOU WERE HERE"></a></td>
+<td>
+
+**[YOU WERE HERE](https://saulofilho.github.io/YOU-WERE-HERE/)**: suas fotos viram pinos num globo em pixel art: clique num deles e a foto abre em pixel art, com lugar e data. Traga uma pasta do Google Takeout e os pinos caem sozinhos, ou escolha fotos no Google Fotos. Cinco estilos de mapa e um zoom que vai de uma cidade até a Via Láctea. As fotos ficam no seu navegador. Em inglês.
 
 </td>
 </tr>

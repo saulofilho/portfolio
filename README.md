@@ -8,7 +8,7 @@ Saulo Filho's personal site: security tools for AI and the web, firmware for gro
 
 [![Live site](https://img.shields.io/badge/site-live-0a0a0a)](https://saulofilho.github.io/portfolio/) ![No build step](https://img.shields.io/badge/build-none-0a0a0a) ![License: MIT](https://img.shields.io/badge/license-MIT-0a0a0a)
 
-**At a glance:** 99 open source projects, 23 for clients · 4 firmwares accepted on [The Firmware Hub](https://thefirmwarehub.com/) · 7 packages on PyPI and RubyGems · 15 papers · 2 talks · plain HTML, CSS and JavaScript, no build step.
+**At a glance:** 100 open source projects, 23 for clients · 4 firmwares accepted on [The Firmware Hub](https://thefirmwarehub.com/) · 7 packages on PyPI and RubyGems · 15 papers · 2 talks · plain HTML, CSS and JavaScript, no build step.
 
 **Contents:** [Sections](#sections) · [Work](#work) · [Lab](#lab) · [Retro](#retro) · [Packages](#packages) · [Writing](#writing) · [Contact](#contact) · [Colors](#colors) · [Blog](#blog) · [Files](#files) · [Run locally](#run-locally)
 
@@ -767,6 +767,14 @@ Papers from testing MCP servers in bug bounty programs.
 <td>
 
 **[WRONG BITS](https://saulofilho.github.io/wrong-bits/)**: puts your photo through a simulated 12-bit camera sensor, then lets you flip the switches that cross its wires: cut a bit and the sky breaks into rainbow bands, lose a clock pulse and the columns leak. Open a photo or use your camera, and save the result as a PNG. Nothing is uploaded.
+
+</td>
+</tr>
+<tr>
+<td width="260"><a href="https://saulofilho.github.io/YOU-WERE-HERE/"><img src="assets/readme/you-were-here.webp" width="240" alt="YOU WERE HERE"></a></td>
+<td>
+
+**[YOU WERE HERE](https://saulofilho.github.io/YOU-WERE-HERE/)**: your photos as pins on a pixel-art globe: click one and it opens in pixel art, with its place and date. Bring a Google Takeout folder and the pins land by themselves, or pick photos from Google Photos. Five map styles, and one zoom that goes from a single city out to the Milky Way. The photos stay in your browser.
 
 </td>
 </tr>

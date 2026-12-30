@@ -8,7 +8,7 @@ Saulo Filho's personal site: security tools for AI and the web, firmware for gro
 
 [![Live site](https://img.shields.io/badge/site-live-0a0a0a)](https://saulofilho.github.io/portfolio/) ![No build step](https://img.shields.io/badge/build-none-0a0a0a) ![License: MIT](https://img.shields.io/badge/license-MIT-0a0a0a)
 
-**At a glance:** 98 open source projects, 23 for clients · 4 firmwares accepted on [The Firmware Hub](https://thefirmwarehub.com/) · 7 packages on PyPI and RubyGems · 15 papers · 2 talks · plain HTML, CSS and JavaScript, no build step.
+**At a glance:** 99 open source projects, 23 for clients · 4 firmwares accepted on [The Firmware Hub](https://thefirmwarehub.com/) · 7 packages on PyPI and RubyGems · 15 papers · 2 talks · plain HTML, CSS and JavaScript, no build step.
 
 **Contents:** [Sections](#sections) · [Work](#work) · [Lab](#lab) · [Retro](#retro) · [Packages](#packages) · [Writing](#writing) · [Contact](#contact) · [Colors](#colors) · [Blog](#blog) · [Files](#files) · [Run locally](#run-locally)
 
@@ -671,6 +671,14 @@ Papers from testing MCP servers in bug bounty programs.
 <td>
 
 **[Filtro EGA Dither](https://saulofilho.github.io/filtro-ega-dither/)**: turns photos into late-80s PC game art: tall 1:2 pixels, a short magenta palette and checkerboard dither.
+
+</td>
+</tr>
+<tr>
+<td width="260"><a href="https://saulofilho.github.io/hello-world/"><img src="assets/readme/hello-world.webp" width="240" alt="Hello World"></a></td>
+<td>
+
+**[Hello World](https://saulofilho.github.io/hello-world/)**: a brass globe on a pixel-art desk, with the real day and night of this moment and city lights on the dark side. Spin it, click a place, and the desk clock shows the time in the nearest reference city, while the window follows the sun where you are.
 
 </td>
 </tr>

@@ -8,7 +8,7 @@ Site pessoal de Saulo Filho: ferramentas de segurança para IA e web, firmwares 
 
 [![Site no ar](https://img.shields.io/badge/site-no_ar-0a0a0a)](https://saulofilho.github.io/portfolio/) ![Sem build](https://img.shields.io/badge/build-nenhum-0a0a0a) ![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-0a0a0a)
 
-**Em resumo:** 98 projetos open source, 23 para clientes · 4 firmwares aceitos no [The Firmware Hub](https://thefirmwarehub.com/) · 7 pacotes no PyPI e no RubyGems · 15 papers · 2 palestras · HTML, CSS e JavaScript puros, sem build.
+**Em resumo:** 99 projetos open source, 23 para clientes · 4 firmwares aceitos no [The Firmware Hub](https://thefirmwarehub.com/) · 7 pacotes no PyPI e no RubyGems · 15 papers · 2 palestras · HTML, CSS e JavaScript puros, sem build.
 
 **Sumário:** [Seções](#seções) · [Work](#work) · [Lab](#lab) · [Retro](#retro) · [Pacotes](#pacotes) · [Textos](#textos) · [Contato](#contato) · [Cores](#cores) · [Blog](#blog) · [Arquivos](#arquivos) · [Rodar localmente](#rodar-localmente)
 
@@ -671,6 +671,14 @@ Papers que saíram de testes em servidores MCP de programas de bug bounty.
 <td>
 
 **[Filtro EGA Dither](https://saulofilho.github.io/filtro-ega-dither/)**: transforma fotos em arte de jogo de PC do fim dos anos 80: pixels altos 1:2, paleta curta magenta e dither em xadrez.
+
+</td>
+</tr>
+<tr>
+<td width="260"><a href="https://saulofilho.github.io/hello-world/"><img src="assets/readme/hello-world.webp" width="240" alt="Hello World"></a></td>
+<td>
+
+**[Hello World](https://saulofilho.github.io/hello-world/)**: um globo de latão numa mesa em pixel art, com o dia e a noite reais de agora e cidades acesas no lado escuro. Gire, clique num lugar e o relógio da mesa mostra a hora na cidade de referência mais próxima, enquanto a janela acompanha o sol de onde você está. Em inglês.
 
 </td>
 </tr>

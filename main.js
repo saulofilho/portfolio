@@ -1,7 +1,10 @@
-// Removes the old Gatsby service worker, if it is still registered
+// Removes the old Gatsby service worker, if it is still registered.
+// getRegistrations() returns every app on saulofilho.github.io, so only touch the portfolio's own.
 if ("serviceWorker" in navigator) {
   navigator.serviceWorker.getRegistrations()
-    .then((regs) => regs.forEach((reg) => reg.unregister()))
+    .then((regs) => regs
+      .filter((reg) => reg.scope === new URL("./", location.href).href)
+      .forEach((reg) => reg.unregister()))
     .catch(() => {});
 }
 
